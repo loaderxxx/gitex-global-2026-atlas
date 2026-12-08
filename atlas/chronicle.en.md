@@ -29,3 +29,8 @@
 - **8 December · Abu Dhabi public-sector AI projects** (DGE Abu Dhabi). More than 80 projects were announced for display, not all independently confirmed as deployed. [Source](https://www.dge.gov.ae/en/news/gitex-global-2026/) · Announcement.
 
 [Additional 22 reviewed source records](../extension/news-reviewed.csv)
+
+## Additional 8 December entries
+
+- **Microsoft · three Abu Dhabi availability zones** — Microsoft announced three additional zones expected to be available to customers in the second half of 2027; G42 is the infrastructure partner. Expo booth listed as Hall 15 A20. This is a plan, not currently available capacity. [Company release](https://news.microsoft.com/source/emea/2026/12/microsoft-strengthens-long-term-commitment-to-the-uae-with-three-new-availability-zones/)
+- **Huawei · AI Infra** — Unveiled its AI infrastructure architecture; the vendor announcement does not verify production deployments. [Company release](https://www.huawei.com/en/news/2026/12/gitex)

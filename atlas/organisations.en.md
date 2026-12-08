@@ -115,3 +115,44 @@ Expand North Star official telecom partner; business telecom services. [Website]
 ## Speaker affiliations
 
 Reported organisation labels, not an exhibitor list. Each affiliation links to its associated speaker cards. [Search and data](../data/entities/README.md).
+
+## GITEX sponsor tiers and separate partner roles
+
+Roles follow the rendered logos in Sponsors & Partners. This does not imply a booth, a talk or a transaction. [Source](https://www.gitex.com/)
+
+| Role | Organisations |
+| --- | --- |
+| Platinum sponsor | [Huawei](https://www.huawei.com/en/) |
+| Gold sponsor | [Microsoft](https://www.microsoft.com/) · [Snowflake](https://www.snowflake.com/) · [Tencent](https://www.tencent.com/en-us/) |
+| Silver sponsor | [Adobe](https://www.adobe.com/) · [Alibaba Cloud](https://www.alibabacloud.com/) · [AWS](https://aws.amazon.com/) |
+| Bronze sponsor | [NinjaOne](https://www.ninjaone.com/) · [Telnyx](https://telnyx.com/) |
+| Summit partner | [Intel](https://www.intel.com/) |
+| Conference partners | [AMD](https://www.amd.com/) · [Oracle](https://www.oracle.com/) · [Cohesity](https://www.cohesity.com/) · [Splunk](https://www.splunk.com/) · Netris · TrendAI · Kaspersky · [Cloudflare](https://www.cloudflare.com/) · [Legora](https://legora.com/) · ARIS · [SolarWinds](https://www.solarwinds.com/) · Micropolis · [Project Management Institute](https://www.pmi.org/) |
+| Majlis | Midis Group |
+| Connexions Lounge | Pakistan Software Export Board |
+| Mobile app | [Microsoft](https://www.microsoft.com/) |
+| Badge | Supermicro · [NVIDIA](https://www.nvidia.com/) |
+| Lanyard | [G42](https://www.g42.ai/) |
+| Destination partner | [Dubai Department of Economy and Tourism](https://www.dubaidet.gov.ae/) |
+| Global business media partner | [The Wall Street Journal](https://www.wsj.com/) |
+| Radio partner | [Dubai Eye 103.8](https://www.dubaieye1038.com/) |
+
+## Find organisations by topic
+
+### Cloud and infrastructure
+
+The organiser previewed AWS, Cohesity, Commvault, Dell, Everpure, G42, Google Cloud, Huawei, IBM, Khazna, Microsoft, Oracle, Tencent Cloud, Nutanix, Snowflake, NetApp and Cloudera. IBM's named focus: Sovereign Core; Snowflake: data engineering, agents and governance. A preview is not a result. [Organiser release](https://www.gitex.com/media/sovereign-agentic-and-aiready-data-the-worlds-largest-tech-show-maps-the-biggest-infrastructure-shifts).
+
+### Defensive cybersecurity
+
+CrowdStrike appears as a headline exhibitor; Cloudflare, Forcepoint and Keypasco are named for defensive data, access or identity products. Rapid7 was listed for a demo at Mindware's stand, not its own booth. [Organiser release](https://www.gitex.com/media/cybersecurity-exhibitors-at-gitex-global-put-ai-agents-at-the-top-of-the-risk-agenda).
+
+### Robotics and mobility
+
+The organiser lists Unitree, UBTECH, AiMOGA (a Chery brand), DEEP Robotics, Micropolis, Mangobot, Lumos Robotics, Lootah Robotics and other exhibitors. Besomi hosts a multi-brand stand; published presence there does not establish a separate stand for every represented company. [Organiser release](https://www.gitex.com/media/gitex-world-robotix-2026-bring-humanoid-debuts-and-nextgen-embodied-ai-to-dubai).
+
+### Expand North Star featured startups
+
+Separate from Supernova results: Silent Push (threat intelligence), Abrial (airline revenue), Kasqade (industrial video analytics), Naqood (small-business accounts), Vitalls (health records), Retail Commerce AI (retail operations), Avyuct AI Labs (research-stage imaging), Anabolic Mechanics (industrial 3D printing), Sweeet by TakeMeTour (hotel upgrade bids) and MID (workplace wellbeing). [Organiser release](https://expandnorthstar.com/ten-startups-to-watch-at-expand-north-star-2026-from-healthcare-ai-to-cybersecurity).
+
+**Direct websites for selected North Star startups:** [Silent Push](https://www.silentpush.com/) · [Abrial](https://abrial.ai/) · [Kasqade](https://www.kasqade.ai/en) · [Naqood](https://naqood.ae/) · [Vitalls](https://vitalls.ai/) · [Avyuct AI Labs](https://www.avyuct.ai/news.html) · [Anabolic Mechanics](https://anabolicmechanics.com/technology) · [Sweeet by TakeMeTour](https://www.bysweeet.com/) · [MID](https://www.midwellbeing.com/en). No direct company website was verified for Retail Commerce AI.

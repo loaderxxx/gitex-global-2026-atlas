@@ -115,3 +115,44 @@
 ## Аффилиации спикеров
 
 Публичные метки принадлежности, не список экспонентов: переходы к карточкам спикеров внутри атласа. [Поиск и данные](../data/entities/README.md).
+
+## Спонсорские уровни и отдельные партнёрства GITEX
+
+Роли по логотипам раздела Sponsors & Partners. Не выводим из спонсорства, что у компании был стенд, выступление или сделка. [Источник](https://www.gitex.com/)
+
+| Роль | Организации |
+| --- | --- |
+| Платиновый спонсор | [Huawei](https://www.huawei.com/en/) |
+| Золотые спонсоры | [Microsoft](https://www.microsoft.com/) · [Snowflake](https://www.snowflake.com/) · [Tencent](https://www.tencent.com/en-us/) |
+| Серебряные спонсоры | [Adobe](https://www.adobe.com/) · [Alibaba Cloud](https://www.alibabacloud.com/) · [AWS](https://aws.amazon.com/) |
+| Бронзовые спонсоры | [NinjaOne](https://www.ninjaone.com/) · [Telnyx](https://telnyx.com/) |
+| Партнёр саммита | [Intel](https://www.intel.com/) |
+| Партнёры конференции | [AMD](https://www.amd.com/) · [Oracle](https://www.oracle.com/) · [Cohesity](https://www.cohesity.com/) · [Splunk](https://www.splunk.com/) · Netris · TrendAI · Kaspersky · [Cloudflare](https://www.cloudflare.com/) · [Legora](https://legora.com/) · ARIS · [SolarWinds](https://www.solarwinds.com/) · Micropolis · [Project Management Institute](https://www.pmi.org/) |
+| Партнёр Majlis | Midis Group |
+| Партнёр Connexions Lounge | Pakistan Software Export Board |
+| Партнёр мобильного приложения | [Microsoft](https://www.microsoft.com/) |
+| Партнёры бейджей | Supermicro · [NVIDIA](https://www.nvidia.com/) |
+| Партнёр креплений для бейджей | [G42](https://www.g42.ai/) |
+| Партнёр направления | [Dubai Department of Economy and Tourism](https://www.dubaidet.gov.ae/) |
+| Глобальный партнёр деловых СМИ | [The Wall Street Journal](https://www.wsj.com/) |
+| Радиопартнёр | [Dubai Eye 103.8](https://www.dubaieye1038.com/) |
+
+## Где искать по темам
+
+### Облако и инфраструктура
+
+В анонсе названы AWS, Cohesity, Commvault, Dell, Everpure, G42, Google Cloud, Huawei, IBM, Khazna, Microsoft, Oracle, Tencent Cloud, Nutanix, Snowflake, NetApp и Cloudera. У IBM объявлен акцент на Sovereign Core, у Snowflake — на инженерии данных, агентах и управлении. Это анонс, не итог. [Релиз организатора](https://www.gitex.com/media/sovereign-agentic-and-aiready-data-the-worlds-largest-tech-show-maps-the-biggest-infrastructure-shifts).
+
+### Киберзащита
+
+CrowdStrike указан как ключевой экспонент; Cloudflare, Forcepoint и Keypasco представляют средства защиты данных, доступа или идентификации. Rapid7 заявлена с показом на стенде Mindware, а не как отдельный стенд. [Релиз организатора](https://www.gitex.com/media/cybersecurity-exhibitors-at-gitex-global-put-ai-agents-at-the-top-of-the-risk-agenda).
+
+### Робототехника и транспорт
+
+В анонсе указаны Unitree, UBTECH, AiMOGA (бренд Chery), DEEP Robotics, Micropolis, Mangobot, Lumos Robotics, Lootah Robotics и другие. На стенде Besomi заявлено несколько брендов; это не подтверждает отдельный стенд у каждого. [Релиз организатора](https://www.gitex.com/media/gitex-world-robotix-2026-bring-humanoid-debuts-and-nextgen-embodied-ai-to-dubai).
+
+### Стартапы в подборке Expand North Star
+
+Это редакционная подборка, а не итоги Supernova: Silent Push (анализ киберугроз), Abrial (доходы авиакомпаний), Kasqade (промышленная видеоаналитика), Naqood (бухгалтерия малого бизнеса), Vitalls (медицинские записи), Retail Commerce AI (розничные операции), Avyuct AI Labs (визуализация на исследовательской стадии), Anabolic Mechanics (промышленная 3D-печать), Sweeet by TakeMeTour (повышение категории номера) и MID (благополучие на работе). [Релиз организатора](https://expandnorthstar.com/ten-startups-to-watch-at-expand-north-star-2026-from-healthcare-ai-to-cybersecurity).
+
+**Сайты компаний в подборке North Star:** [Silent Push](https://www.silentpush.com/) · [Abrial](https://abrial.ai/) · [Kasqade](https://www.kasqade.ai/en) · [Naqood](https://naqood.ae/) · [Vitalls](https://vitalls.ai/) · [Avyuct AI Labs](https://www.avyuct.ai/news.html) · [Anabolic Mechanics](https://anabolicmechanics.com/technology) · [Sweeet by TakeMeTour](https://www.bysweeet.com/) · [MID](https://www.midwellbeing.com/en). Отдельный сайт Retail Commerce AI не подтверждён.
