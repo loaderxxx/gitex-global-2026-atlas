@@ -14,7 +14,7 @@
 - [Gary Marcus](people/p-gary-marcus-8059b2c09f73.md) · NYU · ◆
 - [Gary Smith](people/p-gary-smith-fd2f9902a3bc.md) · NextGen Founders Hub
 - [Gaurav Biswas](people/p-gaurav-biswas-ab4d78326984.md) · TruKKer
-- [Gautier Cloix](people/p-gautier-cloix-934f31bd8d86.md) · H Company
+- [Gautier Cloix](people/p-gautier-cloix-934f31bd8d86.md) · H Company · ✓
 - [George Osborne](people/p-george-osborne-d657ba772c2e.md) · OpenAI / OpenAI for Countries · ◆
 - [Georgia Nomikou](people/p-georgia-nomikou-f943a30c6c34.md) · City of Santorini
 - [Georgios Kioumourtzis](people/p-georgios-kioumourtzis-98028e7edd44.md) · Ianus Technologies Ltd
@@ -59,7 +59,7 @@
 - [Irina Gajiyeva](people/p-irina-gajiyeva-4355f79a1844.md) · ImpactX
 - [Israa Ibrahim](people/p-israa-ibrahim-bb47a2d96ca6.md) · MONIIFY
 - [Israa Lulu](people/p-israa-lulu-8a39e088e580.md) · American School of Creative Science
-- [Jacob Ward](people/p-jacob-ward-fc75d3101c1d.md) · CNN
+- [Jacob Ward](people/p-jacob-ward-fc75d3101c1d.md) · CNN · ✓
 - [Jad Antoun](people/p-jad-antoun-335b55b0386f.md) · Huspy
 - [Jakob Widerberg](people/p-jakob-widerberg-1b50889583f7.md) · Insight
 - [Jamey Butcher](people/p-jamey-butcher-d7e9f6f8c9c6.md) · Chemonics International
@@ -81,7 +81,7 @@
 - [Jo Plaete](people/p-jo-plaete-d459d252000a.md) · BRAHMA AI
 - [Joanna Bensz](people/p-joanna-bensz-aa773a82b259.md) · Longevity Center Europe
 - [Johan Nilerud](people/p-johan-nilerud-352b22e674d0.md) · Landfall Infrastructure
-- [John Defterios](people/p-john-defterios-71238d81208f.md) · APCO
+- [John Defterios](people/p-john-defterios-71238d81208f.md) · APCO · ✓
 - [John Defterios](people/p-john-defterios-caa67183e013.md) · APCO Worldwide
 - [John Renkema](people/p-john-renkema-f68b4173f0e2.md) · Avida International
 - [Johnny Wang](people/p-johnny-wang-affbad2839fd.md) · TIER IV

@@ -40,7 +40,7 @@
 - [Alina Novikova](people/p-alina-novikova-49e1444dd253.md) · ALTE
 - [Allan Boston](people/p-allan-boston-b3e47b97928e.md) · Institute for Healthier Living Abu Dhabi
 - [Alnura Belyalova](people/p-alnura-belyalova-85b9885a7790.md) · INPUT Global
-- [Alok Jha](people/p-alok-jha-cf0924d151c9.md) · The Economist
+- [Alok Jha](people/p-alok-jha-cf0924d151c9.md) · The Economist · ✓
 - [Alya Al Saadi](people/p-alya-al-saadi-ca7de324912d.md) · INTERPOL
 - [Alyaa Al Mulla](people/p-alyaa-al-mulla-6efa28b41949.md) · Longevity - Public Policy Think Tank
 - [Alyaa Al Mulla](people/p-alyaa-al-mulla-2b16eae1f17b.md) · Longevity Think Tank
@@ -115,7 +115,7 @@
 - [Chris Erasmus](people/p-chris-erasmus-81fa227ea876.md) · AWS
 - [Chris Strobl](people/p-chris-strobl-a055095f104a.md) · GitFlash
 - [Chris Unwin](people/p-chris-unwin-c4d552480c12.md) · Collibra
-- [Christine Tsai](people/p-christine-tsai-2e15328a2f09.md) · 500 Global
+- [Christine Tsai](people/p-christine-tsai-2e15328a2f09.md) · 500 Global · ✓
 - [Christoph Gulich](people/p-christoph-gulich-ae5dc2ce0f0d.md) · LAST MILE SEMICONDUCTOR GMBH
 - [Christopher Boxley](people/p-christopher-boxley-6d23b7eef6eb.md) · NinjaOne
 - [Christy Wang](people/p-christy-wang-9932d43a37f7.md) · Even Realities
@@ -133,7 +133,7 @@
 - [David Casem](people/p-david-casem-9e24f80d1ec2.md) · Telnyx
 - [David Foy](people/p-david-foy-7a515d1f34fd.md) · Government of Luxembourg
 - [David Henry](people/p-david-henry-ddff4a543bf3.md) · Mal
-- [David Rowan](people/p-david-rowan-9b4e6a466f76.md) · WIRED
+- [David Rowan](people/p-david-rowan-9b4e6a466f76.md) · WIRED · ✓
 - [David Sinclair](people/p-david-sinclair-b1a0df4eaf17.md) · Harvard Medical School · ✓
 - [Davide Rota](people/p-davide-rota-2a8f0ec13ebf.md) · Generative Bionics
 - [Deepak Garg](people/p-deepak-garg-a3de0c63c71d.md) · AnywhereJobs

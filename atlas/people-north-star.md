@@ -6,7 +6,7 @@
 
 | Имя / Name | Организация / Organisation | Должность / Role | Статус / Label |
 | --- | --- | --- | --- |
-| [Alok Jha](people/p-alok-jha-cf0924d151c9.md) | The Economist | Editor - Science and Technology | — |
+| [Alok Jha](people/p-alok-jha-cf0924d151c9.md) | The Economist | Editor - Science and Technology | ✓ |
 | [Alyaa Al Mulla](people/p-alyaa-al-mulla-6efa28b41949.md) | Longevity - Public Policy Think Tank | Founder and CEO | — |
 | [Ana Paula Assis](people/p-ana-paula-assis-c5732742dac0.md) | IBM Europe, Middle East, Africa and Asia Pacific · IBM | SVP and Chair · SVP & Chair, IBM Europe, Middle East, Africa & Asia Pacific | ✓ |
 | [Anirudh Suri](people/p-anirudh-suri-2b4071356d00.md) | India Internet Fund | Managing Partner | — |
@@ -18,12 +18,12 @@
 | [Bill Liao](people/p-bill-liao-55e0724d9d7a.md) | Sosv | Venture Partner · General Partner | — |
 | [Charles-Edouard Bouée](people/p-charles-edouard-bouee-3b3a9afbb3e4.md) | Adagia Partners | Co-Founder and Managing Partner | — |
 | [Charlie Stephens](people/p-charlie-stephens-26801b857703.md) | Fidelity Investments | SVP, VC and ecosystem · Vice President – Business Partner | — |
-| [Christine Tsai](people/p-christine-tsai-2e15328a2f09.md) | 500 Global | CEO & Founding Partner · Founding Partner & CEO | — |
+| [Christine Tsai](people/p-christine-tsai-2e15328a2f09.md) | 500 Global | CEO & Founding Partner · Founding Partner & CEO | ✓ |
 | [Christy Wang](people/p-christy-wang-9932d43a37f7.md) | Even Realities | COO & Co-Founder · Co-Founder & COO | — |
 | [Cullen Childress](people/p-cullen-childress-4785153edde1.md) | SolarWinds | CEO | — |
 | [Daniel Jiang](people/p-daniel-jiang-79da234e7040.md) | AGIBOT | Co-Founder & COO | — |
 | [David Henry](people/p-david-henry-ddff4a543bf3.md) | Mal | Chief Product Officer | — |
-| [David Rowan](people/p-david-rowan-9b4e6a466f76.md) | WIRED | Founding Editor-in-Chief | — |
+| [David Rowan](people/p-david-rowan-9b4e6a466f76.md) | WIRED | Founding Editor-in-Chief | ✓ |
 | [David Sinclair](people/p-david-sinclair-b1a0df4eaf17.md) | Harvard Medical School | Professor of Genetics | ✓ |
 | [Deepak Jayaraman](people/p-deepak-jayaraman-8830dd40be1d.md) | Antler | Founding Partner IBEX, Partner | — |
 | [Demi Guo](people/p-demi-guo-85575078f298.md) | Pika | Co-Founder & CEO | — |
@@ -43,7 +43,7 @@
 | [Fernando Morillo](people/p-fernando-morillo-1686c6ef66d8.md) | Mashreq Bank - UAE | Senior Executive Vice President and Group Head of Retail Banking | — |
 | [Franck Mouriaux](people/p-franck-mouriaux-a736fb80f637.md) | FADA | Acting CEO | — |
 | [Gary Marcus](people/p-gary-marcus-8059b2c09f73.md) | NYU | Professor of Psychology and Neural Science | ◆ |
-| [Gautier Cloix](people/p-gautier-cloix-934f31bd8d86.md) | H Company | CEO · Chief Executive Officer | — |
+| [Gautier Cloix](people/p-gautier-cloix-934f31bd8d86.md) | H Company | CEO · Chief Executive Officer | ✓ |
 | [Gilles Backhus](people/p-gilles-backhus-6bbc25546788.md) | Tensordyne | Founder / CSO | — |
 | [H.E. Dr. Tariq Bin Hendi](people/p-tariq-bin-hendi-f42269789551.md) | Botim | CEO | — |
 | [H.E. Omar Sultan Al Olama](people/p-omar-sultan-al-olama-a6fae7b0c779.md) | Ministry of State for Artificial Intelligence | Minister | — |
@@ -78,7 +78,7 @@
 | [Neeraj Teckchandani](people/p-neeraj-teckchandani-1a12403ad64e.md) | Apparel Group | CEO | — |
 | [Nicole Sirotin](people/p-nicole-sirotin-3eea97c6be77.md) | The Institute for Healthier Living Abu Dhabi · IHLAD | CEO | ◆ |
 | [Nikolay Seleznev](people/p-nikolay-seleznev-9af297c709ef.md) | Uzum | Co-Founder & Chief Strategy Officer · Co-founder & Chief Strategy Officer | — |
-| [Nina Schick](people/p-nina-schick-442296d8b814.md) | Tamang Ventures | Sovereign AI Strategist, Author & Founder | — |
+| [Nina Schick](people/p-nina-schick-442296d8b814.md) | Tamang Ventures | Sovereign AI Strategist, Author & Founder | ✓ |
 | [Noor Khrais](people/p-noor-khrais-ba46d44923f1.md) | Maysalward | Founder | — |
 | [Olivia Kinghorst](people/p-olivia-kinghorst-50344ce77ad4.md) | CNN and Fortune | Former Anchor | — |
 | [Olugbenga Agboola](people/p-olugbenga-agboola-21b176a9e49e.md) | Flutterwave | Founder and CEO | — |
@@ -91,7 +91,7 @@
 | [Raj Tatavarty](people/p-raj-tatavarty-84983b59837f.md) | Mashreq Bank | Head of SME Products and Digital | — |
 | [Ravi Kaushik](people/p-ravi-kaushik-557a7b834ddd.md) | Flourish Ventures | Executive Director | — |
 | [Rhett Power](people/p-rhett-power-fbc10d9848b2.md) | Forbes | Executive Coach and Columnist · Editor Columnist | — |
-| [Richard Lui](people/p-richard-lui-d2d60882189e.md) | MSNOW | TV Anchor | — |
+| [Richard Lui](people/p-richard-lui-d2d60882189e.md) | MSNOW | TV Anchor | ✓ |
 | [Rishi Bal](people/p-rishi-bal-e866a5d04898.md) | BharatGen | CEO | — |
 | [Rocky Yu](people/p-rocky-yu-29b53d106c51.md) | AGI House | Founder & CEO | — |
 | [Roman Axelrod](people/p-roman-axelrod-0f69848c4a29.md) | XPANCEO | Founder | — |
@@ -111,7 +111,7 @@
 | [Tomas Lamanauskas](people/p-tomas-lamanauskas-ebc1012b4b7f.md) | International Telecommunication Union (ITU) | Deputy Secretary General | — |
 | [Tomaso Rodriguez](people/p-tomaso-rodriguez-21a305609d16.md) | CargoX | CEO | — |
 | [Tony Ashraf](people/p-tony-ashraf-12cbf982e086.md) | BlackRock | Managing Director, Head of Technology & Operations and Head of Digital Assets | — |
-| [Trevor Martin](people/p-trevor-martin-0baa3f640274.md) | Mammoth Biosciences | Co-Founder & CEO | — |
+| [Trevor Martin](people/p-trevor-martin-0baa3f640274.md) | Mammoth Biosciences | Co-Founder & CEO | ✓ |
 | [Vaibhav Ali](people/p-vaibhav-ali-0fc377480a7f.md) | Minds By Animoca Brands | Growth Lead | — |
 | [Victor Gao](people/p-victor-gao-1f2d2c64feca.md) | Center for China and Globalization | Vice President | — |
 | [Vikram Gupta](people/p-vikram-gupta-3f822a9a78ec.md) | IvyCap Ventures Advisors Private Limited | Founder & Managing Partner | — |

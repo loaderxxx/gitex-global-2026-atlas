@@ -2,7 +2,21 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-richard-lui-d2d60882189e` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-richard-lui-d2d60882189e` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+Телеведущий новостей и журналист. Автор книги Enough About Me об уходе за близкими и бескорыстии.
+
+Television news anchor and journalist. Wrote Enough About Me, a book on caregiving and selflessness.
+
+## Роль на GITEX / GITEX role
+
+В программе 7 декабря на 09:00 указан как один из ведущих открытия.
+
+Listed in the programme for the 7 December 09:00 opening MC remarks.
+
+[Официальная программа / Official programme](https://www.gitex.com/agenda) · [Программа 7 декабря / 7 December programme](../agenda-07.md). Программа не подтверждает выступление. / A programme credit is not proof of an appearance.
 
 **Публичные должности / Reported roles:** TV Anchor.
 
@@ -20,6 +34,6 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [Профессиональная страница / Professional source](https://richardlui.com/)
 - [GITEX Global · каталожная карточка / listed in roster](https://www.gitex.com/speakers-2026)
 - [Expand North Star · каталожная карточка / listed in roster](https://expandnorthstar.com/speakers-2026)

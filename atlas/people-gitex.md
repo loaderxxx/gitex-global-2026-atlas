@@ -29,7 +29,7 @@
 | [Alex Saroyan](people/p-alex-saroyan-7524eeb990e1.md) | Netris Inc | Co-Founder & CEO | — |
 | [Ali Abdulla Hasan Salman](people/p-ali-abdulla-hasan-salman-71edde9f7057.md) | Ministry of Oil and Environment | Chief of Information Technology | — |
 | [Ali Seto](people/p-ali-seto-04856d50deee.md) | FEDS Drone Academy | Managing Director | — |
-| [Alok Jha](people/p-alok-jha-cf0924d151c9.md) | The Economist | Editor - Science and Technology | — |
+| [Alok Jha](people/p-alok-jha-cf0924d151c9.md) | The Economist | Editor - Science and Technology | ✓ |
 | [Alya Al Saadi](people/p-alya-al-saadi-ca7de324912d.md) | INTERPOL | Cybercrime and Cyber Security Expert | — |
 | [Ammar Al Malik](people/p-ammar-al-malik-bed80b2fe336.md) | Managing Director of Dubai Internet City | Executive Vice President of Commercial at TECOM Group | — |
 | [Amr Kamel](people/p-amr-kamel-58e0795fbb41.md) | Microsoft · Microsoft UAE | Managing Director - Microsoft UAE | ◆ |
@@ -67,7 +67,7 @@
 | [Charalambous Christodoulou Chryso](people/p-charalambous-christodoulou-chryso-4b6f1432f20e.md) | FUNecole Education Ltd | CEO | — |
 | [Chris Erasmus](people/p-chris-erasmus-81fa227ea876.md) | AWS | Managing Director, UAE & MENA Growth Markets | — |
 | [Chris Unwin](people/p-chris-unwin-c4d552480c12.md) | Collibra | Field CTO - Data Governance | — |
-| [Christine Tsai](people/p-christine-tsai-2e15328a2f09.md) | 500 Global | CEO & Founding Partner · Founding Partner & CEO | — |
+| [Christine Tsai](people/p-christine-tsai-2e15328a2f09.md) | 500 Global | CEO & Founding Partner · Founding Partner & CEO | ✓ |
 | [Christoph Gulich](people/p-christoph-gulich-ae5dc2ce0f0d.md) | LAST MILE SEMICONDUCTOR GMBH | General management / CEO | — |
 | [Christopher Boxley](people/p-christopher-boxley-6d23b7eef6eb.md) | NinjaOne | Channel Account Executive | — |
 | [Christy Wang](people/p-christy-wang-9932d43a37f7.md) | Even Realities | COO & Co-Founder · Co-Founder & COO | — |
@@ -80,7 +80,7 @@
 | [Daniel Jiang](people/p-daniel-jiang-3d6a423c2d28.md) | AGIBOT (Zhiyuan Robotics) | COO & Co-Founder | — |
 | [David Casem](people/p-david-casem-9e24f80d1ec2.md) | Telnyx | CEO and Co-Founder | — |
 | [David Foy](people/p-david-foy-7a515d1f34fd.md) | Government of Luxembourg | Head of Strategic Development - Digital Economy at Luxinnovation GIE | — |
-| [David Rowan](people/p-david-rowan-9b4e6a466f76.md) | WIRED | Founding Editor-in-Chief | — |
+| [David Rowan](people/p-david-rowan-9b4e6a466f76.md) | WIRED | Founding Editor-in-Chief | ✓ |
 | [David Sinclair](people/p-david-sinclair-b1a0df4eaf17.md) | Harvard Medical School | Professor of Genetics | ✓ |
 | [Davide Rota](people/p-davide-rota-2a8f0ec13ebf.md) | Generative Bionics | Executive Chairman | — |
 | [Demetris Skourides](people/p-demetris-skourides-5e112c2dc7b9.md) | Office of the Chief Scientist, Republic of Cyprus | Chief Scientist for Research, Innovation and Technology | — |
@@ -135,7 +135,7 @@
 | [Freda Xu](people/p-freda-xu-806ce1b96366.md) | Tencent Cloud and Smart Industries Group | Vice President | — |
 | [Frederick Khoury](people/p-frederick-khoury-4013ebc22df0.md) | Snowflake | Senior Solution Engineer | — |
 | [Gary Marcus](people/p-gary-marcus-8059b2c09f73.md) | NYU | Professor of Psychology and Neural Science | ◆ |
-| [Gautier Cloix](people/p-gautier-cloix-934f31bd8d86.md) | H Company | CEO · Chief Executive Officer | — |
+| [Gautier Cloix](people/p-gautier-cloix-934f31bd8d86.md) | H Company | CEO · Chief Executive Officer | ✓ |
 | [George Osborne](people/p-george-osborne-d657ba772c2e.md) | OpenAI · OpenAI for Countries | Managing director and Head of OpenAI for Countries, | ◆ |
 | [Georgia Nomikou](people/p-georgia-nomikou-f943a30c6c34.md) | City of Santorini | President - City Council | — |
 | [Georgios Kioumourtzis](people/p-georgios-kioumourtzis-98028e7edd44.md) | Ianus Technologies Ltd | CEO | — |
@@ -176,7 +176,7 @@
 | [Hussien Mostafa Ezzalden](people/p-hussien-mostafa-ezzalden-1c3e70bea69f.md) | Global Innovation & Entrepreneurship Company L.L.C | Business Development Manager | — |
 | [Ioannis Alexakis](people/p-ioannis-alexakis-a1832d8d5894.md) | National Cybersecurity Authority of Greece, Ministry Of Digital Governance | Head of General Directorate for Strategic Planning | — |
 | [Israa Lulu](people/p-israa-lulu-8a39e088e580.md) | American School of Creative Science | Head of Innovation & Digital Learning | — |
-| [Jacob Ward](people/p-jacob-ward-fc75d3101c1d.md) | CNN | Veteran Journalist and Author, Contributor | — |
+| [Jacob Ward](people/p-jacob-ward-fc75d3101c1d.md) | CNN | Veteran Journalist and Author, Contributor | ✓ |
 | [Jakob Widerberg](people/p-jakob-widerberg-1b50889583f7.md) | Insight | AI Transformation Consultant | — |
 | [Jamey Butcher](people/p-jamey-butcher-d7e9f6f8c9c6.md) | Chemonics International | Chair & CEO | — |
 | [Jane Wakefield](people/p-jane-wakefield-c7201732c311.md) | BBC | Former Senior Tech & Broadcast Journalist | — |
@@ -190,7 +190,7 @@
 | [Jesson Ni](people/p-jesson-ni-4d8b2b0778d3.md) | Huawei | President of ICT MSSD, Middle East and Central Asia | — |
 | [Jimmy Yang](people/p-jimmy-yang-b399cef92240.md) | Alibaba Cloud Intelligence International | Vice President of Product & Engineering, Head of Database Products | — |
 | [Johan Nilerud](people/p-johan-nilerud-352b22e674d0.md) | Landfall Infrastructure | Co-Founder & CEO | — |
-| [John Defterios](people/p-john-defterios-71238d81208f.md) | APCO | Chairman MENA | — |
+| [John Defterios](people/p-john-defterios-71238d81208f.md) | APCO | Chairman MENA | ✓ |
 | [Jonathan Adashek](people/p-jonathan-adashek-956be63ef1b8.md) | IBM | Senior Vice President and Chief Global Affairs Officer | ✓ |
 | [Jordi Spranger](people/p-jordi-spranger-05d82db06c46.md) | Spranic | Founder | — |
 | [Josh Stageberg](people/p-josh-stageberg-a0bb629932c4.md) | SolarWinds | Group Vice President of Product Management | — |
@@ -268,11 +268,11 @@
 | [Nasir Yammama](people/p-nasir-yammama-461a24d1e1c1.md) | Government of Nigeria | Senior Special Assistant to the President on Innovation | — |
 | [Nathan Hancock](people/p-nathan-hancock-82726124336a.md) | Adobe | Vice President and Managing Director, UK, Ireland, Middle East and Africa | — |
 | [Nathan Swain](people/p-nathan-swain-f5fa2de4dcf7.md) | Galaxy Digital | CISO | — |
-| [Naveen Zutshi](people/p-naveen-zutshi-0032931eb98b.md) | Databricks | Chief Information Officer | — |
+| [Naveen Zutshi](people/p-naveen-zutshi-0032931eb98b.md) | Databricks | Chief Information Officer | ✓ |
 | [Neda Sayed](people/p-neda-sayed-8ca0de6eee91.md) | Center for AI and Digital Policy | AI Strategy & Governance | — |
 | [Nicholas AlAshkar](people/p-nicholas-alashkar-fb3c233ebcaf.md) | Polynome Group | Managing Director | — |
 | [Nicole Sirotin](people/p-nicole-sirotin-3eea97c6be77.md) | The Institute for Healthier Living Abu Dhabi · IHLAD | CEO | ◆ |
-| [Nina Schick](people/p-nina-schick-442296d8b814.md) | Tamang Ventures | Sovereign AI Strategist, Author & Founder | — |
+| [Nina Schick](people/p-nina-schick-442296d8b814.md) | Tamang Ventures | Sovereign AI Strategist, Author & Founder | ✓ |
 | [Nitish Srivastava](people/p-nitish-srivastava-c2d34f2e76c9.md) | Blockchain Council | AVP Sales & Strategic Alliances | — |
 | [Nooh Al Sayegh](people/p-nooh-al-sayegh-50d2d2bb7afa.md) | Emirates Group | Agile Delivery Manager | — |
 | [Ofer Rotberg](people/p-ofer-rotberg-fe5ce536448e.md) | DEEPKEEP LTD. | VP Product | — |
@@ -280,7 +280,7 @@
 | [Olatunbosun Alake](people/p-olatunbosun-alake-64ca9074d9ba.md) | Lagos State Government | Honorable Commisioner, Ministry of Innovation, Science and Technology | — |
 | [Olivia Kinghorst](people/p-olivia-kinghorst-51d87c29ca23.md) | — | Ex-CNN & Forbes | — |
 | [Olivier Busolini](people/p-olivier-busolini-e55fa85a17b4.md) | Mashreq Bank - UAE | Executive Vice President, Global Head of Information Security | — |
-| [Olugbenga 'GB' Agboola](people/p-olugbenga-gb-agboola-4aa0d68a553c.md) | Flutterwave | CEO & Co-Founder | — |
+| [Olugbenga 'GB' Agboola](people/p-olugbenga-gb-agboola-4aa0d68a553c.md) | Flutterwave | CEO & Co-Founder | ✓ |
 | [Olzhas Smagulov](people/p-olzhas-smagulov-ece0e2ce80ff.md) | — | Deputy Akim of Almaty City | — |
 | [Omar Hassan](people/p-omar-hassan-25b42d8b9564.md) | Global Growth Hub | Founder and Managing Director | — |
 | [Omar Sultan Al Olama](people/p-omar-sultan-al-olama-f7c6a74d8edf.md) | Government of UAE · UAE AI Office | Minister of State for Artificial Intelligence | ◆ |
@@ -292,7 +292,7 @@
 | [Petr Sergeev](people/p-petr-sergeev-f30ff054ed3c.md) | Guardarian | CEO | — |
 | [Phil Conway](people/p-phil-conway-0133544fa1c3.md) | Switch AI (by SandboxAQ) | Developer Advocate | — |
 | [Phil Newman](people/p-phil-newman-e3c5574f420d.md) | Longevity.Technology | Founder & CEO | — |
-| [Philip Guido](people/p-philip-guido-0968ff559ed8.md) | AMD | EVP & Chief Commercial Officer | — |
+| [Philip Guido](people/p-philip-guido-0968ff559ed8.md) | AMD | EVP & Chief Commercial Officer | ✓ |
 | [Philippe Gerwill](people/p-philippe-gerwill-1f5e6d04f59c.md) | PGEA | CEO | — |
 | [Preetam Savio](people/p-preetam-savio-85a49d9f736d.md) | . | Radio Host & MC | — |
 | [Priscila Bossi](people/p-priscila-bossi-d66bd90ae45f.md) | Philip Morris International | Vice President IT - SSEA, CIS & MEA | — |
@@ -310,7 +310,7 @@
 | [Razan Abu Hejleh](people/p-razan-abu-hejleh-d8d646f7077b.md) | Alpha Data | AI Cloud Engineer | — |
 | [Rejeesh Kumar Ayilyath Meleveettil](people/p-rejeesh-kumar-ayilyath-meleveettil-05df72380550.md) | Mind Fire IT | CTO | — |
 | [Rhett Power](people/p-rhett-power-fbc10d9848b2.md) | Forbes | Executive Coach and Columnist · Editor Columnist | — |
-| [Richard Lui](people/p-richard-lui-d2d60882189e.md) | MSNOW | TV Anchor | — |
+| [Richard Lui](people/p-richard-lui-d2d60882189e.md) | MSNOW | TV Anchor | ✓ |
 | [Rima Semaan](people/p-rima-semaan-90adb0982336.md) | Microsoft | Chief Solutions Officer | — |
 | [Rishi Bal](people/p-rishi-bal-e866a5d04898.md) | BharatGen | CEO | — |
 | [Rob Silsbury](people/p-rob-silsbury-0589bb8cb0d0.md) | Alshaya Group | Vice President Marketing & eCommerce | — |
@@ -366,7 +366,7 @@
 | [Tony Ashraf](people/p-tony-ashraf-12cbf982e086.md) | BlackRock | Managing Director, Head of Technology & Operations and Head of Digital Assets | — |
 | [Tony Tawk](people/p-tony-tawk-2fce97bf85e3.md) | Kong | Staff Solutions Engineer | — |
 | [Tony van den Berge](people/p-tony-van-den-berge-6df1c73ab92a.md) | Cloudflare | GEO Vice-President, EMEA | — |
-| [Trevor Martin](people/p-trevor-martin-0baa3f640274.md) | Mammoth Biosciences | Co-Founder & CEO | — |
+| [Trevor Martin](people/p-trevor-martin-0baa3f640274.md) | Mammoth Biosciences | Co-Founder & CEO | ✓ |
 | [Trevor Thompson](people/p-trevor-thompson-163090c09268.md) | Scale AI | President - International | ✓ |
 | [Tushar Kanade](people/p-tushar-kanade-3cfd2fc0146a.md) | The Frontier State, Harvard University | Founder & Ex-Researcher | — |
 | [Victor Gao](people/p-victor-gao-3bdba5edaf48.md) | The China Energy Security Institute | Chairman | — |

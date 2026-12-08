@@ -2,7 +2,21 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-gautier-cloix-934f31bd8d86` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-gautier-cloix-934f31bd8d86` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+H Company назначила его генеральным директором для развития коммерческого направления. Ранее он возглавлял Palantir во Франции.
+
+H Company appointed him CEO to scale its commercial operations. He previously led Palantir in France.
+
+## Роль на GITEX / GITEX role
+
+В программе 7 декабря на 17:00: панель основателей о приоритетах на 2027 год.
+
+Listed for the 7 December 17:00 founders’ panel on priorities for 2027.
+
+[Официальная программа / Official programme](https://www.gitex.com/agenda) · [Программа 7 декабря / 7 December programme](../agenda-07.md). Программа не подтверждает выступление. / A programme credit is not proof of an appearance.
 
 **Публичные должности / Reported roles:** CEO · Chief Executive Officer.
 
@@ -19,6 +33,6 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [Профессиональная страница / Professional source](https://hcompany.ai/newsroom/governance-update)
 - [GITEX Global · каталожная карточка / listed in roster](https://www.gitex.com/speakers-2026)
 - [Expand North Star · каталожная карточка / listed in roster](https://expandnorthstar.com/speakers-2026)

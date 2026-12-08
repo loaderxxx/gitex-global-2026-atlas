@@ -2,7 +2,21 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-alok-jha-cf0924d151c9` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-alok-jha-cf0924d151c9` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+Редактор науки и технологий The Economist и ведущий подкаста Babbage. Ранее освещал науку для ITN и The Guardian.
+
+Science and technology editor at The Economist and host of its Babbage podcast. He previously covered science for ITN and The Guardian.
+
+## Роль на GITEX / GITEX role
+
+В программе 7 декабря на 12:45: беседа об ИИ-вычислениях от дата-центров до конечных устройств.
+
+Listed for the 7 December 12:45 fireside on AI computing from data centres to devices.
+
+[Официальная программа / Official programme](https://www.gitex.com/agenda) · [Программа 7 декабря / 7 December programme](../agenda-07.md). Программа не подтверждает выступление. / A programme credit is not proof of an appearance.
 
 **Публичные должности / Reported roles:** Editor - Science and Technology.
 
@@ -25,6 +39,6 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [Профессиональная страница / Professional source](https://mediadirectory.economist.com/people/alok-jha/)
 - [GITEX Global · каталожная карточка / listed in roster](https://www.gitex.com/speakers-2026)
 - [Expand North Star · каталожная карточка / listed in roster](https://expandnorthstar.com/speakers-2026)

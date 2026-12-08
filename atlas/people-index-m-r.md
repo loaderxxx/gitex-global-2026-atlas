@@ -102,13 +102,13 @@
 - [Nasir Yammama](people/p-nasir-yammama-461a24d1e1c1.md) · Government of Nigeria
 - [Nathan Hancock](people/p-nathan-hancock-82726124336a.md) · Adobe
 - [Nathan Swain](people/p-nathan-swain-f5fa2de4dcf7.md) · Galaxy Digital
-- [Naveen Zutshi](people/p-naveen-zutshi-0032931eb98b.md) · Databricks
+- [Naveen Zutshi](people/p-naveen-zutshi-0032931eb98b.md) · Databricks · ✓
 - [Neda Sayed](people/p-neda-sayed-8ca0de6eee91.md) · Center for AI and Digital Policy
 - [Neeraj Teckchandani](people/p-neeraj-teckchandani-1a12403ad64e.md) · Apparel Group
 - [Nicholas AlAshkar](people/p-nicholas-alashkar-fb3c233ebcaf.md) · Polynome Group
 - [Nicole Sirotin](people/p-nicole-sirotin-3eea97c6be77.md) · The Institute for Healthier Living Abu Dhabi / IHLAD · ◆
 - [Nikolay Seleznev](people/p-nikolay-seleznev-9af297c709ef.md) · Uzum
-- [Nina Schick](people/p-nina-schick-442296d8b814.md) · Tamang Ventures
+- [Nina Schick](people/p-nina-schick-442296d8b814.md) · Tamang Ventures · ✓
 - [Nitish Srivastava](people/p-nitish-srivastava-c2d34f2e76c9.md) · Blockchain Council
 - [Nooh Al Sayegh](people/p-nooh-al-sayegh-50d2d2bb7afa.md) · Emirates Group
 - [Noor Khrais](people/p-noor-khrais-ba46d44923f1.md) · Maysalward
@@ -124,7 +124,7 @@
 - [Olivia Kinghorst](people/p-olivia-kinghorst-2f9ff05a599d.md)
 - [Olivia Marzuki](people/p-olivia-marzuki-112797bb987d.md) · Channel NewsAsia Singapore
 - [Olivier Busolini](people/p-olivier-busolini-e55fa85a17b4.md) · Mashreq Bank - UAE
-- [Olugbenga 'GB' Agboola](people/p-olugbenga-gb-agboola-4aa0d68a553c.md) · Flutterwave
+- [Olugbenga 'GB' Agboola](people/p-olugbenga-gb-agboola-4aa0d68a553c.md) · Flutterwave · ✓
 - [Olugbenga Agboola](people/p-olugbenga-agboola-21b176a9e49e.md) · Flutterwave
 - [Olzhas Smagulov](people/p-olzhas-smagulov-ece0e2ce80ff.md)
 - [Omar Al Mheiri](people/p-omar-al-mheiri-d9e35ed155e9.md) · DIFC Courts; Microsoft · ✓
@@ -140,7 +140,7 @@
 - [Petr Sergeev](people/p-petr-sergeev-f30ff054ed3c.md) · Guardarian
 - [Phil Conway](people/p-phil-conway-0133544fa1c3.md) · Switch AI (by SandboxAQ)
 - [Phil Newman](people/p-phil-newman-e3c5574f420d.md) · Longevity.Technology
-- [Philip Guido](people/p-philip-guido-0968ff559ed8.md) · AMD
+- [Philip Guido](people/p-philip-guido-0968ff559ed8.md) · AMD · ✓
 - [Philippe Gerwill](people/p-philippe-gerwill-1f5e6d04f59c.md) · PGEA
 - [PK Gulati](people/p-pk-gulati-b849d0b0ea47.md) · TiE Dubai & Smart Start Fund
 - [Prabhav Sharma](people/p-prabhav-sharma-58ac2a9a1bec.md) · AlphaX Holding
@@ -170,7 +170,7 @@
 - [Rejeesh Kumar Ayilyath Meleveettil](people/p-rejeesh-kumar-ayilyath-meleveettil-05df72380550.md) · Mind Fire IT
 - [Rémy Houselstein](people/p-remy-houselstein-2ac0ca129cd7.md) · Hackuity
 - [Rhett Power](people/p-rhett-power-fbc10d9848b2.md) · Forbes
-- [Richard Lui](people/p-richard-lui-d2d60882189e.md) · MSNOW
+- [Richard Lui](people/p-richard-lui-d2d60882189e.md) · MSNOW · ✓
 - [Rima Semaan](people/p-rima-semaan-90adb0982336.md) · Microsoft
 - [Rishi Bal](people/p-rishi-bal-e866a5d04898.md) · BharatGen
 - [Rob Silsbury](people/p-rob-silsbury-0589bb8cb0d0.md) · Alshaya Group

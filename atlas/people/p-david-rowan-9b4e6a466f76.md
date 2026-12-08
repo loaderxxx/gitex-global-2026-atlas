@@ -2,7 +2,21 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-david-rowan-9b4e6a466f76` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-david-rowan-9b4e6a466f76` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+Первый главный редактор британского WIRED и автор книги Non-Bullshit Innovation о том, как компании адаптируются к технологическим изменениям.
+
+Founding editor-in-chief of WIRED’s UK edition and author of Non-Bullshit Innovation, a book about how organisations adapt to technological change.
+
+## Роль на GITEX / GITEX role
+
+В программе 7 декабря: беседа о суверенном ИИ в 09:55 и панель о капитале в 11:55.
+
+Listed for the 7 December 09:55 sovereign AI discussion and 11:55 capital panel.
+
+[Официальная программа / Official programme](https://www.gitex.com/agenda) · [Программа 7 декабря / 7 December programme](../agenda-07.md). Программа не подтверждает выступление. / A programme credit is not proof of an appearance.
 
 **Публичные должности / Reported roles:** Founding Editor-in-Chief.
 
@@ -29,6 +43,6 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [Профессиональная страница / Professional source](https://www.davidrowan.com/about)
 - [GITEX Global · каталожная карточка / listed in roster](https://www.gitex.com/speakers-2026)
 - [Expand North Star · каталожная карточка / listed in roster](https://expandnorthstar.com/speakers-2026)

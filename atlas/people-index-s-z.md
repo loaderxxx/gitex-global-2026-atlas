@@ -94,7 +94,7 @@
 - [Tony Feghali](people/p-tony-feghali-c8a75ddef48b.md) · Potech
 - [Tony Tawk](people/p-tony-tawk-2fce97bf85e3.md) · Kong
 - [Tony van den Berge](people/p-tony-van-den-berge-6df1c73ab92a.md) · Cloudflare
-- [Trevor Martin](people/p-trevor-martin-0baa3f640274.md) · Mammoth Biosciences
+- [Trevor Martin](people/p-trevor-martin-0baa3f640274.md) · Mammoth Biosciences · ✓
 - [Trevor Thompson](people/p-trevor-thompson-163090c09268.md) · Scale AI · ✓
 - [Tushar Kanade](people/p-tushar-kanade-3cfd2fc0146a.md) · The Frontier State, Harvard University
 - [Ufuk Erguen](people/p-ufuk-erguen-a8599b8d06e2.md) · Anydoc.ai

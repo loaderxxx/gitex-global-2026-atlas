@@ -210,3 +210,18 @@ Listed for the opening summit. [Profile](people/p-babajide-sanwo-olu-25c251b3f9f
 **Particle6.** A synthetic screen character created by Particle6; not a natural person.
 
 A subject of the 9 December programme discussion and a synthetic listing in the organiser roster. [Profile](people/p-tilly-norwood-e0c7fdc18c0b.md).
+
+## Additional summit profiles
+
+- [Alok Jha](people/p-alok-jha-cf0924d151c9.md) — Science and technology editor at The Economist and host of its Babbage podcast. He previously covered science for ITN and The Guardian. Listed for the 7 December 12:45 fireside on AI computing from data centres to devices.
+- [Christine Tsai](people/p-christine-tsai-2e15328a2f09.md) — Co-founded 500 Global in 2010 and serves as its CEO and founding partner. Previously worked in product marketing at Google. Listed for the 7 December 11:55 panel on venture capital and risk.
+- [David Rowan](people/p-david-rowan-9b4e6a466f76.md) — Founding editor-in-chief of WIRED’s UK edition and author of Non-Bullshit Innovation, a book about how organisations adapt to technological change. Listed for the 7 December 09:55 sovereign AI discussion and 11:55 capital panel.
+- [Gautier Cloix](people/p-gautier-cloix-934f31bd8d86.md) — H Company appointed him CEO to scale its commercial operations. He previously led Palantir in France. Listed for the 7 December 17:00 founders’ panel on priorities for 2027.
+- [Naveen Zutshi](people/p-naveen-zutshi-0032931eb98b.md) — CIO of Databricks. Previously held the CIO role at Palo Alto Networks, overseeing analytics, AI and corporate infrastructure. Listed for the 7 December 14:15 Agent Stress Test panel.
+- [Philip Guido](people/p-philip-guido-0968ff559ed8.md) — Executive vice president and chief commercial officer at AMD. Previously led strategic enterprise sales at IBM Consulting and managed IBM North America. Listed for the 7 December 14:15 Agent Stress Test panel.
+- [John Defterios](people/p-john-defterios-71238d81208f.md) — APCO’s MENA chair and a longtime business journalist. Previously covered emerging markets at CNN, with a focus on trade, energy and geopolitics. Listed for the 7 December 09:25 panel on AI for nations and the 11:10 fireside on enterprise agent adoption.
+- [Nina Schick](people/p-nina-schick-442296d8b814.md) — Founder of Tamang Ventures and a strategist working on sovereign AI. Wrote the 2020 book DEEPFAKES about synthetic media and disinformation. Listed for the 7 December 16:40 keynote on what remains distinctively human in the AI era.
+- [Olugbenga 'GB' Agboola](people/p-olugbenga-gb-agboola-4aa0d68a553c.md) — Founder and CEO of payments company Flutterwave. He began as a software engineer and worked on payments before founding the company. Listed for the 7 December 17:00 founders’ panel on priorities for 2027.
+- [Jacob Ward](people/p-jacob-ward-fc75d3101c1d.md) — Technology journalist and former NBC News technology correspondent. Wrote The Loop about how algorithms shape choices and co-wrote and hosted PBS’s Hacking Your Mind. Listed for the 7 December 10:15 discussion on powering AI infrastructure and the 12:20 discussion on the AI market.
+- [Trevor Martin](people/p-trevor-martin-0baa3f640274.md) — Co-founder and CEO of Mammoth Biosciences, a biotechnology company developing potential therapies for genetic diseases. He earned his doctorate at Stanford. Listed for the 7 December 16:35 session on the future of genetic medicine.
+- [Richard Lui](people/p-richard-lui-d2d60882189e.md) — Television news anchor and journalist. Wrote Enough About Me, a book on caregiving and selflessness. Listed in the programme for the 7 December 09:00 opening MC remarks.
