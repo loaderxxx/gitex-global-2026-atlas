@@ -1,0 +1,20 @@
+{
+  "project": "gitex",
+  "snapshot_utc": "2026-12-08T20:37:56.321963+00:00",
+  "verified_counts": {
+    "g_timeline": 33,
+    "a_timeline": 30,
+    "gitex_catalogue_cards": 378,
+    "north_catalogue_cards": 113,
+    "milken_catalogue_cards": 119,
+    "gitex_roster_rows": 521,
+    "supernova_rows": 52,
+    "supernova_websites": 50,
+    "adfw_roster_rows": 160,
+    "milken_replay_rows": 9,
+    "adfw_organizer_page_shows_listed_cards": 691,
+    "adfw_official_shortlist_local": 44,
+    "adfw_milken_embedded_player_urls_found": 9
+  },
+  "status": "public_sources_snapshot_not_attendance_roster"
+}
