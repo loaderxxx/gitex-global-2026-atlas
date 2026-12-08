@@ -1,0 +1,1549 @@
+{
+  "metadata": {
+    "original_agenda_cards": 578,
+    "conservatively_normalised": 386,
+    "merged_cross_source_pairs": 192,
+    "ambiguous_group_count": 0,
+    "named_session_rows": 714,
+    "rule": "same date/start/end/title, one-to-one unique pair, organisers show the ENS location and matching named stage; venues/roles preserved when unknown"
+  },
+  "merged": [
+    {
+      "main_key": "8ecf1b65021ae098c4ee",
+      "ens_key": "a519fddd3a0a3fbea244",
+      "title": "MC Opening Remarks",
+      "date_gst": "2026-12-08",
+      "starts_gst": "10:25",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "c898d865adcde18bc0a2",
+      "ens_key": "d5971cb5db00cf6ec6c4",
+      "title": "India Central Agenda - Introduction",
+      "date_gst": "2026-12-08",
+      "starts_gst": "10:30",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "5c21ea489fc396823b68",
+      "ens_key": "44040ff09cafd5c77aa8",
+      "title": "The India Central Keynote",
+      "date_gst": "2026-12-08",
+      "starts_gst": "10:35",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "3f5e4fe0c7d6689900f4",
+      "ens_key": "e1837f9c9f956f54aecd",
+      "title": "India's Deep-Tech Moment: Building Technologies That Matter",
+      "date_gst": "2026-12-08",
+      "starts_gst": "10:45",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "999bbaf6a4b2e81bf118",
+      "ens_key": "8441cb334d0c62c30812",
+      "title": "ScaleX Live",
+      "date_gst": "2026-12-08",
+      "starts_gst": "10:50",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "98592f53cbd3ce09bdda",
+      "ens_key": "3c2b3795b1829d988d04",
+      "title": "MC Opening Remarks",
+      "date_gst": "2026-12-08",
+      "starts_gst": "11:00",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "640a4ba880d0a319d050",
+      "ens_key": "ceb79bff0a7a0bc750a2",
+      "title": "YouthX MC Welcome Address",
+      "date_gst": "2026-12-08",
+      "starts_gst": "11:00",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "c18627841d999c8f8bd7",
+      "ens_key": "3aa45f2f042e8ef173c7",
+      "title": "From AI Demo to AI Deployment - Why Can't We Get Beyond the Pilot?",
+      "date_gst": "2026-12-08",
+      "starts_gst": "11:05",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "e85a2aa03a91fa684a5f",
+      "ens_key": "0412210817d78263ba41",
+      "title": "Welcome Address by Mohammad Mukhtar and Reem Almusabbah",
+      "date_gst": "2026-12-08",
+      "starts_gst": "11:05",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "4e5cf9249938013c856b",
+      "ens_key": "a50df72749696236cdd0",
+      "title": "Beyond the Funding Round: The Changing Landscape of Startup Investing in MENA",
+      "date_gst": "2026-12-08",
+      "starts_gst": "11:10",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "8b146f9272106bcb7caa",
+      "ens_key": "3cc3a3cd03a5be437fc7",
+      "title": "Chief Guest Address – Federal Youth Authority",
+      "date_gst": "2026-12-08",
+      "starts_gst": "11:15",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "14442b641fc738eee0b4",
+      "ens_key": "4f2400d6faeecc73f1f1",
+      "title": "MC OPENS",
+      "date_gst": "2026-12-08",
+      "starts_gst": "11:25",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "76bccd2d0cb39170544f",
+      "ens_key": "785c5674db0c56203f94",
+      "title": "Brazil Spotlight",
+      "date_gst": "2026-12-08",
+      "starts_gst": "11:30",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "e6d421abc10b658fe1fd",
+      "ens_key": "c22901dc563a9b9955ab",
+      "title": "From Lab to Market - Hiring Scientists Who Can Sell",
+      "date_gst": "2026-12-08",
+      "starts_gst": "11:35",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "aeba72cf5d1dd3f1a1cc",
+      "ens_key": "af1a36a27e4b6ce810aa",
+      "title": "How is the UAE Government empowering Youth to become global entrepreneurs",
+      "date_gst": "2026-12-08",
+      "starts_gst": "11:35",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "0cc6101525203b2e2658",
+      "ens_key": "a22c5881789a7e3b8138",
+      "title": "Do Geopolitical Shifts Create Million-Dollar Ventures in Emerging Markets?",
+      "date_gst": "2026-12-08",
+      "starts_gst": "11:40",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "a7414e1a13bbc80b2e44",
+      "ens_key": "9c665fb97b28428750ba",
+      "title": "From the UAE to the World: Building a Global Business",
+      "date_gst": "2026-12-08",
+      "starts_gst": "11:45",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "601154205b4160b68cec",
+      "ens_key": "696385f673831b44e279",
+      "title": "Localising for the Gulf Without Rebuilding Everything",
+      "date_gst": "2026-12-08",
+      "starts_gst": "11:55",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "a4d1bb2922cad6cb6e41",
+      "ens_key": "6e036d424a1aa090b6a6",
+      "title": "Meet the Founders by the Fireside",
+      "date_gst": "2026-12-08",
+      "starts_gst": "12:00",
+      "stage": "Campfire"
+    },
+    {
+      "main_key": "e85880fda1768464bc28",
+      "ens_key": "98593c6cea2569759f95",
+      "title": "Supernova0X Pitch Competition – Pre-Seed Category",
+      "date_gst": "2026-12-08",
+      "starts_gst": "12:00",
+      "stage": "Founders Space"
+    },
+    {
+      "main_key": "ccbcefbfb9752e8282be",
+      "ens_key": "47082201926cb48954c8",
+      "title": "Why Founders Are Building Their Second Innings in the UAE",
+      "date_gst": "2026-12-08",
+      "starts_gst": "12:10",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "437a8462dd4e3ba7ddc0",
+      "ens_key": "6527169c4e2e53c32d1f",
+      "title": "Real Moat Has a Motherboard",
+      "date_gst": "2026-12-08",
+      "starts_gst": "12:15",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "0e035f574a5c37376321",
+      "ens_key": "164e077fc761f606feca",
+      "title": "The Path of a Founder",
+      "date_gst": "2026-12-08",
+      "starts_gst": "12:15",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "56ad268a7b2c6e84686a",
+      "ens_key": "faf67bc3a2090f3074a3",
+      "title": "Youth Circle: UAE Startup Campus – How are UAE’s students building world-class startups from their campuses",
+      "date_gst": "2026-12-08",
+      "starts_gst": "12:25",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "6972e38783e815e48d16",
+      "ens_key": "55802fdbc4b16197f9cd",
+      "title": "Your AI Is Moving Back Inside the Building",
+      "date_gst": "2026-12-08",
+      "starts_gst": "12:35",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "95999da05ade5eb2b42d",
+      "ens_key": "9eb8fdc1e80ba09288a1",
+      "title": "From Innovation to Impact: How Dubai Chambers Is Enabling the Agentic AI Transformation",
+      "date_gst": "2026-12-08",
+      "starts_gst": "12:40",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "41336ad6236f2dddcfa9",
+      "ens_key": "cbe7ba4419957866da29",
+      "title": "The India Investment Opportunity: Where Is the Smart Money Going?",
+      "date_gst": "2026-12-08",
+      "starts_gst": "12:45",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "2fe0891526fe2fa7e7ef",
+      "ens_key": "903d5fc87fa1a8e9300b",
+      "title": "Ask Me Anything with Seena Amidi",
+      "date_gst": "2026-12-08",
+      "starts_gst": "12:55",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "24e53d62bbdacc00696e",
+      "ens_key": "4222a14a70f596ecbe14",
+      "title": "The Superintelligence Dilemma",
+      "date_gst": "2026-12-08",
+      "starts_gst": "13:00",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "19046c5ae4a8355e06b7",
+      "ens_key": "1c9696150b89472bcaf2",
+      "title": "Patents Are Dead - Can IP Survive AI?",
+      "date_gst": "2026-12-08",
+      "starts_gst": "13:15",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "dab00008e0ae2a43b188",
+      "ens_key": "35e1a3390ba28af24294",
+      "title": "Who Gets Sued When the Agent Gets It Wrong",
+      "date_gst": "2026-12-08",
+      "starts_gst": "13:20",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "17681cfa82cf56a7e4c0",
+      "ens_key": "dbffceb5dff927b6b41c",
+      "title": "Break",
+      "date_gst": "2026-12-08",
+      "starts_gst": "13:25",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "f6aa432b03a659d046a3",
+      "ens_key": "eb7c932de4aea947dbec",
+      "title": "Born in the UAE, Built for the World: How Emerging Sector Innovations in the UAE Develop, Scale, Launch and Go Global",
+      "date_gst": "2026-12-08",
+      "starts_gst": "13:30",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "0b03a28389bfc4614a05",
+      "ens_key": "5c292e75012af15d8b0d",
+      "title": "Build What AI Can't Break - Product Innovation, AI Safety & the Next Generation of Tech",
+      "date_gst": "2026-12-08",
+      "starts_gst": "13:35",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "99eb0145505c9b9d1f1f",
+      "ens_key": "ec722cf915640cb982bd",
+      "title": "Dubai's AI Sandbox: From Regulatory Experiment to Global AI Launchpad",
+      "date_gst": "2026-12-08",
+      "starts_gst": "13:40",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "eee9aa364b8761646ff6",
+      "ens_key": "5ef12bc80e2b05bea54b",
+      "title": "From Utility to Outcomes: Where Does Artificial Intelligence Value Really Land?",
+      "date_gst": "2026-12-08",
+      "starts_gst": "13:40",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "8f4ae70b54ead5023d50",
+      "ens_key": "9924d448c19859de1d2d",
+      "title": "Who Gets to Decide When Innovation Goes Too Far?",
+      "date_gst": "2026-12-08",
+      "starts_gst": "13:55",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "4c7c4791f246373ab98e",
+      "ens_key": "32c5ae559167ff9be391",
+      "title": "From Innovation to Implementation: Can Japanese Startups Change the Middle East?",
+      "date_gst": "2026-12-08",
+      "starts_gst": "14:00",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "acc7fdab3a5db8bd4eab",
+      "ens_key": "3fe00e4a32e986ad069d",
+      "title": "Pitch Perfect, by HelpBnk Dream Team",
+      "date_gst": "2026-12-08",
+      "starts_gst": "14:00",
+      "stage": "Campfire"
+    },
+    {
+      "main_key": "e3f3698a567e39187a71",
+      "ens_key": "c677698e48bd11defe14",
+      "title": "Supernova0X Pitch Competition – Seed Category",
+      "date_gst": "2026-12-08",
+      "starts_gst": "14:00",
+      "stage": "Founders Space"
+    },
+    {
+      "main_key": "7ff20724f969c305fae4",
+      "ens_key": "9c6e84b0d40d38a1e79e",
+      "title": "Survival Day Competition",
+      "date_gst": "2026-12-08",
+      "starts_gst": "14:10",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "c7c499c8347c7fa02f30",
+      "ens_key": "226b10a7bd34d45e2dc6",
+      "title": "The AI Blueprint - How Snowflake AI Transforms GTM",
+      "date_gst": "2026-12-08",
+      "starts_gst": "14:25",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "a9a651485ee8bd533bd6",
+      "ens_key": "8700fc0b98aacc71efe3",
+      "title": "Where Banks Find Their Next Customer",
+      "date_gst": "2026-12-08",
+      "starts_gst": "14:25",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "ff9d1bf21465332b1626",
+      "ens_key": "e79401633d44abf49a19",
+      "title": "Meet the Founders by the Fireside",
+      "date_gst": "2026-12-08",
+      "starts_gst": "14:30",
+      "stage": "Campfire"
+    },
+    {
+      "main_key": "24ec6228fd882e06aa3f",
+      "ens_key": "747e00a1ede342acc0b0",
+      "title": "In Conversation with Gary Marcus: What 2026 Got Right - and Wrong - and What Will 2027 Bring?",
+      "date_gst": "2026-12-08",
+      "starts_gst": "14:45",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "14f21199af9161d91ab0",
+      "ens_key": "729ce067d9138b8395fe",
+      "title": "Reverse Engineering Anthropic's GTM: From $1B to $100B",
+      "date_gst": "2026-12-08",
+      "starts_gst": "14:55",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "3925ab053dfc9064c80a",
+      "ens_key": "e41e35b146f498ac17d9",
+      "title": "Dubai IT – AI Edition Competition",
+      "date_gst": "2026-12-08",
+      "starts_gst": "15:00",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "c7860951656dee3d4764",
+      "ens_key": "4d112460f2efb4385e73",
+      "title": "From AI Strategy to AI at Scale: Can Governments Become AI-Native",
+      "date_gst": "2026-12-08",
+      "starts_gst": "15:00",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "4aa9b0cecc3c87354b0a",
+      "ens_key": "e2adb368c72d4808a3c8",
+      "title": "Make the Product Prove Itself",
+      "date_gst": "2026-12-08",
+      "starts_gst": "15:10",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "63be969ad37aced4860d",
+      "ens_key": "abd15980d278ba510c96",
+      "title": "Scaling AI Hardware from Factory Floor to Everyday Life",
+      "date_gst": "2026-12-08",
+      "starts_gst": "15:15",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "38912a32a892a25feeb6",
+      "ens_key": "8f8cd13f5a191febf435",
+      "title": "The Conversation in Your Head Is Costing Your Company: The 3C Challenge — Catch It. Confront It. Change It.",
+      "date_gst": "2026-12-08",
+      "starts_gst": "15:20",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "23a4b129af0ecb521619",
+      "ens_key": "84b4cbe7983bad8322ef",
+      "title": "MC Closing Remarks",
+      "date_gst": "2026-12-08",
+      "starts_gst": "15:30",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "bd4a3b61fa6e2575df7d",
+      "ens_key": "388b1f1f089a0d75b66b",
+      "title": "Capital, Policy and Ecosystems for Scaling Breakthrough Companies",
+      "date_gst": "2026-12-08",
+      "starts_gst": "15:35",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "16b7bc2f8e9b81c0666d",
+      "ens_key": "6b43707ac7af2355e46a",
+      "title": "LIVX – Longevity & Biotech Startup Pitch",
+      "date_gst": "2026-12-08",
+      "starts_gst": "15:40",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "73f9f2bad35696d2fe11",
+      "ens_key": "55511ecd567f5ac29892",
+      "title": "Break",
+      "date_gst": "2026-12-08",
+      "starts_gst": "15:45",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "fa8cd1f7efab03eb6945",
+      "ens_key": "f4f8695ad892c3fcb7c1",
+      "title": "AngelSpark Pitch Competition",
+      "date_gst": "2026-12-08",
+      "starts_gst": "16:00",
+      "stage": "Founders Space"
+    },
+    {
+      "main_key": "a821cf72f08174bd8cef",
+      "ens_key": "5a776e383b93841ee9a7",
+      "title": "Shark Island Gold Rush - Startup Pitches",
+      "date_gst": "2026-12-08",
+      "starts_gst": "16:00",
+      "stage": "Campfire"
+    },
+    {
+      "main_key": "9c9ee1ef38777193a8ad",
+      "ens_key": "82bd4050fdc4425d0335",
+      "title": "Sovereign AI Has a Front Door. Who Gets Through?",
+      "date_gst": "2026-12-08",
+      "starts_gst": "16:15",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "5ef51da5a188fa268d96",
+      "ens_key": "6e570c04d3f85c331f15",
+      "title": "The Young Falcons - Competition (University & School Edition)",
+      "date_gst": "2026-12-08",
+      "starts_gst": "16:15",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "4d75a833404ba188457c",
+      "ens_key": "6990a5b8a729e33ef8b4",
+      "title": "MC CLOSES",
+      "date_gst": "2026-12-08",
+      "starts_gst": "16:45",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "1004fa4742373444030b",
+      "ens_key": "04c87fbeb9da4f33b4c7",
+      "title": "The Business Case for Private Space in the UAE",
+      "date_gst": "2026-12-08",
+      "starts_gst": "17:00",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "c39bcfe00981e596b396",
+      "ens_key": "6f3c853a531fb72aac72",
+      "title": "Wrap Up",
+      "date_gst": "2026-12-08",
+      "starts_gst": "17:20",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "75362b3dd5731caac6d5",
+      "ens_key": "722351100af33f267789",
+      "title": "Launch and Announcement of the Dubai Mobility Challenge",
+      "date_gst": "2026-12-08",
+      "starts_gst": "17:30",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "f60c4a3eeb0a02cad096",
+      "ens_key": "0dfed56e4972b971b939",
+      "title": "MC Closing Remarks",
+      "date_gst": "2026-12-08",
+      "starts_gst": "17:40",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "ff64829c97c38aee745f",
+      "ens_key": "37978a5aaf9be537ceb1",
+      "title": "Breakfast Briefing: The New Tech Valley of Eurasia",
+      "date_gst": "2026-12-09",
+      "starts_gst": "09:00",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "f39ac6ef7aa18fc39f07",
+      "ens_key": "e88a8ebde750f114bf8b",
+      "title": "MC Opening Remarks",
+      "date_gst": "2026-12-09",
+      "starts_gst": "10:30",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "c5b247c348ae38cfbb94",
+      "ens_key": "8de0dad5b599f6f23242",
+      "title": "Brazilian HealthTech: Solutions for the UAE's Healthcare Future",
+      "date_gst": "2026-12-09",
+      "starts_gst": "10:35",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "e07ceb7ae24ee59b9fd3",
+      "ens_key": "2789c40feae8aed7176b",
+      "title": "MC Opening Remarks",
+      "date_gst": "2026-12-09",
+      "starts_gst": "11:00",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "bafe57a8e2119c2ff126",
+      "ens_key": "22ac85df5f4e822b584d",
+      "title": "WELCOME NOTE",
+      "date_gst": "2026-12-09",
+      "starts_gst": "11:00",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "f6e79ba79ae151975c30",
+      "ens_key": "bd41c6d24cb99681405e",
+      "title": "Digital governance, AI and partnerships for healthier societies",
+      "date_gst": "2026-12-09",
+      "starts_gst": "11:02",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "7597ca2739618a4e0366",
+      "ens_key": "51e59fc2292bb45b0d12",
+      "title": "From Brand to Creation: What’s Possible with Canva AI",
+      "date_gst": "2026-12-09",
+      "starts_gst": "11:05",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "3fb030430ad1842d3438",
+      "ens_key": "ff4d7f79c5434b6fcff2",
+      "title": "TiE Women MENA 2026 Finals - Introducing the TiE Women MENA Programme and the Five Finalists of 2026",
+      "date_gst": "2026-12-09",
+      "starts_gst": "11:05",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "9d0c772a883c3b522112",
+      "ens_key": "519ea69d19d670249503",
+      "title": "Welcome Address",
+      "date_gst": "2026-12-09",
+      "starts_gst": "11:10",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "598de5d157f559d22887",
+      "ens_key": "ce3ccec05f20a4190fa9",
+      "title": "The Longevity Market Opportunity",
+      "date_gst": "2026-12-09",
+      "starts_gst": "11:12",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "8f96aa7c9b3a979c235d",
+      "ens_key": "09885294241a93ec3354",
+      "title": "Opening Session – Sponsor Keynote",
+      "date_gst": "2026-12-09",
+      "starts_gst": "11:15",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "5a3471beb50c2c8c87c3",
+      "ens_key": "7bc8b3b99b06872c152d",
+      "title": "Partner Address",
+      "date_gst": "2026-12-09",
+      "starts_gst": "11:15",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "c08991c2c6c15738c3ef",
+      "ens_key": "e701485f02eb1817b59e",
+      "title": "Competition Format - Meet the Jury and the Finalists",
+      "date_gst": "2026-12-09",
+      "starts_gst": "11:20",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "ec0e1ce07e4da9c0de17",
+      "ens_key": "e114268c6257cbbc49d4",
+      "title": "AI, Drug Discovery and the Future of Precision Medicine",
+      "date_gst": "2026-12-09",
+      "starts_gst": "11:25",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "a7381543fd091318b826",
+      "ens_key": "c44c74e5ed3b3f70ae97",
+      "title": "Startup Pitch and Jury Q&A - Finalist 1: Maison Safqa",
+      "date_gst": "2026-12-09",
+      "starts_gst": "11:25",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "fed52dbfa37e2792803e",
+      "ens_key": "249b59dff313c2f99ca9",
+      "title": "Beyond the Idea: Building What Matters",
+      "date_gst": "2026-12-09",
+      "starts_gst": "11:35",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "4471c611af4567ee69dd",
+      "ens_key": "84e1d92bb3ef4a1f62b6",
+      "title": "Digitisation in UAE Banking - How Can Startups and SMEs Benefit From It?",
+      "date_gst": "2026-12-09",
+      "starts_gst": "11:35",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "5d1463b3b99a8e6336ad",
+      "ens_key": "9ef3f516ed6cdd509000",
+      "title": "Startup Pitch and Jury Q&A - Finalist 2: P-Vita",
+      "date_gst": "2026-12-09",
+      "starts_gst": "11:40",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "b3a4ab8cc1b0d5be24fe",
+      "ens_key": "dc23e1f1749951cc52e0",
+      "title": "UAE: Pioneering the region in longevity and healthspan",
+      "date_gst": "2026-12-09",
+      "starts_gst": "11:50",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "df9555f5c3e4e30e1ca7",
+      "ens_key": "24f7c609f856cdc1fbcd",
+      "title": "Mentorship Session: When You Have to Build the Market First",
+      "date_gst": "2026-12-09",
+      "starts_gst": "11:55",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "33971a9d06f41f288d30",
+      "ens_key": "bbe513f40af20c3e80f9",
+      "title": "Startup Pitch and Jury Q&A - Finalist 3: Qanooni AI",
+      "date_gst": "2026-12-09",
+      "starts_gst": "11:55",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "019d4bf630e08f9b18fd",
+      "ens_key": "e88e64a86e3527eb3c67",
+      "title": "Geeky Demos",
+      "date_gst": "2026-12-09",
+      "starts_gst": "12:00",
+      "stage": "Campfire"
+    },
+    {
+      "main_key": "06d1ac7d3e9e80e83658",
+      "ens_key": "defee5095f1f505c9fac",
+      "title": "From lab to market: Scaling Longevity Innovation",
+      "date_gst": "2026-12-09",
+      "starts_gst": "12:10",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "b093d4ea4fa50fccfade",
+      "ens_key": "6f37a89235498ef66a60",
+      "title": "Startup Pitch and Jury Q&A - Finalist 4: SCULP",
+      "date_gst": "2026-12-09",
+      "starts_gst": "12:10",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "ebe29d3484c68a4c5359",
+      "ens_key": "bcf68a918b8500b3b417",
+      "title": "Startup Pitch and Jury Q&A - Finalist 5: Trase",
+      "date_gst": "2026-12-09",
+      "starts_gst": "12:25",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "98ed73b1e6ec727732e0",
+      "ens_key": "6828a18a6cccbcd71215",
+      "title": "Youth Feud: AWS Youth Feud  Competition",
+      "date_gst": "2026-12-09",
+      "starts_gst": "12:25",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "bfaa37b8d91473464dd9",
+      "ens_key": "77b4e3db3ad80f8fc07d",
+      "title": "Supernova0X Pitch Competition – Series A Category",
+      "date_gst": "2026-12-09",
+      "starts_gst": "12:30",
+      "stage": "Founders Space"
+    },
+    {
+      "main_key": "e7588d06841485c2096d",
+      "ens_key": "733af556e0be95e9ac4c",
+      "title": "Liquidity Without an IPO",
+      "date_gst": "2026-12-09",
+      "starts_gst": "12:35",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "c3fd19f1fee0be280254",
+      "ens_key": "34c5f36cea2d2e896ea7",
+      "title": "Healthspan at Scale: The Future of Population Health",
+      "date_gst": "2026-12-09",
+      "starts_gst": "12:40",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "505bf047d1cb4ffd3b8f",
+      "ens_key": "6ac3dff84785b6c0f413",
+      "title": "Keynote Address",
+      "date_gst": "2026-12-09",
+      "starts_gst": "12:40",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "cb7793959cfaa9273b23",
+      "ens_key": "206327f06d9977b7ec7f",
+      "title": "In Conversation - Meet the Finalists",
+      "date_gst": "2026-12-09",
+      "starts_gst": "12:45",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "a9742f9060a2273f84d2",
+      "ens_key": "0c8c0eb3834b645fb370",
+      "title": "Closing Remarks",
+      "date_gst": "2026-12-09",
+      "starts_gst": "12:50",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "dbe462f5eb79b8a175da",
+      "ens_key": "6cc77ad1f1f64bc4c2cf",
+      "title": "Jury Remarks & Award Announcement",
+      "date_gst": "2026-12-09",
+      "starts_gst": "12:55",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "37611e4df64218389abd",
+      "ens_key": "bf5435e61347b4066a13",
+      "title": "The GTM Red Flags That Kill a Round",
+      "date_gst": "2026-12-09",
+      "starts_gst": "12:55",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "9a9131eb69933a861e6b",
+      "ens_key": "70968acc24817734c743",
+      "title": "Photo Opportunity",
+      "date_gst": "2026-12-09",
+      "starts_gst": "13:00",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "bc60f9e390d6a427fd88",
+      "ens_key": "24de8b08f9e4ff7293b8",
+      "title": "Live Performance from Desdemona Robot and Dr. Ben Goertzel",
+      "date_gst": "2026-12-09",
+      "starts_gst": "13:05",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "c4ba438c6d824f9836e1",
+      "ens_key": "540000a44b03192c0f0f",
+      "title": "Break",
+      "date_gst": "2026-12-09",
+      "starts_gst": "13:10",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "562446f9fc4c0dd42468",
+      "ens_key": "0d67a7b70ad4d3b0aadb",
+      "title": "The Capital Behind the Cure",
+      "date_gst": "2026-12-09",
+      "starts_gst": "13:10",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "91341dd779b39df8f1dd",
+      "ens_key": "cd9d800c92a1d192dffd",
+      "title": "What Should You Build if AGI Arrives in 5 Years?",
+      "date_gst": "2026-12-09",
+      "starts_gst": "13:10",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "ef6b2c151123757705d3",
+      "ens_key": "2e096a50e9d86e4c2696",
+      "title": "From Views to Valuations",
+      "date_gst": "2026-12-09",
+      "starts_gst": "13:25",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "8a1436649913a73bb0c5",
+      "ens_key": "c3481a50421c52c6c801",
+      "title": "Space as Infrastructure, Not Exploration",
+      "date_gst": "2026-12-09",
+      "starts_gst": "13:25",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "36e285c3c76494657e1b",
+      "ens_key": "ba4d63a501ec8be49957",
+      "title": "The longevity gold rush: Who profits from the business of keeping humans younger? ​",
+      "date_gst": "2026-12-09",
+      "starts_gst": "13:30",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "450946326e119405c781",
+      "ens_key": "fc4f2722ffceb61bef7a",
+      "title": "Emaratipreneur Panel Discussion: The rise of Emarati youth startups in the global innovation space.",
+      "date_gst": "2026-12-09",
+      "starts_gst": "13:40",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "55e290a7a03ebc1adb37",
+      "ens_key": "1caf880153b23ff998db",
+      "title": "Moving the Arabic Gaming Sector from Consumer Market to Producer Market",
+      "date_gst": "2026-12-09",
+      "starts_gst": "13:45",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "c723ddc09479a94bfae8",
+      "ens_key": "4742d3794b5c2fab74ae",
+      "title": "Setting the Standard for Evidence-based Longevity Medicine",
+      "date_gst": "2026-12-09",
+      "starts_gst": "13:50",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "adc1c4148efd66261dc8",
+      "ens_key": "1ccc117368d449c0664a",
+      "title": "Built Here - The Unicorn UAE Playbook",
+      "date_gst": "2026-12-09",
+      "starts_gst": "13:55",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "c05bd0c5474e9e5991e1",
+      "ens_key": "ed5de31bc46f01839f04",
+      "title": "Designing the world’s first future-proof longevity city",
+      "date_gst": "2026-12-09",
+      "starts_gst": "14:10",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "4cfcf97028e4d516d6b8",
+      "ens_key": "fa2835d345eb74c09f3a",
+      "title": "Built to Sell - Lessons from a Dubai Exit",
+      "date_gst": "2026-12-09",
+      "starts_gst": "14:15",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "6e3731a1f75dfb01b5e5",
+      "ens_key": "c4c58d2b06d4a7007028",
+      "title": "Amaya: From Pitch Deck to Investment Intelligence",
+      "date_gst": "2026-12-09",
+      "starts_gst": "14:30",
+      "stage": "Founders Space"
+    },
+    {
+      "main_key": "587e663361a6b3d2e922",
+      "ens_key": "58471e041c224e57ff9b",
+      "title": "Fantastic 50 Competition",
+      "date_gst": "2026-12-09",
+      "starts_gst": "14:30",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "c362828ddce513e4da44",
+      "ens_key": "e8bb1b990f9c42707cef",
+      "title": "Turning Back the Clock: Biological Age & Cellular Repair",
+      "date_gst": "2026-12-09",
+      "starts_gst": "14:30",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "856760267856f4d22ad9",
+      "ens_key": "56003cc21c3b9d218296",
+      "title": "Masterclass: Minds by Animoca Brands",
+      "date_gst": "2026-12-09",
+      "starts_gst": "14:35",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "19b3452bf7621b31ba0f",
+      "ens_key": "5a602d5d30a68410304c",
+      "title": "When a Creator Becomes a Company",
+      "date_gst": "2026-12-09",
+      "starts_gst": "14:35",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "195a1bbf82b6e1d1723f",
+      "ens_key": "f90962796dfedcc6d7fb",
+      "title": "Care that never clocks off: AI companions for an ageing world",
+      "date_gst": "2026-12-09",
+      "starts_gst": "14:50",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "168e944316b37f340c14",
+      "ens_key": "35e415484c41319b35f2",
+      "title": "Creators Unfiltered by Max Zaharenkov",
+      "date_gst": "2026-12-09",
+      "starts_gst": "14:55",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "48b952ce7543933eca90",
+      "ens_key": "d2516c592c9e90764be0",
+      "title": "Backers Pitch",
+      "date_gst": "2026-12-09",
+      "starts_gst": "15:00",
+      "stage": "Founders Space"
+    },
+    {
+      "main_key": "0d6ad6890fdacfec4f09",
+      "ens_key": "48a3178aadd3c0b8ef1b",
+      "title": "Pitch Perfect, by HelpBnk Dream Team",
+      "date_gst": "2026-12-09",
+      "starts_gst": "15:00",
+      "stage": "Campfire"
+    },
+    {
+      "main_key": "3cb9beca39468b2a2e5d",
+      "ens_key": "9f98d1048e019d1336f0",
+      "title": "Roundtable of Longevity Clinics",
+      "date_gst": "2026-12-09",
+      "starts_gst": "15:10",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "1adf679d4dfa4baac0dc",
+      "ens_key": "25b2192aa3276abc8f53",
+      "title": "Break",
+      "date_gst": "2026-12-09",
+      "starts_gst": "15:30",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "3105ce7c3336b57c6e16",
+      "ens_key": "7a5f079ceb8c9d60b6c6",
+      "title": "Stranger Networking",
+      "date_gst": "2026-12-09",
+      "starts_gst": "15:30",
+      "stage": "Campfire"
+    },
+    {
+      "main_key": "1cb99ebdaf62887e5aac",
+      "ens_key": "5fd63e8e9c6089b4f1e7",
+      "title": "Transformation of UAE’s campuses into entrepreneurship and employment accelerators",
+      "date_gst": "2026-12-09",
+      "starts_gst": "15:45",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "c1ec5027fe3c706dca73",
+      "ens_key": "98227360955e59b45ef3",
+      "title": "How To Design a Brand That Thinks, Makes and Learns",
+      "date_gst": "2026-12-09",
+      "starts_gst": "16:05",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "ad5c5affa0190fe7ff4a",
+      "ens_key": "c944357a64a3865ebebc",
+      "title": "MC Closes",
+      "date_gst": "2026-12-09",
+      "starts_gst": "16:25",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "ebedc4269eb4bbe2548f",
+      "ens_key": "acf77375b12bed6d7268",
+      "title": "MC Closing Remarks",
+      "date_gst": "2026-12-09",
+      "starts_gst": "16:25",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "6e2e119c6f1cbdf8a4cb",
+      "ens_key": "72517a5e01920c626767",
+      "title": "Mentoring Session for Shortlisted Finalists",
+      "date_gst": "2026-12-09",
+      "starts_gst": "16:30",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "b33c8975adb5e7d1507d",
+      "ens_key": "5282cb4f83e83acd4e15",
+      "title": "YouthX Quiz",
+      "date_gst": "2026-12-09",
+      "starts_gst": "16:35",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "3154b5911e84e1199d2d",
+      "ens_key": "4a37d8d853599fe4b3a9",
+      "title": "MC Closing Remarks",
+      "date_gst": "2026-12-09",
+      "starts_gst": "16:55",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "4879e5cc5d16e35256ae",
+      "ens_key": "65cf6554a8a7b6e13c01",
+      "title": "Wrap Up",
+      "date_gst": "2026-12-09",
+      "starts_gst": "17:25",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "a2949b5f5b2838648d0f",
+      "ens_key": "adae02a6753def7eeef7",
+      "title": "ScaleX Live",
+      "date_gst": "2026-12-10",
+      "starts_gst": "10:30",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "b9916f7bd7c334ebcbbe",
+      "ens_key": "c86d3c3e3043887da5f0",
+      "title": "Emiratipreneur MOU Signing Ceremony",
+      "date_gst": "2026-12-10",
+      "starts_gst": "11:00",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "2dae89bace15fb3796ea",
+      "ens_key": "c8696ed35223a40151a3",
+      "title": "MC Opening Remarks",
+      "date_gst": "2026-12-10",
+      "starts_gst": "11:00",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "f85ce73d53c53e171184",
+      "ens_key": "c6ecbe6829ad74bd4f04",
+      "title": "MC Opening Remarks",
+      "date_gst": "2026-12-10",
+      "starts_gst": "11:00",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "8b9c1e75ca9e97ee28aa",
+      "ens_key": "a62da599385c6e577c00",
+      "title": "MC OPENS",
+      "date_gst": "2026-12-10",
+      "starts_gst": "11:00",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "5c2accd3376f3229a718",
+      "ens_key": "c2287d7faab24c8d0121",
+      "title": "Chamber AI Hub – AI in Action. Business in Motion.",
+      "date_gst": "2026-12-10",
+      "starts_gst": "11:05",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "7d3745495f7741eafe44",
+      "ens_key": "3681cd8d7ff5cdb2ebb4",
+      "title": "The Next Billion in AI Value",
+      "date_gst": "2026-12-10",
+      "starts_gst": "11:05",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "b0e9e49fc938eae0a761",
+      "ens_key": "4c333690ac4dd9122ea0",
+      "title": "The Rise of The Next Innovation Economy",
+      "date_gst": "2026-12-10",
+      "starts_gst": "11:05",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "300cd0b3277b96226faf",
+      "ens_key": "7e2c055d1284dcad2b79",
+      "title": "From Pilot to Production to Capital",
+      "date_gst": "2026-12-10",
+      "starts_gst": "11:15",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "49cfd9e5c74f6b7df001",
+      "ens_key": "503d1fe4c2bf92985934",
+      "title": "India Central Spotlight: The Rise of the Next Innovation Economy",
+      "date_gst": "2026-12-10",
+      "starts_gst": "11:15",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "dcb3f37f39e7637d3fb9",
+      "ens_key": "188c42b6cf5f3e7e9c7c",
+      "title": "How is the UAE Government empowering Youth to become global entrepreneurs",
+      "date_gst": "2026-12-10",
+      "starts_gst": "11:30",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "f848ceb8b4d6f4458f2c",
+      "ens_key": "e35245daa80e8850656f",
+      "title": "How Institutional Capital is Navigating Today's Market",
+      "date_gst": "2026-12-10",
+      "starts_gst": "11:35",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "2c143948a4da63943612",
+      "ens_key": "c1ef62f2cd8e5a69c3ee",
+      "title": "Retention Is the New Growth",
+      "date_gst": "2026-12-10",
+      "starts_gst": "11:35",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "b88688ff78409d9688f2",
+      "ens_key": "c84bdca40b8a672a85be",
+      "title": "Crossroads of Capital, Technology & Entrepreneurship",
+      "date_gst": "2026-12-10",
+      "starts_gst": "11:40",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "576a1cf6f0a4e65cd287",
+      "ens_key": "3f27659ebf75fa8993e8",
+      "title": "Emerging Economies Spotlight",
+      "date_gst": "2026-12-10",
+      "starts_gst": "11:55",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "4cd0cab44e2beaa448af",
+      "ens_key": "cbfd747059589dccd4bb",
+      "title": "The Flat Round Is the New Up Round",
+      "date_gst": "2026-12-10",
+      "starts_gst": "11:55",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "c260a16d772da43b8474",
+      "ens_key": "a8be420b4e6ec06cc3e8",
+      "title": "Founder Showcase",
+      "date_gst": "2026-12-10",
+      "starts_gst": "12:00",
+      "stage": "Founders Space"
+    },
+    {
+      "main_key": "c33fcaebaa8e498c3083",
+      "ens_key": "fe83ee6f1f43ac0ac24c",
+      "title": "Meet the Founders by the Fireside",
+      "date_gst": "2026-12-10",
+      "starts_gst": "12:00",
+      "stage": "Campfire"
+    },
+    {
+      "main_key": "c1eb8abaadf9e0c89783",
+      "ens_key": "a00b979c2f14b7ab1e65",
+      "title": "From Pre-Seed to IPO or Acquisition: Who Funds the Climb?",
+      "date_gst": "2026-12-10",
+      "starts_gst": "12:15",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "d17ea0acacb648188d71",
+      "ens_key": "f6c22abf43e28db47d01",
+      "title": "The UAE's Next Million Businesses: Who Will Build Them and Who Will Serve Them?",
+      "date_gst": "2026-12-10",
+      "starts_gst": "12:15",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "b73e3f1fc771329792cb",
+      "ens_key": "160d2c4150bba1016317",
+      "title": "YouthX Debate",
+      "date_gst": "2026-12-10",
+      "starts_gst": "12:25",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "3920ccc64e5f39348796",
+      "ens_key": "b626bed11eccaa755e71",
+      "title": "Own the Problem, Own the Category - Why Big Exits Start with a Sharp Problem?",
+      "date_gst": "2026-12-10",
+      "starts_gst": "12:35",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "aee7664e3779020a19d3",
+      "ens_key": "71b55a80b10001376514",
+      "title": "Who Pays for Deep Tech to Be Trusted?",
+      "date_gst": "2026-12-10",
+      "starts_gst": "12:35",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "e496f170a93b6c934fd7",
+      "ens_key": "056d914bb71fa6940317",
+      "title": "Machines with Money",
+      "date_gst": "2026-12-10",
+      "starts_gst": "12:40",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "71a725b54766981b9783",
+      "ens_key": "c0656fb153746beeb4eb",
+      "title": "The Humanoid at Work - Can We Collaborate Safely and Will Robots Replace Humans?",
+      "date_gst": "2026-12-10",
+      "starts_gst": "13:00",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "f4b1a9a80486f5ee4021",
+      "ens_key": "3c11cfdc20f776bb2f70",
+      "title": "The Next Intelligence Costs More Than Code: Who Pays to Build What Comes Next?",
+      "date_gst": "2026-12-10",
+      "starts_gst": "13:05",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "fab1d8f8464db02f405c",
+      "ens_key": "208cfe16d6a5d9424660",
+      "title": "Break",
+      "date_gst": "2026-12-10",
+      "starts_gst": "13:10",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "776fc693d41495ac5fe2",
+      "ens_key": "4d100a5622472696d897",
+      "title": "The Shop Floor Is a Startup Lab",
+      "date_gst": "2026-12-10",
+      "starts_gst": "13:20",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "8e7198c5c6a049e40525",
+      "ens_key": "0f653433a6d75f6f2d11",
+      "title": "Who Owns the Science? Getting Technology Out of the Lab",
+      "date_gst": "2026-12-10",
+      "starts_gst": "13:30",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "139233d061cb7635e694",
+      "ens_key": "2eca76a2bc13066384aa",
+      "title": "What Holds When Copying Is Cheap?",
+      "date_gst": "2026-12-10",
+      "starts_gst": "13:35",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "463e8e17f184724a5a6f",
+      "ens_key": "12751487ece334400a30",
+      "title": "Competition: YouthX Future Builders (Inspired by H.H. Sheikh Mohammed)",
+      "date_gst": "2026-12-10",
+      "starts_gst": "13:40",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "c1c3d51c753ba0a0691d",
+      "ens_key": "0a1d537dd07e162d027f",
+      "title": "Live Performance from Desdemona Robot and Dr. Ben Goertzel",
+      "date_gst": "2026-12-10",
+      "starts_gst": "13:40",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "8616457806bed4f672df",
+      "ens_key": "f4e6d1b307666e8b8a6e",
+      "title": "The AGI Cheque: Who Writes It and Who Carries the Risk?",
+      "date_gst": "2026-12-10",
+      "starts_gst": "13:45",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "c549a05ca1c50c5154f7",
+      "ens_key": "2946cccd7cd82e82ba34",
+      "title": "Ask Me Anything with Yitz Isaac Applbaum, Chairman, Kinetica Ventures",
+      "date_gst": "2026-12-10",
+      "starts_gst": "13:55",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "d04b48fa0895866a7c6c",
+      "ens_key": "662c8d1637c8a9806e30",
+      "title": "Fresh Capital, Fresh Corridors - How New Funds Are Powering Scale-Ups and Growth",
+      "date_gst": "2026-12-10",
+      "starts_gst": "14:00",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "0f48f32605be798bc680",
+      "ens_key": "75c765d5024d0cb52c08",
+      "title": "Pitch Perfect, by HelpBnk Dream Team",
+      "date_gst": "2026-12-10",
+      "starts_gst": "14:00",
+      "stage": "Campfire"
+    },
+    {
+      "main_key": "1cf3d1913302df0e5923",
+      "ens_key": "137597e767a46565f476",
+      "title": "From Pilot to Production",
+      "date_gst": "2026-12-10",
+      "starts_gst": "14:05",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "c52fffa6f492af9a8389",
+      "ens_key": "8c8c30724a064b0dcd8d",
+      "title": "Beyond LLMs - How World Models Let AI Run Real Businesses",
+      "date_gst": "2026-12-10",
+      "starts_gst": "14:15",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "d6b0b9ed99a83c8d4edd",
+      "ens_key": "89f669be67bb4e3f0871",
+      "title": "Young Leaders in the UAE’s Creative Economy Space",
+      "date_gst": "2026-12-10",
+      "starts_gst": "14:15",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "0e141bbc42d0c2e6aa60",
+      "ens_key": "3744b27d8d2129d79d20",
+      "title": "Strategy First, Rulebook Later: What Azerbaijan Is Building for AI",
+      "date_gst": "2026-12-10",
+      "starts_gst": "14:25",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "fa1bab2ca2afdcb086c2",
+      "ens_key": "d2291fe3cd82197e570f",
+      "title": "Meet the Founders by the Fireside",
+      "date_gst": "2026-12-10",
+      "starts_gst": "14:30",
+      "stage": "Campfire"
+    },
+    {
+      "main_key": "ec36f687211c7b97a14b",
+      "ens_key": "09b93c9e5a679c053335",
+      "title": "Why Bet on Canada? Diverse Founders, Global Innovation",
+      "date_gst": "2026-12-10",
+      "starts_gst": "14:30",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "c68f4b8c05d624d16ee6",
+      "ens_key": "9f1a286651264935c55d",
+      "title": "Home Court Advantage: Winning the Middle East Before the World",
+      "date_gst": "2026-12-10",
+      "starts_gst": "14:40",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "b7d838e5568e12804c70",
+      "ens_key": "cca452c9642f7ca13aba",
+      "title": "AQUAME: The Future of Hydration – Turning Everyday Wellness into Data-Driven Intelligence",
+      "date_gst": "2026-12-10",
+      "starts_gst": "15:00",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "da1d8f5488452a551ee1",
+      "ens_key": "f2b7e6d9c6f1530e5d7c",
+      "title": "Build to Capital: Meet the Builders",
+      "date_gst": "2026-12-10",
+      "starts_gst": "15:00",
+      "stage": "Campfire"
+    },
+    {
+      "main_key": "d34a56a78d8654b91ab3",
+      "ens_key": "fe919c3dd94c56da2a67",
+      "title": "Interactive Workshop: T3 AI – AI Tools, Trends and Tips for Youth Skills & Career Development",
+      "date_gst": "2026-12-10",
+      "starts_gst": "15:05",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "c949d98a92209fb867e4",
+      "ens_key": "78843b865edde9044863",
+      "title": "Astana Hub and IT Park Demo Day: Welcome & Opening Remarks",
+      "date_gst": "2026-12-10",
+      "starts_gst": "15:10",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "87092f1ac5fb40f2664e",
+      "ens_key": "57f57b3236309a64f4fd",
+      "title": "From AI Pilot To Measured Value",
+      "date_gst": "2026-12-10",
+      "starts_gst": "15:15",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "c17c0c83d9a06d25d4bf",
+      "ens_key": "64138f8201dfe4989135",
+      "title": "Company Showcase",
+      "date_gst": "2026-12-10",
+      "starts_gst": "15:20",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "f9fd4cbb167f509256a7",
+      "ens_key": "820619aed5ea5e8feb6a",
+      "title": "Supernova0X Finals",
+      "date_gst": "2026-12-10",
+      "starts_gst": "15:30",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "d7b63f9d4b9a2b58b695",
+      "ens_key": "9c099680d4ea04725e1b",
+      "title": "Break",
+      "date_gst": "2026-12-10",
+      "starts_gst": "15:50",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "875699294e09a6f9a246",
+      "ens_key": "fae915b552f55ac36202",
+      "title": "Communities as a Go-To-Market Tool",
+      "date_gst": "2026-12-10",
+      "starts_gst": "15:55",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "bd34581168deccc43996",
+      "ens_key": "e7faaa57dd95b059a509",
+      "title": "YouthX Talks",
+      "date_gst": "2026-12-10",
+      "starts_gst": "16:05",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "93a8b8f5943bca53ba01",
+      "ens_key": "1d0bf08a959ee3cc42e6",
+      "title": "Central Asia x UAE: The Next Corridor for Innovation",
+      "date_gst": "2026-12-10",
+      "starts_gst": "16:15",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "c28445c3e7ca130dbde7",
+      "ens_key": "9489f67feecc7aba172a",
+      "title": "MC Closing Remarks",
+      "date_gst": "2026-12-10",
+      "starts_gst": "16:15",
+      "stage": "GTM Lab"
+    },
+    {
+      "main_key": "bbd8c6a8106a4bf98dac",
+      "ens_key": "75bd1ad7dbede59493aa",
+      "title": "Closing Remarks",
+      "date_gst": "2026-12-10",
+      "starts_gst": "16:55",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "2991cd363978659dcf4c",
+      "ens_key": "e8fc29c5e5b622a77379",
+      "title": "YouthX Awards",
+      "date_gst": "2026-12-10",
+      "starts_gst": "16:55",
+      "stage": "YouthX"
+    },
+    {
+      "main_key": "da55f902dcacce652793",
+      "ens_key": "4a6fea481258b22ed1ca",
+      "title": "MC Closing Remarks",
+      "date_gst": "2026-12-10",
+      "starts_gst": "17:10",
+      "stage": "Scale.It Stage"
+    },
+    {
+      "main_key": "83e2e7f5d55d5cd817df",
+      "ens_key": "8446e380bdbcd667b360",
+      "title": "MC CLOSES",
+      "date_gst": "2026-12-10",
+      "starts_gst": "17:30",
+      "stage": "Mashreq Neo Biz Stage"
+    },
+    {
+      "main_key": "aa4461e83c72f3c883e2",
+      "ens_key": "006565d6222a70094fd0",
+      "title": "Wrap Up",
+      "date_gst": "2026-12-10",
+      "starts_gst": "17:30",
+      "stage": "YouthX"
+    }
+  ],
+  "ambiguous": []
+}

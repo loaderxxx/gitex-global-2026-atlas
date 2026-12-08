@@ -48,9 +48,16 @@
 - **10 декабря · Supernova 0X: финал** (Expand North Star). Питчи отобранных команд; список полуфиналистов не равен списку финалистов. [Источник](https://expandnorthstar.com/supernova-0X) · в программе.
 - **10 декабря · 10:30 / 11:45 / 14:30 · AWS Academy Learn Day** (AWS). RAG, агентные системы и Bedrock AgentCore. [Источник](https://www.gitex.com/aws-training) · в программе.
 - **10 декабря · 13:00–14:00 · MCP и координация агентов** — Firas Ben Hassan (Allianz Technology). Управление инструментами, доступом и наблюдаемостью. [Источник](https://fliphtml5.com/ecetg/chdq/) · предварительная программа.
-- **10 декабря · 14:30–15:10 · Agentic Reality Check** — Andreas Horn; Hadi Kotaich; Ahmad Chamseddine; Fatemeh Ahmadi Zeleti; Rana Alkhoury Maroun (Human in the Loop; Meta; ThalerTech; University of Galway). Надёжность агентов и допустимая автономия. [Источник](https://fliphtml5.com/ecetg/chdq/) · предварительная программа.
+- **10 декабря · 13:50–14:30 · Agentic Reality Check** — Andreas Horn; Hadi Kotaich; Fatemeh Ahmadi Zeleti; Rana Alkhoury Maroun (Human in the Loop; Meta; ThalerTech; University of Galway). Надёжность агентов и допустимая автономия. [Источник](https://www.gitex.com/agenda)
 - **10 декабря · 14:00–17:00 · Alibaba Cloud Summit** — Eric Wan; Haishan Wu; Ming Shi; Frank Qiao; William Yao (Alibaba Cloud; Zand; Qoder; QwenWork). Корпоративные кейсы, вычисления и инструменты разработки. [Источник](https://fliphtml5.com/ecetg/chdq/) · предварительная программа.
 - **10 декабря · 15:15–17:00 · Central Asia Innovation Demo Day** (Astana Hub; IT Park Uzbekistan). Презентации стартапов из Центральной Азии. [Источник](https://www.gitex.com/beyondthehalls-side-events) · в программе.
 - **11 декабря · 10:00–17:00 · AWS Academy Build Day** (AWS). Второй практический день. [Источник](https://www.gitex.com/aws-training) · в программе.
 
 Предварительные времена в таблице не заменяют актуальную программу. Для Лиры приоритет — агентные инструменты AWS, MCP и надёжность агентов. Для Lyra Cinema — сессия Particle6 об ИИ-персонаже. Для партнёрств — North Star и Central Asia Demo Day.
+
+
+## Expanded catalogue / Расширенный каталог
+
+- [Datasets and coverage / Данные и покрытие](extension/README.md)
+- [Cross-event analysis (EN)](CROSS-ANALYSIS.en.md) · [Сравнительный анализ (RU)](CROSS-ANALYSIS.ru.md)
+- [Companion atlas (EN)](https://github.com/loaderxxx/abu-dhabi-finance-week-2026-atlas/blob/main/README.en.md) · [Второй атлас (RU)](https://github.com/loaderxxx/abu-dhabi-finance-week-2026-atlas/blob/main/README.ru.md)

@@ -1,0 +1,355 @@
+{
+  "retrieved_at_utc": "2026-12-08T20:50:23.430291+00:00",
+  "directory_url": "https://exhibitors.gitex.com/gitex-global-2026/Exhibitor",
+  "records": 297,
+  "requests": 49,
+  "alphabetical_pages_completed": 24,
+  "keyword_queries_completed": 25,
+  "coverage": "bounded alphabetical prefix plus targeted public searches; not exhaustive or verified attendance",
+  "stopped": null,
+  "trace": [
+    {
+      "lane": "alphabetical",
+      "offset": 0,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 10,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 20,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 30,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 40,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 50,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 60,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 70,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 80,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 90,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 100,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 110,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 120,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 130,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 140,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 150,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 160,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 170,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 180,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 190,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 200,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 210,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 220,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "alphabetical",
+      "offset": 230,
+      "query": "",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "OpenAI",
+      "http_code": 200,
+      "rows": 8
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "Microsoft",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "G42",
+      "http_code": 200,
+      "rows": 6
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "Amazon Web Services",
+      "http_code": 200,
+      "rows": 3
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "NVIDIA",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "Oracle",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "Siemens",
+      "http_code": 200,
+      "rows": 5
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "Alibaba",
+      "http_code": 200,
+      "rows": 2
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "Google",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "Huawei",
+      "http_code": 200,
+      "rows": 10
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "Nexthink",
+      "http_code": 200,
+      "rows": 1
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "Tahaluf",
+      "http_code": 200,
+      "rows": 1
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "Khazna",
+      "http_code": 200,
+      "rows": 1
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "Legora",
+      "http_code": 200,
+      "rows": 1
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "SingularityNET",
+      "http_code": 200,
+      "rows": 0
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "Core42",
+      "http_code": 200,
+      "rows": 1
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "VAST Data",
+      "http_code": 200,
+      "rows": 1
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "Digital Dubai",
+      "http_code": 200,
+      "rows": 2
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "SandboxAQ",
+      "http_code": 200,
+      "rows": 0
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "Zand",
+      "http_code": 200,
+      "rows": 0
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "Tencent",
+      "http_code": 200,
+      "rows": 1
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "Workday",
+      "http_code": 200,
+      "rows": 2
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "Giga Computing",
+      "http_code": 200,
+      "rows": 1
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "Emaar",
+      "http_code": 200,
+      "rows": 1
+    },
+    {
+      "lane": "keyword",
+      "offset": 0,
+      "query": "IBM",
+      "http_code": 200,
+      "rows": 7
+    }
+  ]
+}

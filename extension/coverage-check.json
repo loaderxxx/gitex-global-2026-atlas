@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "raw_agenda_cards": 578,
+  "normalized_sessions": 386,
+  "normalized_session_speaker_relations": 714,
+  "raw_session_speaker_relations": 1049,
+  "distinct_raw_name_org_pairs": 499,
+  "cross_lists_merged": 192,
+  "exhibitor_sample": 297,
+  "exhibitor_countries": 40,
+  "supplemental_website_profiles": 27,
+  "supplemental_website_links": 27,
+  "reviewed_news_or_notice_records": 22,
+  "media_and_programme_links": 12,
+  "unknown_stage": 1,
+  "sessions_without_named_speaker": 62,
+  "public_volunteer_cards_verified": 0,
+  "source_date_pair_counts": {
+    "Expand North Star 2026-12-08": 64,
+    "Expand North Star 2026-12-09": 68,
+    "Expand North Star 2026-12-10": 60,
+    "GITEX Global 2026-12-07": 26,
+    "GITEX Global 2026-12-08": 64,
+    "GITEX Global 2026-12-09": 62,
+    "GITEX Global 2026-12-10": 42
+  },
+  "scope": "partial public evidence, no actual-attendance claim"
+}
