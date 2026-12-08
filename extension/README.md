@@ -20,6 +20,10 @@ This is a local working snapshot of public programmes in Dubai, 7–11 December 
 
 The two organisers cross-list Expand North Star cards. A merge required identical title, local date, start/end, one unique pairing and the corresponding named stage embedded in GITEX's venue metadata. Both official source URLs and underlying keys survive. Participants, session roles and organisations are as published, not inferred. No named professional volunteer register was found in the accessible sources; zero volunteer entries means unverified, not no volunteers. Closed and approval-only streams are indexed by their public links only.
 
+## Читать в атласе / Read in the atlas
+
+[Программа](../atlas/programme.ru.md) · [Programme](../atlas/programme.en.md) · [Люди](../atlas/profiles.ru.md) · [People](../atlas/profiles.en.md) · [Организации](../atlas/organisations.ru.md) · [Organisations](../atlas/organisations.en.md) · [Медиа](../atlas/media.ru.md) · [Media](../atlas/media.en.md)
+
 ## Cross-atlas leads / Темы для сопоставления
 
 - **Sovereign AI and capital**: GITEX opening coverage and Khazna/G42 distinguish capacity under commissioning from commitments and forecasts. ADFW discussions of capital deployment and asset management can be compared, not assumed to finance those facilities.

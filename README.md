@@ -10,6 +10,8 @@
 
 **Snapshot / Срез: 8 December 2026.** Times / время: UAE local time (GST, UTC+4).
 
+[Программа / Programme](atlas/programme.en.md) · [Профили / Profiles](atlas/profiles.en.md) · [Организации / Organisations](atlas/organisations.en.md) · [Стартапы / Startups](atlas/supernova.md) · [Медиа / Media](atlas/media.en.md)
+
 [English timeline (CSV)](data/timeline.en.csv) · [Хронология по-русски (CSV)](data/timeline.csv) · [Source index / Источники](data/links.csv)
 
 
