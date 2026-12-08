@@ -77,3 +77,41 @@ Dubai transport and infrastructure authority. Announced 13 exhibition initiative
 Dubai electricity and water utility. Announced agent-based demonstrations at Hall 21 / B50.
 
 [Organisation site](https://www.dewa.gov.ae/en/) · [Event evidence](https://www.dewa.gov.ae/en/about-us/media-publications/latest-news/2026/12/dewa-to-showcase-practical-applications-of-its-latest-ai-models-at-gitex-global-2026)
+
+## Organiser, venue and partners
+
+### inD
+
+Organiser of GITEX Global and Expand North Star. [Website](https://ind-group.com/) · [Role source](https://www.gitex.com/media/gitex-global-2026-opens-with-gitex-summit-as-industry-powerhouses-address-defining-opportunities-of-the-ai-economy)
+
+### Dubai World Trade Centre
+
+Opening summit venue and trade-centre operator; distinct from the organiser. [Website](https://www.dwtc.com/) · [Role source](https://dwtc.com/en/press/dubai-event-security-committee-and-dwtc-announce-comprehensive-venue-readiness-plans-for-gitex-global-2026/)
+
+### ApexBrasil
+
+Expand North Star country partner; Brazil's trade and investment promotion agency. [Website](https://apexbrasil.com/) · [Role source](https://expandnorthstar.com/)
+
+### Dubai Chamber of Digital Economy
+
+Expand North Star digital-economy partner; digital-economy business chamber. [Website](https://www.dubaichamberdigital.com/en/) · [Role source](https://expandnorthstar.com/)
+
+### Mashreq NEO Biz
+
+Expand North Star main-stage partner; digital business banking brand. [Website](https://www.mashreq.com/en/uae/neobiz/) · [Role source](https://expandnorthstar.com/)
+
+### Oraseya Capital
+
+Expand North Star Investor Forum partner; Dubai venture-capital investor. [Website](https://oraseyacapital.com/) · [Role source](https://expandnorthstar.com/)
+
+### Sandbox Dubai
+
+Expand North Star regulatory-innovation partner; regulatory testbed. [Website](https://sandboxdubai.gov.ae/) · [Role source](https://expandnorthstar.com/)
+
+### du Business
+
+Expand North Star official telecom partner; business telecom services. [Website](https://www.du.ae/business) · [Role source](https://expandnorthstar.com/)
+
+## Speaker affiliations
+
+Reported organisation labels, not an exhibitor list. Each affiliation links to its associated speaker cards. [Search and data](../data/entities/README.md).

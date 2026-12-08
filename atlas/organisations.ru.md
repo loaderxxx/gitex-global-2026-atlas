@@ -77,3 +77,41 @@
 Коммунальная компания Дубая по электроэнергии и воде. Заявила демонстрации агентных сервисов в Hall 21 / B50.
 
 [Сайт организации](https://www.dewa.gov.ae/en/) · [Источник о событии](https://www.dewa.gov.ae/en/about-us/media-publications/latest-news/2026/12/dewa-to-showcase-practical-applications-of-its-latest-ai-models-at-gitex-global-2026)
+
+## Организатор, площадки и партнёры
+
+### inD
+
+Организатор GITEX Global и Expand North Star. [Сайт](https://ind-group.com/) · [Источник роли](https://www.gitex.com/media/gitex-global-2026-opens-with-gitex-summit-as-industry-powerhouses-address-defining-opportunities-of-the-ai-economy)
+
+### Dubai World Trade Centre
+
+Площадка саммита открытия и оператор выставочной инфраструктуры; не путать с организатором. [Сайт](https://www.dwtc.com/) · [Источник роли](https://dwtc.com/en/press/dubai-event-security-committee-and-dwtc-announce-comprehensive-venue-readiness-plans-for-gitex-global-2026/)
+
+### ApexBrasil
+
+Партнёр Expand North Star по стране; агентство продвижения торговли и инвестиций Бразилии. [Сайт](https://apexbrasil.com/) · [Источник роли](https://expandnorthstar.com/)
+
+### Dubai Chamber of Digital Economy
+
+Партнёр Expand North Star по цифровой экономике; профильная бизнес-палата. [Сайт](https://www.dubaichamberdigital.com/en/) · [Источник роли](https://expandnorthstar.com/)
+
+### Mashreq NEO Biz
+
+Партнёр главной сцены Expand North Star; цифровой банкинг для бизнеса. [Сайт](https://www.mashreq.com/en/uae/neobiz/) · [Источник роли](https://expandnorthstar.com/)
+
+### Oraseya Capital
+
+Партнёр Investor Forum Expand North Star; венчурный инвестор из Дубая. [Сайт](https://oraseyacapital.com/) · [Источник роли](https://expandnorthstar.com/)
+
+### Sandbox Dubai
+
+Партнёр Expand North Star по регуляторным инновациям; регуляторная песочница. [Сайт](https://sandboxdubai.gov.ae/) · [Источник роли](https://expandnorthstar.com/)
+
+### du Business
+
+Официальный телеком-партнёр Expand North Star; услуги связи для бизнеса. [Сайт](https://www.du.ae/business) · [Источник роли](https://expandnorthstar.com/)
+
+## Аффилиации спикеров
+
+Публичные метки принадлежности, не список экспонентов: переходы к карточкам спикеров внутри атласа. [Поиск и данные](../data/entities/README.md).

@@ -1,0 +1,137 @@
+# G–L · Люди / People
+
+[Общий указатель / Main index](people-index.md) · [A–F](people-index-a-f.md) · [G–L](people-index-g-l.md) · [M–R](people-index-m-r.md) · [S–Z / +](people-index-s-z.md)
+
+**131 внутренних карточек / internal cards.** ◆ отдельный отчёт о выступлении; ✓ отдельный профессиональный источник. / ◆ separate recap evidence; ✓ direct professional source.
+
+- [Dr. Hinda Daggag](people/p-hinda-daggag-3679ec88ab32.md) · PureHealth
+- [Dr. Hussam Al Hamadi](people/p-hussam-al-hamadi-0cc8c94b8ee7.md) · University of Dubai
+- [Dr. Jaffer Khan](people/p-jaffer-khan-97c10545e379.md) · AEON Clinic
+- [Dr. Jeanette Epps](people/p-jeanette-epps-e7f662680c8a.md) · The Bolden Group
+- [Dr. Judhi Prasetyo](people/p-judhi-prasetyo-b4e2c0a3d4fd.md) · Middlesex University Dubai
+- [Dr. Kanchi Das](people/p-kanchi-das-c5c1131d81d4.md) · Mentormind
+- [Dr. Lydia Kostopoulos](people/p-lydia-kostopoulos-d0d59f3eaac0.md) · Abundance Studio
+- [Gary Marcus](people/p-gary-marcus-8059b2c09f73.md) · NYU · ◆
+- [Gary Smith](people/p-gary-smith-fd2f9902a3bc.md) · NextGen Founders Hub
+- [Gaurav Biswas](people/p-gaurav-biswas-ab4d78326984.md) · TruKKer
+- [Gautier Cloix](people/p-gautier-cloix-934f31bd8d86.md) · H Company
+- [George Osborne](people/p-george-osborne-d657ba772c2e.md) · OpenAI / OpenAI for Countries · ◆
+- [Georgia Nomikou](people/p-georgia-nomikou-f943a30c6c34.md) · City of Santorini
+- [Georgios Kioumourtzis](people/p-georgios-kioumourtzis-98028e7edd44.md) · Ianus Technologies Ltd
+- [Georgios Partasides](people/p-georgios-partasides-21d42268a1f5.md) · Embassy of Cyprus
+- [Ghazal Al Sakaal](people/p-ghazal-al-sakaal-e82b304d648a.md) · Mashreq Neo Biz
+- [Gilles Backhus](people/p-gilles-backhus-6bbc25546788.md) · Tensordyne
+- [Gionni Sessa](people/p-gionni-sessa-0e3ecd92f942.md) · First Abu Dhabi Bank
+- [Gisselle Ruiz Lanza](people/p-gisselle-ruiz-lanza-550fe29d33bc.md) · Intel Corporation
+- [Gisselle Ruiz Lanza](people/p-gisselle-ruiz-lanza-4fcb5f142ae1.md) · Intel · ✓
+- [Gizzat Baitursynov](people/p-gizzat-baitursynov-1c50cd0b264b.md) · Ministry of Artificial Intelligence and Digital Development
+- [Gleb Morgachev](people/p-gleb-morgachev-1d9fa534ac77.md) · GONKA
+- [Gregg Pearce](people/p-gregg-pearce-9244a16e8da6.md) · du
+- [Gregory Wilson](people/p-gregory-wilson-e30becba46a1.md) · Whirlpool Corporation
+- [Guilherme Kishida](people/p-guilherme-kishida-18b076292a84.md) · Goliath Technology
+- [Gurmeet Singh](people/p-gurmeet-singh-8ea6581a88fc.md) · Electronics and Computer Software Export Promotion Council (ESC)
+- [H.E. Ģirts Jaunzems](people/p-girts-jaunzems-241277b64bd7.md) · Republic of Latvia
+- [Hadi Anwar](people/p-hadi-anwar-429f936b3236.md) · CPX
+- [Hadi Kotaich](people/p-hadi-kotaich-706ef7dda59b.md) · Meta
+- [Haishan Wu](people/p-haishan-wu-f4fc24e06892.md) · Zand
+- [Haishan Wu](people/p-haishan-wu-7f614f8300db.md)
+- [Hamed Al Zubaidi](people/p-hamed-al-zubaidi-0f76ad066c88.md) · General Civil Aviation Authority
+- [Hamid Nangialay](people/p-hamid-nangialay-01a5d0a2e73e.md) · 919
+- [Hamza Naqshbandi](people/p-hamza-naqshbandi-9b813241430d.md) · Adobe
+- [Hamzeh Shaghlil](people/p-hamzeh-shaghlil-d0ca51f858bd.md) · Tencent Cloud
+- [Hani Bani Amer](people/p-hani-bani-amer-c36d77fcefbb.md) · Al Etihad Payments
+- [Haon Park](people/p-haon-park-9e48f6f73913.md) · AIM Intelligence
+- [Harke Harkema](people/p-harke-harkema-fbd82052a07d.md) · Snowflake
+- [Harsh Jha](people/p-harsh-jha-07da1ca2f01e.md) · Thrifty AI
+- [Hasan Haider](people/p-hasan-haider-ab889199191e.md) · Plus VC
+- [Hassan Ali Abdulla Ibrahim Alnoon](people/p-hassan-ali-abdulla-ibrahim-alnoon-28b7c2ef2ce2.md) · Spark Studios
+- [Hassan Alnaqbi](people/p-hassan-alnaqbi-e3a5102af435.md) · Khazna Data Centers
+- [Hend AlAbbar](people/p-hend-alabbar-b18a85b17470.md) · Dubai Health
+- [Hon. Babajide Sanwo-Olu](people/p-hon-babajide-sanwo-olu-f9f9ac64b2a9.md) · Lagos State Government
+- [Hossam Hamdy](people/p-hossam-hamdy-4e86930830ca.md) · Harness
+- [Huma Imdad](people/p-huma-imdad-6841b39c97f3.md) · Heriot-Watt University Dubai
+- [Humayun Mohammad](people/p-humayun-mohammad-b3a3a399aac2.md) · BMC Software
+- [Husameldin Mukhtar](people/p-husameldin-mukhtar-48d5666e7a26.md) · University of Dubai
+- [Hussain Dibas](people/p-hussain-dibas-b6f09eb54dcc.md) · Adobe
+- [Hussien Mostafa Ezzalden](people/p-hussien-mostafa-ezzalden-1c3e70bea69f.md) · Global Innovation & Entrepreneurship Company L.L.C
+- [Ilman Shazhaev](people/p-ilman-shazhaev-fc75938fb67c.md) · Dizzaract
+- [Ioannis Alexakis](people/p-ioannis-alexakis-a1832d8d5894.md) · National Cybersecurity Authority of Greece, Ministry Of Digital Governance
+- [Irina Gajiyeva](people/p-irina-gajiyeva-4355f79a1844.md) · ImpactX
+- [Israa Ibrahim](people/p-israa-ibrahim-bb47a2d96ca6.md) · MONIIFY
+- [Israa Lulu](people/p-israa-lulu-8a39e088e580.md) · American School of Creative Science
+- [Jacob Ward](people/p-jacob-ward-fc75d3101c1d.md) · CNN
+- [Jad Antoun](people/p-jad-antoun-335b55b0386f.md) · Huspy
+- [Jakob Widerberg](people/p-jakob-widerberg-1b50889583f7.md) · Insight
+- [Jamey Butcher](people/p-jamey-butcher-d7e9f6f8c9c6.md) · Chemonics International
+- [Jan Neutze](people/p-jan-neutze-f97cfdaef1a7.md) · Dubai Future Foundation
+- [Jane Wakefield](people/p-jane-wakefield-c7201732c311.md) · BBC
+- [Jasim Al Awadi](people/p-jasim-al-awadi-59b24c608df0.md) · du
+- [Jason Yung](people/p-jason-yung-2f1e1c1bee75.md) · Adobe
+- [Jassem Nasser](people/p-jassem-nasser-c273be22ceeb.md) · Space42
+- [Javier Ramirez](people/p-javier-ramirez-9a4df47e1429.md) · Clinica Neleva
+- [Jayantilal Bhanushali](people/p-jayantilal-bhanushali-10e75d3c79ee.md) · Global Tech Council
+- [Jeanne Lim](people/p-jeanne-lim-de97f93bf194.md) · beingAI Corporation
+- [Jeff Fu](people/p-jeff-fu-a3b379199062.md) · Alibaba Cloud Intelligence International
+- [Jeffrey Sweeney](people/p-jeffrey-sweeney-3c7a93254a29.md) · US Capital Global
+- [Jelena Bin Drai](people/p-jelena-bin-drai-626c280ccd61.md) · Al Das Medical Longevity Clinic
+- [Jesse Liu](people/p-jesse-liu-41470718668b.md) · LimX Dynamics
+- [Jesson Ni](people/p-jesson-ni-4d8b2b0778d3.md) · Huawei
+- [JF Gauthier](people/p-jf-gauthier-3c3a918d2a26.md) · Startup Genome
+- [Jimmy Yang](people/p-jimmy-yang-b399cef92240.md) · Alibaba Cloud Intelligence International
+- [Jo Plaete](people/p-jo-plaete-d459d252000a.md) · BRAHMA AI
+- [Joanna Bensz](people/p-joanna-bensz-aa773a82b259.md) · Longevity Center Europe
+- [Johan Nilerud](people/p-johan-nilerud-352b22e674d0.md) · Landfall Infrastructure
+- [John Defterios](people/p-john-defterios-71238d81208f.md) · APCO
+- [John Defterios](people/p-john-defterios-caa67183e013.md) · APCO Worldwide
+- [John Renkema](people/p-john-renkema-f68b4173f0e2.md) · Avida International
+- [Johnny Wang](people/p-johnny-wang-affbad2839fd.md) · TIER IV
+- [Jonathan Adashek](people/p-jonathan-adashek-956be63ef1b8.md) · IBM · ✓
+- [Jordi Spranger](people/p-jordi-spranger-05d82db06c46.md) · Spranic
+- [Josh Stageberg](people/p-josh-stageberg-a0bb629932c4.md) · SolarWinds
+- [Juby Jose](people/p-juby-jose-949fce35ebdb.md) · Kerala Startup Mission
+- [Julia Konzen](people/p-julia-konzen-78cf6ec366fa.md) · Biosens
+- [Julian David](people/p-julian-david-110b425d9c00.md) · techUK
+- [Julie Huguet](people/p-julie-huguet-b6a451035187.md) · La French Tech, Ministry of Economy and Finance
+- [Julien Choukroun](people/p-julien-choukroun-73534259c417.md) · Data Green
+- [Julien Plouzeau](people/p-julien-plouzeau-f9c4833eaf74.md) · Oraseya Capital
+- [Justin Li](people/p-justin-li-b8406f9e8323.md) · QYRO (PrimeBOT)
+- [Justo Chang](people/p-justo-chang-a44e0351123d.md) · Rokid
+- [Karim Rizkallah](people/p-karim-rizkallah-c319a484392e.md) · OpenText
+- [Karim Tout](people/p-karim-tout-f0aafc94197e.md) · Uqudo
+- [Karthick Janakiraman](people/p-karthick-janakiraman-26552565e903.md) · Alshaya Group
+- [Karthik Rameshkumar](people/p-karthik-rameshkumar-0335cd0db62b.md) · Entire
+- [Kashifu Inuwa Abdullahi](people/p-kashifu-inuwa-abdullahi-1e22781f24b7.md) · National Information Technology Development Agency
+- [Keith Koo](people/p-keith-koo-f88e04100696.md) · Silicon Valley Insider
+- [Ken Wang](people/p-ken-wang-598886d20ee9.md) · XPENG
+- [Keshav Malik](people/p-keshav-malik-8f4164934102.md) · LinkedIn
+- [Kevin T. Shin](people/p-kevin-t-shin-e5b52754730a.md) · Samsung Semiconductor Inc.
+- [Khaled Abdulrahman Al Awadhi](people/p-khaled-abdulrahman-al-awadhi-292909b0edb2.md) · Roads and Transport Authority (RTA)
+- [Khaled Ahmed AlHammadi](people/p-khaled-ahmed-alhammadi-f07b10e56947.md) · Emirates Development Bank
+- [Khaled Al Teneiji](people/p-khaled-al-teneiji-fc9c8146ae6b.md) · ENOC
+- [Khaled Attia](people/p-khaled-attia-95580f885c21.md) · Intel
+- [Khaled Talhouni](people/p-khaled-talhouni-baafee9ae82d.md) · Nuwa Capital
+- [Kirk Appelman](people/p-kirk-appelman-c3363d4507c9.md) · Silent Push
+- [Kochukarottil Satish](people/p-kochukarottil-satish-10c3d1a0ece7.md) · Al Nassar Advocates & Legal Consultants
+- [Kousik Rajendran](people/p-kousik-rajendran-11273149c916.md) · Aivar
+- [Krystian Olchowik](people/p-krystian-olchowik-d3bb435f24f9.md) · Ministry of Digital Affairs
+- [Kush ,](people/p-kush-ae3848aba811.md) · Coro / Flourish Collective
+- [Kyle Wheeler](people/p-kyle-wheeler-f4af67ac2d01.md) · R/GA
+- [Kyriakos Iordanou](people/p-kyriakos-iordanou-e46efd671487.md) · Ministry of Energy Commerce and Industry
+- [Lara Geadah](people/p-lara-geadah-a20a97a840fd.md) · Cameo Performance
+- [Larisa Tseng](people/p-larisa-tseng-8fac6129574c.md) · VECOW
+- [Larissa Abi Nakhle](people/p-larissa-abi-nakhle-29f5bd037106.md) · IEEE Entrepreneurship
+- [Laziz Iskandarov](people/p-laziz-iskandarov-fe31cc386272.md) · Growz
+- [Le Dai](people/p-le-dai-5192402870b2.md) · MiniMax
+- [Lea Mehaweg Testa](people/p-lea-mehaweg-testa-f5377427aefa.md) · Maison Safqa
+- [Leena Khalil](people/p-leena-khalil-b0116bf8b159.md) · Key Capital
+- [Leonard Schreij](people/p-leonard-schreij-e5a0d7a8885a.md) · Legora
+- [Liangfei Zhan](people/p-liangfei-zhan-cf93434995fe.md) · Hyperhands
+- [Linn Evenseth](people/p-linn-evenseth-847c58f62d16.md) · BEIT SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA
+- [Lorenzo Giorgetti](people/p-lorenzo-giorgetti-d7c7bf235a29.md) · Ferrari S.P.A
+- [Lorenzo Giorgetti](people/p-lorenzo-giorgetti-d1da8012346a.md) · Ferrari S.p.A.
+- [Lt. Colonel Dr. Hamad Khalifa Alnuaimi](people/p-lt-colonel-dr-hamad-khalifa-alnuaimi-00c39c0720b8.md) · Abu Dhabi Police
+- [Luanne Misquitta](people/p-luanne-misquitta-27c0bf609c6f.md) · Neo4J
+- [Lucie Finet](people/p-lucie-finet-8b80ba9ec96f.md) · Ministry of the Economy and Finance
+- [Lukasz Kepa](people/p-lukasz-kepa-c73cd13035a4.md) · LinkShadow
+- [Prof. Ganesh Ramakrishnan](people/p-ganesh-ramakrishnan-11859a5991d0.md) · BharatGen Technology Foundation
+- [Prof. J.J. Hans Meij](people/p-j-j-hans-meij-00909a844e23.md) · NUS Academy for Healthy Longevity, National University of Singapore

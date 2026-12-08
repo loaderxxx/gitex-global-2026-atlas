@@ -1,40 +1,37 @@
 # Дополнительные профессиональные записи / Additional professional records · Люди / People
 
-[Русский атлас](../README.ru.md) · [English atlas](../README.en.md) · [Подробные профили / Detailed profiles](profiles.en.md) · [GITEX](people-gitex.md) · [North Star](people-north-star.md) · [Доп. записи / Additional](people-additional.md)
+[Русский атлас](../README.ru.md) · [English atlas](../README.en.md) · [Все карточки / All cards](people-index.md)
 
-**30 записей / records.** Публичные профессиональные сведения. Пересечения и варианты написания не удалены; не список фактической явки. / Public professional information. Cross-listings and name variants retained; not a record of attendance. Countries, where shown, are catalogue labels. / Страны приведены по каталогу. Прямые проверенные биографии и роли на событии вынесены в отдельные профили; здесь их отсутствие не заменено ссылкой на общую афишу. / Verified direct bios and event roles are in the separate profile book; a general roster does not substitute for a direct bio.
+**29 внутренних карточек / internal cards in this group.** Каталог программы, не список явки. ◆ есть отдельный отчёт о выступлении; ✓ есть отдельный профессиональный источник. / Programme catalogue, not an attendance record. ◆ separate recap evidence; ✓ direct professional source.
 
-| Имя / Name | Должность / Role | Организация / Organisation | Страна / Country | Контекст / Context |
-| --- | --- | --- | --- | --- |
-| Ahmad Chamseddine | — | — | — | [Организация / Organisation](<https://www.meta.com/; https://www.universityofgalway.ie/>) |
-| Amr Kamel | — | Microsoft UAE | — | [Организация / Organisation](<https://www.microsoft.com/en-ae/>) |
-| Andreas Horn | — | — | — | [Организация / Organisation](<https://www.meta.com/; https://www.universityofgalway.ie/>) |
-| Ben Goertzel | — | SingularityNET | — | [Организация / Organisation](<https://singularitynet.io/>) |
-| Eric Verdin | — | Buck Institute | — | [Организация / Organisation](<https://www.buckinstitute.org/; https://www.uaegda.ae/; https://www.ihl-ad.com/>) |
-| Eric Wan | — | — | — | [Организация / Organisation](<https://www.alibabacloud.com/; https://www.zand.ae/; https://qoder.com/>) |
-| Fatemeh Ahmadi Zeleti | — | — | — | [Организация / Organisation](<https://www.meta.com/; https://www.universityofgalway.ie/>) |
-| Feifei Li | — | Alibaba Cloud | — | [Организация / Organisation](<https://www.emaar.com/; https://www.alibabacloud.com/>) |
-| Firas Ben Hassan | — | Allianz Technology | — | [Организация / Organisation](<https://tech.allianz.com/>) |
-| Frank Qiao | — | — | — | [Организация / Organisation](<https://www.alibabacloud.com/; https://www.zand.ae/; https://qoder.com/>) |
-| Gary Marcus | — | NYU | — | [Организация / Organisation](<https://www.nyu.edu/>) |
-| George Osborne | — | OpenAI for Countries | — | [Организация / Organisation](<https://openai.com/global-affairs/>) |
-| Hadi Kotaich | — | — | — | [Организация / Organisation](<https://www.meta.com/; https://www.universityofgalway.ie/>) |
-| Haishan Wu | — | — | — | [Организация / Organisation](<https://www.alibabacloud.com/; https://www.zand.ae/; https://qoder.com/>) |
-| Leonard Schreij | — | Legora | — | [Организация / Organisation](<https://legora.com/>) |
-| Marc Ganzi | — | DigitalBridge | — | [Организация / Organisation](<https://www.digitalbridge.com/>) |
-| Margaux Miller | — | Particle6 | — | [Организация / Organisation](<https://www.particle6.com/>) |
-| Maryam Matar | — | UAEGDA | — | [Организация / Organisation](<https://www.buckinstitute.org/; https://www.uaegda.ae/; https://www.ihl-ad.com/>) |
-| Mikko Hyppönen | — | Sensofusion | — | [Организация / Organisation](<https://sensofusion.com/>) |
-| Ming Shi | — | — | — | [Организация / Organisation](<https://www.alibabacloud.com/; https://www.zand.ae/; https://qoder.com/>) |
-| Mohamed Abdelhameed Al Askar | — | TAMM / DGE | — | [Организация / Organisation](<https://www.tamm.abudhabi/>) |
-| Mohamed Ali Alabbar | — | Emaar | — | [Организация / Organisation](<https://www.emaar.com/>) |
-| Mohamed Ali Alabbar | — | Emaar | — | [Организация / Organisation](<https://www.emaar.com/; https://www.alibabacloud.com/>) |
-| Nicole Sirotin | — | IHLAD | — | [Организация / Organisation](<https://www.buckinstitute.org/; https://www.uaegda.ae/; https://www.ihl-ad.com/>) |
-| Omar Al Mheiri | — | DIFC Courts; Microsoft | — | [Организация / Organisation](<https://www.difccourts.ae/; https://www.microsoft.com/>) |
-| Omar Sultan Al Olama | — | UAE AI Office | — | [Организация / Organisation](<https://ai.gov.ae/>) |
-| Rana Alkhoury Maroun | — | — | — | [Организация / Organisation](<https://www.meta.com/; https://www.universityofgalway.ie/>) |
-| Tom Davidson | — | Particle6 | — | [Организация / Organisation](<https://www.particle6.com/>) |
-| Trevor Thompson | — | Scale AI | — | [Организация / Organisation](<https://scale.com/>) |
-| William Yao | — | — | — | [Организация / Organisation](<https://www.alibabacloud.com/; https://www.zand.ae/; https://qoder.com/>) |
-
-[Исходная сводная таблица / Atlas roster CSV](../data/roster.csv) · [Связи со сценами / Session-speaker references](../extension/agenda-session-people.csv)
+| Имя / Name | Организация / Organisation | Должность / Role | Статус / Label |
+| --- | --- | --- | --- |
+| [Ahmad Chamseddine](people/p-ahmad-chamseddine-c08e9971e5ba.md) | — | — | — |
+| [Amr Kamel](people/p-amr-kamel-58e0795fbb41.md) | Microsoft · Microsoft UAE | Managing Director - Microsoft UAE | ◆ |
+| [Andreas Horn](people/p-andreas-horn-f1aafde4fd54.md) | Human in the Loop | Founder | ✓ |
+| [Ben Goertzel](people/p-ben-goertzel-67807a0a27e9.md) | SingularityNET | CEO | ◆ |
+| [Eric Verdin](people/p-eric-verdin-9789dd554b61.md) | Buck Institute for Research on Aging · Buck Institute | President and CEO · President & CEO | ◆ |
+| [Eric Wan](people/p-eric-wan-a49903bf7e18.md) | — | — | — |
+| [Fatemeh Ahmadi Zeleti](people/p-fatemeh-ahmadi-zeleti-54e9b93720fd.md) | University of Galway | AI Governance Senior Research Fellow | ✓ |
+| [Feifei Li](people/p-feifei-li-a92d75c0dc12.md) | Alibaba Cloud | CTO and President of International Business | ✓ |
+| [Firas Ben Hassan](people/p-firas-ben-hassan-e5ea696d491a.md) | Allianz · Allianz Technology | Head of Agentic AI Solutions Hub | ✓ |
+| [Frank Qiao](people/p-frank-qiao-d0d1a2d3e55c.md) | — | — | — |
+| [Gary Marcus](people/p-gary-marcus-8059b2c09f73.md) | NYU | Professor of Psychology and Neural Science | ◆ |
+| [George Osborne](people/p-george-osborne-d657ba772c2e.md) | OpenAI · OpenAI for Countries | Managing director and Head of OpenAI for Countries, | ◆ |
+| [Hadi Kotaich](people/p-hadi-kotaich-706ef7dda59b.md) | Meta | Research Engineer & Scientist | — |
+| [Haishan Wu](people/p-haishan-wu-7f614f8300db.md) | — | — | — |
+| [Leonard Schreij](people/p-leonard-schreij-e5a0d7a8885a.md) | Legora | Vice President | — |
+| [Marc Ganzi](people/p-marc-ganzi-2a1a338c6822.md) | DigitalBridge Investment Management · DigitalBridge | CEO | ◆ |
+| [Margaux Miller](people/p-margaux-miller-15d56ec759fa.md) | MAM Media · Particle6 | Global Event MC & Community Builder | ✓ |
+| [Maryam Matar](people/p-maryam-matar-60dcad6b0d8b.md) | UAE Genetic Diseases Association (UAEGDA) · UAE Genetic Diseases Association (UAEGDA) and Sheikh Zayed Center for Genetic Research · UAEGDA | Founder & Chairperson | ◆ |
+| [Mikko Hyppönen](people/p-mikko-hypponen-f98e7ca64ee8.md) | Sensofusion | Chief Research Officer | ◆ |
+| [Ming Shi](people/p-ming-shi-8eaee291fe57.md) | — | — | — |
+| [Mohamed Abdelhameed Al Askar](people/p-mohamed-abdelhameed-al-askar-de5b7e95420c.md) | TAMM · TAMM / DGE | Director General | ◆ |
+| [Mohamed Ali Alabbar](people/p-mohamed-ali-alabbar-3c671b058f58.md) | Emaar Properties · Emaar Properties & Eagle Hills, & noon Emaar Properties · Emaar | Founder & Managing Director · Founder | ◆ |
+| [Nicole Sirotin](people/p-nicole-sirotin-3eea97c6be77.md) | The Institute for Healthier Living Abu Dhabi · IHLAD | CEO | ◆ |
+| [Omar Al Mheiri](people/p-omar-al-mheiri-d9e35ed155e9.md) | DIFC Courts; Microsoft | — | ✓ |
+| [Omar Sultan Al Olama](people/p-omar-sultan-al-olama-f7c6a74d8edf.md) | Government of UAE · UAE AI Office | Minister of State for Artificial Intelligence | ◆ |
+| [Rana Alkhoury Maroun](people/p-rana-alkhoury-maroun-f03c16e24f86.md) | Stealth | Co-Founder & CTO | — |
+| [Tom Davidson](people/p-tom-davidson-c2f406183ce4.md) | Particle 6 · Particle6 | Chief Commercial Officer | ✓ |
+| [Trevor Thompson](people/p-trevor-thompson-163090c09268.md) | Scale AI | President - International | ✓ |
+| [William Yao](people/p-william-yao-56ce7d80ab95.md) | — | — | — |

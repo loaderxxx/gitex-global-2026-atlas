@@ -2,182 +2,211 @@
 
 [Atlas home](../README.en.md) · [По-русски](profiles.ru.md) · [Organisations](organisations.en.md)
 
-Featured profiles with event context are below. Browse the full set of 521 collected roster entries: [GITEX · 378](people-gitex.md) · [Expand North Star · 113](people-north-star.md) · [Additional records · 30](people-additional.md).
+Featured profiles with event context are below. Browse the full set of 648 collected roster entries: [GITEX · 378](people-gitex.md) · [Expand North Star · 113](people-north-star.md) · [Additional records · 30](people-additional.md).
 
 The event role and professional background have separate evidence. If a reliable individual page was not verified, the general roster is not used as a substitute. Roles and participation are snapshot information.
 
-## Omar Sultan Al Olama
+
+## [Omar Sultan Al Olama](people/p-omar-sultan-al-olama-f7c6a74d8edf.md)
 
 **UAE AI Office.** UAE minister responsible for AI, digital economy and remote work applications.
 
-**GITEX role:** Opened the 7 December summit with a keynote on implementation and local governance. [Day programme](agenda-07.md).
+Opened the 7 December summit with a keynote on implementation and local governance. [Profile](people/p-omar-sultan-al-olama-f7c6a74d8edf.md).
 
-[Professional source](https://www.insead.edu/bio/he-omar-sultan-al-olama) · [Event evidence](https://www.gitex.com/media/gitex-global-2026-opens-with-gitex-summit-as-industry-powerhouses-address-defining-opportunities-of-the-ai-economy)
-
-## George Osborne
+## [George Osborne](people/p-george-osborne-d657ba772c2e.md)
 
 **OpenAI for Countries.** Former UK Chancellor of the Exchequer; represented OpenAI for Countries.
 
-**GITEX role:** Discussed national control over AI adoption on 7 December. [Day programme](agenda-07.md).
+Discussed national control over AI adoption on 7 December. [Profile](people/p-george-osborne-d657ba772c2e.md).
 
-[Professional source](https://www.oxgensummit.org/speakers/george-osborne) · [Event evidence](https://www.gitex.com/media/gitex-global-2026-opens-with-gitex-summit-as-industry-powerhouses-address-defining-opportunities-of-the-ai-economy)
-
-## Marc Ganzi
+## [Marc Ganzi](people/p-marc-ganzi-2a1a338c6822.md)
 
 **DigitalBridge.** Digital infrastructure investor and CEO of DigitalBridge.
 
-**GITEX role:** Discussed the energy constraint on compute growth at the opening summit; Gulf investment figures were a target. [Day programme](agenda-07.md).
+Discussed the energy constraint on compute growth at the opening summit; Gulf investment figures were a target. [Profile](people/p-marc-ganzi-2a1a338c6822.md).
 
-[Professional source](https://www.digitalbridge.com/about/leadership/marc-ganzi) · [Event evidence](https://www.gitex.com/media/gitex-global-2026-opens-with-gitex-summit-as-industry-powerhouses-address-defining-opportunities-of-the-ai-economy)
-
-## Mohamed Ali Alabbar
+## [Mohamed Ali Alabbar](people/p-mohamed-ali-alabbar-3c671b058f58.md)
 
 **Emaar.** Founder of Emaar and entrepreneur in real estate and digital commerce.
 
-**GITEX role:** Discussed applying agents to enterprise operations; Emaar announced its Alibaba Cloud agreement that day. [Day programme](agenda-07.md).
+Discussed applying agents to enterprise operations; Emaar announced its Alibaba Cloud agreement that day. [Profile](people/p-mohamed-ali-alabbar-3c671b058f58.md).
 
-[Professional source](https://mohamedalabbar.com/) · [Event evidence](https://www.gitex.com/media/gitex-global-2026-opens-with-gitex-summit-as-industry-powerhouses-address-defining-opportunities-of-the-ai-economy)
-
-## Feifei Li
+## [Feifei Li](people/p-feifei-li-a92d75c0dc12.md)
 
 **Alibaba Cloud.** Alibaba Cloud CTO, active in databases and cloud technologies; not AI scientist Fei-Fei Li of Stanford.
 
-**GITEX role:** Named in the Emaar collaboration release; this does not verify a separate talk. [Day programme](agenda-07.md).
+Named in the Emaar collaboration release; this does not verify a separate talk. [Profile](people/p-feifei-li-a92d75c0dc12.md).
 
-[Professional source](https://www.alibabacloud.com/en/press-room/alibaba-cloud-and-emaar-properties-announce?_p_lc=1) · [Event evidence](https://www.alibabacloud.com/en/press-room/alibaba-cloud-and-emaar-properties-announce?_p_lc=1)
-
-## Gary Marcus
+## [Gary Marcus](people/p-gary-marcus-8059b2c09f73.md)
 
 **NYU.** Cognitive scientist and commentator on the limits of AI systems.
 
-**GITEX role:** Discussed expectations and expenditure in the AI industry at the 7 December summit. [Day programme](agenda-07.md).
+Discussed expectations and expenditure in the AI industry at the 7 December summit. [Profile](people/p-gary-marcus-8059b2c09f73.md).
 
-[Professional source](https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/fubon-center/events-activities/events-archive/gary-marcus) · [Event evidence](https://www.gitex.com/media/gitex-global-2026-opens-with-gitex-summit-as-industry-powerhouses-address-defining-opportunities-of-the-ai-economy)
-
-## Eric Verdin
+## [Eric Verdin](people/p-eric-verdin-9789dd554b61.md)
 
 **Buck Institute.** Heads a research programme on the biology of ageing at the Buck Institute.
 
-**GITEX role:** Joined the opening-day forum on translating longevity research into health practice. [Day programme](agenda-07.md).
+Joined the opening-day forum on translating longevity research into health practice. [Profile](people/p-eric-verdin-9789dd554b61.md).
 
-[Professional source](https://www.buckinstitute.org/lab/verdin-lab/) · [Event evidence](https://www.gitex.com/media/gitex-global-2026-opens-with-gitex-summit-as-industry-powerhouses-address-defining-opportunities-of-the-ai-economy)
-
-## Maryam Matar
+## [Maryam Matar](people/p-maryam-matar-60dcad6b0d8b.md)
 
 **UAEGDA.** Founder of the UAE Genetic Diseases Association.
 
-**GITEX role:** Participated in the opening-day longevity discussion. [Day programme](agenda-07.md).
+Participated in the opening-day longevity discussion. [Profile](people/p-maryam-matar-60dcad6b0d8b.md).
 
-[Professional source](https://uaegda.ae/founder-and-president-of-the-emirates-genetic-diseases-association/) · [Event evidence](https://www.gitex.com/media/gitex-global-2026-opens-with-gitex-summit-as-industry-powerhouses-address-defining-opportunities-of-the-ai-economy)
-
-## Nicole Sirotin
+## [Nicole Sirotin](people/p-nicole-sirotin-3eea97c6be77.md)
 
 **IHLAD.** Physician and leader at the Institute for Healthier Living Abu Dhabi.
 
-**GITEX role:** Participated in the opening-day longevity discussion. [Day programme](agenda-07.md).
+Participated in the opening-day longevity discussion. [Profile](people/p-nicole-sirotin-3eea97c6be77.md).
 
-[Professional source](https://www.ihlad.ae/our-team) · [Event evidence](https://www.gitex.com/media/gitex-global-2026-opens-with-gitex-summit-as-industry-powerhouses-address-defining-opportunities-of-the-ai-economy)
-
-## Mohamed Abdelhameed Al Askar
+## [Mohamed Abdelhameed Al Askar](people/p-mohamed-abdelhameed-al-askar-de5b7e95420c.md)
 
 **TAMM / DGE.** Public-sector digital services leader associated with TAMM in Abu Dhabi.
 
-**GITEX role:** Presented proactive government services and TAMM's reported performance on Expo opening day. [Day programme](agenda-08.md).
+Presented proactive government services and TAMM's reported performance on Expo opening day. [Profile](people/p-mohamed-abdelhameed-al-askar-de5b7e95420c.md).
 
-[Professional source](https://dge.gov.ae/en/about-dge/leadership/) · [Event evidence](https://www.zawya.com/en/press-release/events-conferences/gitex-global-and-expand-north-star-2026-open-accelerating-the-next-wave-of-global-ai-transformation-2880056)
-
-## Ben Goertzel
+## [Ben Goertzel](people/p-ben-goertzel-67807a0a27e9.md)
 
 **SingularityNET.** AI researcher and founder of SingularityNET.
 
-**GITEX role:** Discussed decentralised AI governance at Expo opening. [Day programme](agenda-08.md).
+Discussed decentralised AI governance at Expo opening. [Profile](people/p-ben-goertzel-67807a0a27e9.md).
 
-[Professional source](https://aiforgood.itu.int/speaker/ben-goertzel/) · [Event evidence](https://www.zawya.com/en/press-release/events-conferences/gitex-global-and-expand-north-star-2026-open-accelerating-the-next-wave-of-global-ai-transformation-2880056)
-
-## Mikko Hyppönen
+## [Mikko Hyppönen](people/p-mikko-hypponen-f98e7ca64ee8.md)
 
 **Sensofusion.** Cybersecurity researcher and author; listed with Sensofusion for GITEX.
 
-**GITEX role:** Discussed changes to cyber defence and risks from autonomous agents on 8 December. [Day programme](agenda-08.md).
+Discussed changes to cyber defence and risks from autonomous agents on 8 December. [Profile](people/p-mikko-hypponen-f98e7ca64ee8.md).
 
-[Professional source](https://mikko.com/about) · [Event evidence](https://www.zawya.com/en/press-release/events-conferences/gitex-global-and-expand-north-star-2026-open-accelerating-the-next-wave-of-global-ai-transformation-2880056)
-
-## Amr Kamel
+## [Amr Kamel](people/p-amr-kamel-58e0795fbb41.md)
 
 **Microsoft UAE.** Microsoft appointed him UAE General Manager in 2025.
 
-**GITEX role:** Discussed human accountability for agent work at Expo opening. [Day programme](agenda-08.md).
+Discussed human accountability for agent work at Expo opening. [Profile](people/p-amr-kamel-58e0795fbb41.md).
 
-[Professional source](https://news.microsoft.com/en-xm/2025/07/07/microsoft-appoints-amr-kamel-as-general-manager-uae/) · [Event evidence](https://www.zawya.com/en/press-release/events-conferences/gitex-global-and-expand-north-star-2026-open-accelerating-the-next-wave-of-global-ai-transformation-2880056)
-
-## Omar Al Mheiri
+## [Omar Al Mheiri](people/p-omar-al-mheiri-d9e35ed155e9.md)
 
 **DIFC Courts.** Judge and director of the DIFC Courts.
 
-**GITEX role:** Associated with the 8 December CourtX unveiling; the source does not establish autonomous adjudication. [Day programme](agenda-08.md).
+Associated with the 8 December CourtX unveiling; the source does not establish autonomous adjudication. [Profile](people/p-omar-al-mheiri-d9e35ed155e9.md).
 
-[Professional source](https://www.difccourts.ae/about/court-structure/judges/omar-al-muhairi) · [Event evidence](https://www.wam.ae/en/article/c3ncxkp-difc-courts-launches-courtx-advance-enabled)
-
-## Trevor Thompson
+## [Trevor Thompson](people/p-trevor-thompson-163090c09268.md)
 
 **Scale AI.** AI leader associated with Scale AI in the published programme.
 
-**GITEX role:** Listed for a 9 December session on taking coding agents into production. [Day programme](agenda-09.md).
+Listed for a 9 December session on taking coding agents into production. [Profile](people/p-trevor-thompson-163090c09268.md).
 
-[Professional source](https://www.stgeorgeshouse.org/wp-content/uploads/2025/10/AI-Biographies.pdf#page=13) · [Event evidence](https://fliphtml5.com/ecetg/chdq/)
-
-## Tom Davidson
+## [Tom Davidson](people/p-tom-davidson-c2f406183ce4.md)
 
 **Particle6.** Commercial executive at the AI production studio Particle6.
 
-**GITEX role:** Listed for the 9 December Tilly Norwood session. Tilly is a synthetic character, not a human speaker. [Day programme](agenda-09.md).
+Listed for the 9 December Tilly Norwood session. Tilly is a synthetic character, not a human speaker. [Profile](people/p-tom-davidson-c2f406183ce4.md).
 
-[Professional source](https://uk.linkedin.com/in/tom-davidson-7897583) · [Event evidence](https://www.gitex.com/agenda)
+## [Margaux Miller](people/p-margaux-miller-15d56ec759fa.md)
 
-## Margaux Miller
+**MAM Media.** Professional host and moderator.
 
-**Independent moderator.** Professional host and moderator.
+Listed for the 9 December discussion about synthetic character Tilly Norwood. [Profile](people/p-margaux-miller-15d56ec759fa.md).
 
-**GITEX role:** Listed for the 9 December discussion about synthetic character Tilly Norwood. [Day programme](agenda-09.md).
-
-[Professional source](https://www.speakwithmargaux.com/) · [Event evidence](https://www.gitex.com/agenda)
-
-## Firas Ben Hassan
+## [Firas Ben Hassan](people/p-firas-ben-hassan-e5ea696d491a.md)
 
 **Allianz Technology.** Works on enterprise agentic AI solutions.
 
-**GITEX role:** Listed for a 10 December MCP and orchestration session in the provisional programme. [Day programme](agenda-10.md).
+Listed for a 10 December MCP and orchestration session in the provisional programme. [Profile](people/p-firas-ben-hassan-e5ea696d491a.md).
 
-[Professional source](https://ahrmio.org/spkr/firas-ben-hassan/) · [Event evidence](https://fliphtml5.com/ecetg/chdq/)
-
-## Andreas Horn
+## [Andreas Horn](people/p-andreas-horn-f1aafde4fd54.md)
 
 **Human in the Loop.** Publishes and teaches on enterprise adoption of AI agents.
 
-**GITEX role:** Listed for The Agentic Reality Check on 10 December. [Day programme](agenda-10.md).
+Listed for The Agentic Reality Check on 10 December. [Profile](people/p-andreas-horn-f1aafde4fd54.md).
 
-[Professional source](https://hunog.hu/en/eloado-2026/andreas-horn/) · [Event evidence](https://www.gitex.com/agenda)
-
-## Fatemeh Ahmadi Zeleti
+## [Fatemeh Ahmadi Zeleti](people/p-fatemeh-ahmadi-zeleti-54e9b93720fd.md)
 
 **ThalerTech / University of Galway.** Information systems researcher associated with the University of Galway.
 
-**GITEX role:** Listed for The Agentic Reality Check on 10 December. [Day programme](agenda-10.md).
+Listed for The Agentic Reality Check on 10 December. [Profile](people/p-fatemeh-ahmadi-zeleti-54e9b93720fd.md).
 
-[Professional source](https://research.universityofgalway.ie/en/persons/fatemeh-ahmadi-zeleti/) · [Event evidence](https://www.gitex.com/agenda)
+## [Hadi Kotaich](people/p-hadi-kotaich-706ef7dda59b.md)
 
-## Hadi Kotaich
+**Meta.** Meta research engineer and scientist, as listed by GITEX.
 
-**Meta.** Listed under Meta in the curated conference materials.
+Listed for The Agentic Reality Check on 10 December. [Profile](people/p-hadi-kotaich-706ef7dda59b.md).
 
-**GITEX role:** Listed for The Agentic Reality Check on 10 December. [Day programme](agenda-10.md).
+## [Rana Alkhoury Maroun](people/p-rana-alkhoury-maroun-f03c16e24f86.md)
 
-No individual professional page verified. · [Event evidence](https://www.gitex.com/agenda)
+**Stealth.** Listed as co-founder and CTO in the official GITEX roster; employer is given as Stealth.
 
-## Rana Alkhoury Maroun
+Listed for The Agentic Reality Check on 10 December. [Profile](people/p-rana-alkhoury-maroun-f03c16e24f86.md).
 
-**University of Galway.** Listed with the University of Galway in the curated conference materials.
+## [Peng Xiao](people/p-peng-xiao-6cd5ba41d17d.md)
 
-**GITEX role:** Listed for The Agentic Reality Check on 10 December. [Day programme](agenda-10.md).
+**G42.** Group CEO of G42, previously MicroStrategy CTO/CIO and an MBZUAI founding trustee.
 
-No individual professional page verified. · [Event evidence](https://www.gitex.com/agenda)
+Listed on the opening summit panel on AI for nations. [Profile](people/p-peng-xiao-6cd5ba41d17d.md).
+
+## [Sarah Al Amiri](people/p-sarah-al-amiri-cdab706176a7.md)
+
+**UAE Government.** UAE Minister of Education and former science lead of the Emirates Mars Mission.
+
+Listed for the opening summit; exact session not verified. [Profile](people/p-sarah-al-amiri-cdab706176a7.md).
+
+## [Sanjay Poonen](people/p-sanjay-poonen-187375b4840c.md)
+
+**Cohesity.** CEO and president at Cohesity; previously VMware COO.
+
+Listed speaker in the GITEX organiser roster; presence is not established by the listing. [Profile](people/p-sanjay-poonen-187375b4840c.md).
+
+## [Ana Paula Assis](people/p-ana-paula-assis-c5732742dac0.md)
+
+**IBM.** IBM executive for Europe, Middle East, Africa and Asia Pacific.
+
+Listed by the GITEX and North Star organisers. [Profile](people/p-ana-paula-assis-c5732742dac0.md).
+
+## [Mohamed Al Kuwaiti](people/p-mohamed-al-kuwaiti-357d8ce80438.md)
+
+**UAE Government.** Head of cybersecurity for the UAE government; chairs the UAE Cyber Security Council.
+
+Named in the GITEX agenda; programme-only unless corroborated. [Profile](people/p-mohamed-al-kuwaiti-357d8ce80438.md).
+
+## [Gisselle Ruiz Lanza](people/p-gisselle-ruiz-lanza-4fcb5f142ae1.md)
+
+**Intel.** Intel regional executive for EMEA; previously led Intel Latin America.
+
+Listed for the opening summit. [Profile](people/p-gisselle-ruiz-lanza-4fcb5f142ae1.md).
+
+## [Anne Neuberger](people/p-anne-neuberger-2d0c55a0a183.md)
+
+**a16z.** General partner and global affairs lead at a16z; formerly U.S. deputy national security advisor for cyber and emerging technology.
+
+Listed for the opening summit. [Profile](people/p-anne-neuberger-2d0c55a0a183.md).
+
+## [Jonathan Adashek](people/p-jonathan-adashek-956be63ef1b8.md)
+
+**IBM.** IBM chief global affairs officer; previously led communications for Renault–Nissan–Mitsubishi.
+
+Listed on the opening summit programme. [Profile](people/p-jonathan-adashek-956be63ef1b8.md).
+
+## [Tim Shi](people/p-tim-shi-85488c2f4bda.md)
+
+**Cresta.** Cresta and Recursive Superintelligence co-founder; previously Cresta CTO.
+
+Listed for the opening summit. [Profile](people/p-tim-shi-85488c2f4bda.md).
+
+## [David Sinclair](people/p-david-sinclair-b1a0df4eaf17.md)
+
+**Harvard Medical School.** Genetics professor studying molecular biology of ageing.
+
+Listed by the opening summit, whose public page renders the surname as Sinclaire. [Profile](people/p-david-sinclair-b1a0df4eaf17.md).
+
+## [Babajide Sanwo-Olu](people/p-babajide-sanwo-olu-25c251b3f9f4.md)
+
+**Lagos State.** Governor of Lagos State since 2019; previously a banking executive.
+
+Listed for the opening summit. [Profile](people/p-babajide-sanwo-olu-25c251b3f9f4.md).
+
+## [Tilly Norwood](people/p-tilly-norwood-e0c7fdc18c0b.md)
+
+**Particle6.** A synthetic screen character created by Particle6; not a natural person.
+
+A subject of the 9 December programme discussion and a synthetic listing in the organiser roster. [Profile](people/p-tilly-norwood-e0c7fdc18c0b.md).
