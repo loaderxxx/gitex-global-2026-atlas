@@ -68,7 +68,7 @@
 - [Ming Shi](people/p-ming-shi-8ba3499c0d6e.md) · Qoder International by Alibaba Cloud
 - [Ming Shi](people/p-ming-shi-8eaee291fe57.md)
 - [Mo Aziz](people/p-mo-aziz-7179ef259c8e.md) · Sooner
-- [Mohamad Charafeddine](people/p-mohamad-charafeddine-b7ab05044933.md) · Careem
+- [Mohamad Charafeddine](people/p-mohamad-charafeddine-b7ab05044933.md) · Careem · ✓
 - [Mohamad Kawtharani](people/p-mohamad-kawtharani-368f67f210d3.md) · Zero&One
 - [Mohamed Abdel Razek](people/p-mohamed-abdel-razek-f7136da2dcca.md) · Mashreq Bank
 - [Mohamed Abdelhameed Al Askar](people/p-mohamed-abdelhameed-al-askar-de5b7e95420c.md) · TAMM / TAMM / DGE · ◆
@@ -131,7 +131,7 @@
 - [Omar Hassan](people/p-omar-hassan-25b42d8b9564.md) · Global Growth Hub
 - [Omar Sultan Al Olama](people/p-omar-sultan-al-olama-f7c6a74d8edf.md) · Government of UAE / UAE AI Office · ◆
 - [Pankaj Sharma](people/p-pankaj-sharma-23e980032c09.md) · Huawei Cloud Middle East & Central Asia
-- [Patrick Johansson](people/p-patrick-johansson-ddc7e6cc8e98.md) · Ericsson
+- [Patrick Johansson](people/p-patrick-johansson-ddc7e6cc8e98.md) · Ericsson · ✓
 - [Paul Aaron](people/p-paul-aaron-c1d9fc1807b1.md) · Addition, an R/GA Company
 - [Paul Li](people/p-paul-li-6c9d5c1c3b5d.md) · LimX Dynamics
 - [Paul-Francois Fournier](people/p-paul-francois-fournier-3a4a88632f6f.md) · bpifrance
@@ -151,7 +151,7 @@
 - [Priscila Bossi](people/p-priscila-bossi-d66bd90ae45f.md) · Philip Morris International
 - [Priscila Hawthorne](people/p-priscila-hawthorne-b4968dea9230.md) · The Maximum Life
 - [Qusai Mohammed](people/p-qusai-mohammed-067f6862d7b2.md) · Structra
-- [Raakin Iqbal](people/p-raakin-iqbal-412ca5c9a5da.md) · Nucleus AI
+- [Raakin Iqbal](people/p-raakin-iqbal-412ca5c9a5da.md) · Nucleus AI · ✓
 - [Rabea Ataya](people/p-rabea-ataya-99855247060c.md) · Bayt.com
 - [Rachel McArthur](people/p-rachel-mcarthur-aaa607fc966a.md) · Digital Ink Media
 - [Rachel Xie](people/p-rachel-xie-b2c638eb1a05.md) · Tencent Cloud International
@@ -178,7 +178,7 @@
 - [Robert Scoble](people/p-robert-scoble-4ccd9424af30.md)
 - [Robert Scoble](people/p-robert-scoble-d85026c76c26.md)
 - [Rocky Yu](people/p-rocky-yu-29b53d106c51.md) · AGI House
-- [Rod Solaimani](people/p-rod-solaimani-4378693943b5.md) · OpenAI
+- [Rod Solaimani](people/p-rod-solaimani-4378693943b5.md) · OpenAI · ✓
 - [Rodrigo Moura](people/p-rodrigo-moura-1999b2d05277.md) · Medme
 - [Roland Rammal](people/p-roland-rammal-4831ed219940.md) · Make.com
 - [Roman Axelrod](people/p-roman-axelrod-0f69848c4a29.md) · XPANCEO

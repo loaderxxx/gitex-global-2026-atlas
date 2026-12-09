@@ -2,7 +2,19 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-rod-solaimani-4378693943b5` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-rod-solaimani-4378693943b5` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+В ноябре 2025 года Emirates назвала Солаймани региональным представителем OpenAI в анонсе сотрудничества: стороны планировали внедрение ChatGPT Enterprise, обучение сотрудников и изучали возможность создания сети внутренних наставников по ИИ. Анонс не подтверждает завершение внедрения. В ноябре 2026 года WAM указывало его как руководителя по политике и партнёрствам в регионе MENA и Центральной Азии.
+
+Emirates named Solaimani as an OpenAI regional representative in its November 2025 collaboration announcement, which outlined ChatGPT Enterprise deployment, staff AI literacy, and exploration of an internal AI champion network. These are announced plans, not proof of completed rollout. WAM reported him as MENA and Central Asia policy and partnerships lead in November 2026.
+
+## Роль на GITEX / GITEX role
+
+В программе 9 декабря указан в сессии о применении агентов в повседневных задачах государства и бизнеса. Формулировка должности из программы сохранена отдельно от более раннего анонса Emirates.
+
+Listed in the 9 December programme for applying agents to everyday government and business workflows. The original programme title is retained separately from the title used in the older Emirates announcement.
 
 **Публичные должности / Reported roles:** Head of Policy & Partnerships, MENA and Central Asia.
 
@@ -18,5 +30,6 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [Emirates: named OpenAI collaboration statement](https://www.emirates.com/media-centre/emirates-group-collaborates-with-openai-to-accelerate-ai-adoption-and-innovation/)
+- [WAM: November 2026 direct remarks and regional role](https://www.wam.ae/en/article/17ib7wa-uae-sets-global-model-harnessing-for-societal)
 - [GITEX Global · каталожная карточка / listed in roster](https://www.gitex.com/speakers-2026)

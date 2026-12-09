@@ -76,7 +76,7 @@
 - [Arvind Srinivasan](people/p-arvind-srinivasan-96a1c262729a.md) · eMudhra
 - [Arya Bolurfrushan](people/p-arya-bolurfrushan-2f930dbb07b9.md) · Applied AI
 - [Arya H. Bolurfrushan](people/p-arya-h-bolurfrushan-8de6f67ea755.md) · AppliedAI
-- [Ashish Koshy](people/p-ashish-koshy-ba8e21c1133a.md) · Inception42
+- [Ashish Koshy](people/p-ashish-koshy-ba8e21c1133a.md) · Inception42 · ✓
 - [Ashok Kurian Panjikaran](people/p-ashok-kurian-panjikaran-ecc8ffa622d4.md) · Kerala Startup Mission
 - [Aslan Sultanov](people/p-aslan-sultanov-35e50c2c6f05.md) · White Hill Capital
 - [Assel Ospanova](people/p-assel-ospanova-c121b7e6683a.md) · Astana Hub Ventures
@@ -121,7 +121,7 @@
 - [Christy Wang](people/p-christy-wang-9932d43a37f7.md) · Even Realities
 - [Chrystalla Iosif](people/p-chrystalla-iosif-964d77d96126.md) · 3A HEALTH
 - [CJ .](people/p-cj-cb0a10b26a38.md) · Biohackn
-- [Conor Spicer](people/p-conor-spicer-4589781ad166.md) · OpenAI
+- [Conor Spicer](people/p-conor-spicer-4589781ad166.md) · OpenAI · ✓
 - [Corey Deng](people/p-corey-deng-8a40e63bed98.md) · Huawei
 - [Cristian Dina](people/p-cristian-dina-eb9d6bebb675.md) · TNW
 - [Cullen Childress](people/p-cullen-childress-4785153edde1.md) · SolarWinds

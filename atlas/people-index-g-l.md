@@ -31,7 +31,7 @@
 - [Guilherme Kishida](people/p-guilherme-kishida-18b076292a84.md) · Goliath Technology
 - [Gurmeet Singh](people/p-gurmeet-singh-8ea6581a88fc.md) · Electronics and Computer Software Export Promotion Council (ESC)
 - [H.E. Ģirts Jaunzems](people/p-girts-jaunzems-241277b64bd7.md) · Republic of Latvia
-- [Hadi Anwar](people/p-hadi-anwar-429f936b3236.md) · CPX
+- [Hadi Anwar](people/p-hadi-anwar-429f936b3236.md) · CPX · ✓
 - [Hadi Kotaich](people/p-hadi-kotaich-706ef7dda59b.md) · Meta
 - [Haishan Wu](people/p-haishan-wu-f4fc24e06892.md) · Zand
 - [Haishan Wu](people/p-haishan-wu-7f614f8300db.md)
@@ -67,7 +67,7 @@
 - [Jane Wakefield](people/p-jane-wakefield-c7201732c311.md) · BBC
 - [Jasim Al Awadi](people/p-jasim-al-awadi-59b24c608df0.md) · du
 - [Jason Yung](people/p-jason-yung-2f1e1c1bee75.md) · Adobe
-- [Jassem Nasser](people/p-jassem-nasser-c273be22ceeb.md) · Space42
+- [Jassem Nasser](people/p-jassem-nasser-c273be22ceeb.md) · Space42 · ✓
 - [Javier Ramirez](people/p-javier-ramirez-9a4df47e1429.md) · Clinica Neleva
 - [Jayantilal Bhanushali](people/p-jayantilal-bhanushali-10e75d3c79ee.md) · Global Tech Council
 - [Jeanne Lim](people/p-jeanne-lim-de97f93bf194.md) · beingAI Corporation

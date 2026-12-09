@@ -2,7 +2,19 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-ashish-koshy-ba8e21c1133a` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-ashish-koshy-ba8e21c1133a` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+Inception42 называет Коши своим генеральным директором. Ранее он был операционным директором группы M42 и первым генеральным директором G42 Healthcare. На Make it in the Emirates 2026 он связывал внедрение ИИ в промышленности с производственной эффективностью и изменением бизнес-моделей.
+
+Inception42 identifies Koshy as its CEO and records his earlier roles as group COO of M42 and founding CEO of G42 Healthcare. At Make it in the Emirates 2026 he publicly linked industrial AI adoption with production efficiency and changes in business models.
+
+## Роль на GITEX / GITEX role
+
+В программе 9 декабря он указан вместе с Родом Солаймани на сессии о применении агентов в повседневных задачах государства и бизнеса.
+
+Listed on 9 December for the session on agents in everyday government and business, alongside Rod Solaimani in the atlas programme.
 
 **Публичные должности / Reported roles:** CEO.
 
@@ -18,5 +30,6 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [Inception42: executive biography and prior roles](https://www.inception42.ai/about)
+- [WAM: direct remarks by Koshy at Make it in the Emirates](https://www.wam.ae/en/article/c01kg9k-inception-highlights-role-boosting-uae-industrial)
 - [GITEX Global · каталожная карточка / listed in roster](https://www.gitex.com/speakers-2026)

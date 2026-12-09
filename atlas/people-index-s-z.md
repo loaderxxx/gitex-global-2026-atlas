@@ -123,7 +123,7 @@
 - [Yousuf Caires](people/p-yousuf-caires-820d22541db0.md) · Expo City Dubai Foundation
 - [Yuan Wang](people/p-yuan-wang-b44744158498.md) · Alibaba Cloud Intelligence International
 - [Yuichi Tanaka](people/p-yuichi-tanaka-d6e573c2604c.md) · SpaceBlast Research FZCO
-- [Yuliya Tarabalka](people/p-yuliya-tarabalka-0c49543aa1b4.md) · Space42
+- [Yuliya Tarabalka](people/p-yuliya-tarabalka-0c49543aa1b4.md) · Space42 · ✓
 - [Yuri Misnik](people/p-yuri-misnik-a5bdd060bfac.md) · inDrive
 - [Yuriy Lebedinskiy](people/p-yuriy-lebedinskiy-d7425057a725.md) · OWASP GenAI Security Project
 - [Zeinulla Rshyman](people/p-zeinulla-rshyman-8966de1d9147.md) · Silence AI

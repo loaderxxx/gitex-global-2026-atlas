@@ -47,7 +47,7 @@
 | [Antonis Grecos](people/p-antonis-grecos-97cd745c3600.md) | Intellar Innovative Solutions Ltd | Co-Founder | — |
 | [Arathi Ajay](people/p-arathi-ajay-0c05b1eda9ca.md) | Intel | Regional Lead, Partnerships, Strategic Alliances & Go-To-Market | — |
 | [Arvind Srinivasan](people/p-arvind-srinivasan-96a1c262729a.md) | eMudhra | Co-Founder | — |
-| [Ashish Koshy](people/p-ashish-koshy-ba8e21c1133a.md) | Inception42 | CEO | — |
+| [Ashish Koshy](people/p-ashish-koshy-ba8e21c1133a.md) | Inception42 | CEO | ✓ |
 | [Aslan Sultanov](people/p-aslan-sultanov-35e50c2c6f05.md) | White Hill Capital | Managing Partner | — |
 | [Assel Ospanova](people/p-assel-ospanova-c121b7e6683a.md) | Astana Hub Ventures | Chief Financial Officer | — |
 | [Astronaut Marcos Pontes](people/p-astronaut-marcos-pontes-ce488c129dcd.md) | Federal Senate of Brazil | Senator | — |
@@ -72,7 +72,7 @@
 | [Christopher Boxley](people/p-christopher-boxley-6d23b7eef6eb.md) | NinjaOne | Channel Account Executive | — |
 | [Christy Wang](people/p-christy-wang-9932d43a37f7.md) | Even Realities | COO & Co-Founder · Co-Founder & COO | — |
 | [Chrystalla Iosif](people/p-chrystalla-iosif-964d77d96126.md) | 3A HEALTH | R&D Senior Project Manager | — |
-| [Conor Spicer](people/p-conor-spicer-4589781ad166.md) | OpenAI | Technical Lead MENA | — |
+| [Conor Spicer](people/p-conor-spicer-4589781ad166.md) | OpenAI | Technical Lead MENA | ✓ |
 | [Corey Deng](people/p-corey-deng-8a40e63bed98.md) | Huawei | Chief Security Officer, Huawei Middle East & Central Asia | — |
 | [Cristian Dina](people/p-cristian-dina-eb9d6bebb675.md) | TNW | CRO | — |
 | [Cullen Childress](people/p-cullen-childress-4785153edde1.md) | SolarWinds | CEO | — |
@@ -158,7 +158,7 @@
 | [H.E. Sergey Cheremin](people/p-sergey-cheremin-ba830b9e4793.md) | — | Minister of the Moscow Government | — |
 | [H.E. Shaza Fatima Khawaja](people/p-shaza-fatima-khawaja-ad17156db530.md) | Ministry of IT & Telecom | Minister | — |
 | [H.E. Wesam Lootah](people/p-wesam-lootah-16d51af12b54.md) | Department of Government Enablement - Abu Dhabi | Director General GovDigital | — |
-| [Hadi Anwar](people/p-hadi-anwar-429f936b3236.md) | CPX | CEO | — |
+| [Hadi Anwar](people/p-hadi-anwar-429f936b3236.md) | CPX | CEO | ✓ |
 | [Hadi Kotaich](people/p-hadi-kotaich-706ef7dda59b.md) | Meta | Research Engineer & Scientist | — |
 | [Haishan Wu](people/p-haishan-wu-f4fc24e06892.md) | Zand | Head of Innovation, AI & Data | — |
 | [Hamed Al Zubaidi](people/p-hamed-al-zubaidi-0f76ad066c88.md) | General Civil Aviation Authority | Senior Manager Research and Development | — |
@@ -182,7 +182,7 @@
 | [Jane Wakefield](people/p-jane-wakefield-c7201732c311.md) | BBC | Former Senior Tech & Broadcast Journalist | — |
 | [Jasim Al Awadi](people/p-jasim-al-awadi-59b24c608df0.md) | du | Chief ICT Officer | — |
 | [Jason Yung](people/p-jason-yung-2f1e1c1bee75.md) | Adobe | Head of AI Evangelism | — |
-| [Jassem Nasser](people/p-jassem-nasser-c273be22ceeb.md) | Space42 | Chief Growth Officer of Space Services | — |
+| [Jassem Nasser](people/p-jassem-nasser-c273be22ceeb.md) | Space42 | Chief Growth Officer of Space Services | ✓ |
 | [Jayantilal Bhanushali](people/p-jayantilal-bhanushali-10e75d3c79ee.md) | Global Tech Council | Trainer | — |
 | [Jeff Fu](people/p-jeff-fu-a3b379199062.md) | Alibaba Cloud Intelligence International | GM of Product and Solution, ME and South EU | — |
 | [Jeffrey Sweeney](people/p-jeffrey-sweeney-3c7a93254a29.md) | US Capital Global | Founder & Chairman | — |
@@ -248,7 +248,7 @@
 | [Mikko Hyppönen](people/p-mikko-hypponen-f98e7ca64ee8.md) | Sensofusion | Chief Research Officer | ◆ |
 | [Mikko Lavanti](people/p-mikko-lavanti-af6b5eaef136.md) | Nokia | President, Middle East and Africa | — |
 | [Ming Shi](people/p-ming-shi-8ba3499c0d6e.md) | Qoder International by Alibaba Cloud | Senior Product & Solution Architect | — |
-| [Mohamad Charafeddine](people/p-mohamad-charafeddine-b7ab05044933.md) | Careem | VP of Data & AI and Product | — |
+| [Mohamad Charafeddine](people/p-mohamad-charafeddine-b7ab05044933.md) | Careem | VP of Data & AI and Product | ✓ |
 | [Mohamad Kawtharani](people/p-mohamad-kawtharani-368f67f210d3.md) | Zero&One | Sr. AI Engineer - Team Lead | — |
 | [Mohamed Abdel Razek](people/p-mohamed-abdel-razek-f7136da2dcca.md) | Mashreq Bank | Group Head of Technology, Transformation & Information | — |
 | [Mohamed Abdelhameed Al Askar](people/p-mohamed-abdelhameed-al-askar-de5b7e95420c.md) | TAMM · TAMM / DGE | Director General | ◆ |
@@ -285,7 +285,7 @@
 | [Omar Hassan](people/p-omar-hassan-25b42d8b9564.md) | Global Growth Hub | Founder and Managing Director | — |
 | [Omar Sultan Al Olama](people/p-omar-sultan-al-olama-f7c6a74d8edf.md) | Government of UAE · UAE AI Office | Minister of State for Artificial Intelligence | ◆ |
 | [Pankaj Sharma](people/p-pankaj-sharma-23e980032c09.md) | Huawei Cloud Middle East & Central Asia | Senior Solution Architect | — |
-| [Patrick Johansson](people/p-patrick-johansson-ddc7e6cc8e98.md) | Ericsson | Senior Vice President and Head of Market Area Europe, Middle East and Africa | — |
+| [Patrick Johansson](people/p-patrick-johansson-ddc7e6cc8e98.md) | Ericsson | Senior Vice President and Head of Market Area Europe, Middle East and Africa | ✓ |
 | [Paul Li](people/p-paul-li-6c9d5c1c3b5d.md) | LimX Dynamics | Co-Founder and SVP | — |
 | [Paul-Francois Fournier](people/p-paul-francois-fournier-3a4a88632f6f.md) | bpifrance | Senior Vice President, Innovation · SVP Innovation | — |
 | [Peng Xiao](people/p-peng-xiao-6cd5ba41d17d.md) | G42 | Group CEO | ✓ |
@@ -300,7 +300,7 @@
 | [Prof. Faisal Nazir](people/p-faisal-nazir-40c256aba36a.md) | York St John University | Professor of AI | — |
 | [Prof. Ganesh Ramakrishnan](people/p-ganesh-ramakrishnan-11859a5991d0.md) | BharatGen Technology Foundation | Institute Chair Professor, Dept of CSE IIT Bombay & Founding Director | — |
 | [Prof. Samir El-Masri](people/p-samir-el-masri-6f05b565dbf8.md) | Arab Society for Digital Transformation | AI & Digital Transformation Expert | — |
-| [Raakin Iqbal](people/p-raakin-iqbal-412ca5c9a5da.md) | Nucleus AI | CEO & Co Founder | — |
+| [Raakin Iqbal](people/p-raakin-iqbal-412ca5c9a5da.md) | Nucleus AI | CEO & Co Founder | ✓ |
 | [Rachel Xie](people/p-rachel-xie-b2c638eb1a05.md) | Tencent Cloud International | General Manager, Tencent Cloud MENA, General Manager of Operations, Channel Development & Marketing | — |
 | [Rajeev Nair](people/p-rajeev-nair-e3dec74f4e30.md) | Core42 | Vice President, Special Projects | — |
 | [Ramanan Ramanathan](people/p-ramanan-ramanathan-9d2fd673ace0.md) | Government of India | Mission Governing Board Member India AI Mission | — |
@@ -316,7 +316,7 @@
 | [Rob Silsbury](people/p-rob-silsbury-0589bb8cb0d0.md) | Alshaya Group | Vice President Marketing & eCommerce | — |
 | [Robert Scoble](people/p-robert-scoble-4ccd9424af30.md) | — | Scoblizer, Unaligned Newsletter, Podcast Naked Conversations | — |
 | [Rocky Yu](people/p-rocky-yu-29b53d106c51.md) | AGI House | Founder & CEO | — |
-| [Rod Solaimani](people/p-rod-solaimani-4378693943b5.md) | OpenAI | Head of Policy & Partnerships, MENA and Central Asia | — |
+| [Rod Solaimani](people/p-rod-solaimani-4378693943b5.md) | OpenAI | Head of Policy & Partnerships, MENA and Central Asia | ✓ |
 | [Roland Rammal](people/p-roland-rammal-4831ed219940.md) | Make.com | Sr. Value Engineer | — |
 | [Roshan Lakshmipathy](people/p-roshan-lakshmipathy-13b1c1a708ee.md) | Mindware | Product Manager – Cloud and XaaS | — |
 | [Roula Ghafary](people/p-roula-ghafary-8839ff947d1f.md) | Nokia | Vice President Middle East | — |
@@ -379,7 +379,7 @@
 | [Yassine El Bakiouli](people/p-yassine-el-bakiouli-a4ad2c35685d.md) | Oracle | VP – AI & Applications, Gulf Enterprise | ✓ |
 | [York von Eichel-Streiber](people/p-york-von-eichel-streiber-d4eb594a00f6.md) | NinjaOne | Sr Technology Evangelist | — |
 | [Yuan Wang](people/p-yuan-wang-b44744158498.md) | Alibaba Cloud Intelligence International | Head of Product Management and Technical Architecture, Database Product Business Unit | — |
-| [Yuliya Tarabalka](people/p-yuliya-tarabalka-0c49543aa1b4.md) | Space42 | Vice President of Geospatial Solutions | — |
+| [Yuliya Tarabalka](people/p-yuliya-tarabalka-0c49543aa1b4.md) | Space42 | Vice President of Geospatial Solutions | ✓ |
 | [Yuriy Lebedinskiy](people/p-yuriy-lebedinskiy-d7425057a725.md) | OWASP GenAI Security Project | Contributor | — |
 | [Zhanna Akzhanova](people/p-zhanna-akzhanova-d33c83e7d316.md) | Kazakhstan Temir Zholy (KTZ) | Acting Managing Director for Digitalization (IT Officer) | — |
 | [Ziad Yunis](people/p-ziad-yunis-36aeb245a148.md) | Bybit | Regional Chief Information Security Officer (CISO) | — |

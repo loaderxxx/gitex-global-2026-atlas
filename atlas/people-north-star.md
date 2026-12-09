@@ -71,7 +71,7 @@
 | [Michael Terpin](people/p-michael-terpin-a86ad8c280f0.md) | Transform Ventures | Founder and CEO | — |
 | [Michal Wyrebkowski](people/p-michal-wyrebkowski-017ec743f943.md) | This Is The World LLC | Co-Founder | — |
 | [Mike Butcher MBE](people/p-mike-butcher-mbe-3fb577c93082.md) | Pathfounders | Founder & Editor | — |
-| [Mohamad Charafeddine](people/p-mohamad-charafeddine-b7ab05044933.md) | Careem | VP of Data & AI and Product | — |
+| [Mohamad Charafeddine](people/p-mohamad-charafeddine-b7ab05044933.md) | Careem | VP of Data & AI and Product | ✓ |
 | [Mohamed Al Kuwaiti](people/p-mohamed-al-kuwaiti-357d8ce80438.md) | UAE Government | Head of Cyber Security for the · Head of Cyber Security | ✓ |
 | [Mohamed Ali Alabbar](people/p-mohamed-ali-alabbar-3c671b058f58.md) | Emaar Properties · Emaar Properties & Eagle Hills, & noon Emaar Properties · Emaar | Founder & Managing Director · Founder | ◆ |
 | [Muhammed Khalid](people/p-muhammed-khalid-40e3afb22047.md) | AIREV | Founder & CEO | — |

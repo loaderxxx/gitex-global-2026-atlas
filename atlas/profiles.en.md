@@ -251,3 +251,15 @@ A subject of the 9 December programme discussion and a synthetic listing in the 
 - [Mark Latonero](people/p-mark-latonero-0ed40652df83.md) — The 9 December programme lists Latonero for the discussion on designing trust into AI.
 - [Thomas Pramotedham](people/p-thomas-pramotedham-3355af8f1902.md) — The 9 December agenda lists him for the discussion on moving applied AI from plans into everyday services.
 - [Talal Al Kaissi](people/p-talal-al-kaissi-7a71cc0ea542.md) — Core42 names him as a signatory of the Scality memorandum at GITEX on 8 December; detailed terms are still subject to subsequent agreements. This is separate evidence of signing, not a talk credit. No programme slot is matched here.
+
+## AI in operations, network reliability and satellite data
+
+- [Mohamad Charafeddine](people/p-mohamad-charafeddine-b7ab05044933.md) — The 8 December programme lists him for a GTM Lab session on moving beyond AI pilots and a later Careem case on trusted deployment at scale.
+- [Ashish Koshy](people/p-ashish-koshy-ba8e21c1133a.md) — Listed on 9 December for the session on agents in everyday government and business, alongside Rod Solaimani in the atlas programme.
+- [Rod Solaimani](people/p-rod-solaimani-4378693943b5.md) — Listed in the 9 December programme for applying agents to everyday government and business workflows. The original programme title is retained separately from the title used in the older Emirates announcement.
+- [Hadi Anwar](people/p-hadi-anwar-429f936b3236.md) — The 9 December programme lists him twice: on security for autonomous software and on cyber resilience in the AI era.
+- [Patrick Johansson](people/p-patrick-johansson-ddc7e6cc8e98.md) — The 8 December agenda lists him for a session linking AI deployments to network reliability.
+- [Jassem Nasser](people/p-jassem-nasser-c273be22ceeb.md) — Listed on 9 December for a session on direct connectivity between satellites and ordinary phones.
+- [Yuliya Tarabalka](people/p-yuliya-tarabalka-0c49543aa1b4.md) — The 10 December programme lists her in a session on treating space-based mapping and intelligence as national infrastructure.
+- [Raakin Iqbal](people/p-raakin-iqbal-412ca5c9a5da.md) — The 8 December agenda lists him for sessions on rules for AI-enabled cities and the effect of agents on business architecture.
+- [Conor Spicer](people/p-conor-spicer-4589781ad166.md) — The GITEX roster lists Spicer, but the atlas extract does not reliably match him to a specific programme slot.
