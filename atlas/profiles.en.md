@@ -2,7 +2,7 @@
 
 [Atlas home](../README.en.md) · [По-русски](profiles.ru.md) · [Organisations](organisations.en.md)
 
-Featured profiles with event context are below. Browse the full set of 648 collected roster entries: [GITEX · 378](people-gitex.md) · [Expand North Star · 113](people-north-star.md) · [Additional records · 30](people-additional.md).
+Featured profiles with event context are below. Browse all 648 cards in the [people index](people-index.md). Source groups: [GITEX](people-gitex.md) · [Expand North Star](people-north-star.md) · [Additional records](people-additional.md).
 
 The event role and professional background have separate evidence. If a reliable individual page was not verified, the general roster is not used as a substitute. Roles and participation are snapshot information.
 
