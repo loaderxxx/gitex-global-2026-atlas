@@ -26,12 +26,12 @@
 | [Ahmed Samir](people/p-ahmed-samir-a63682acfbe2.md) | Planview | Head of Value Engineering | — |
 | [Ahmed Seleem](people/p-ahmed-seleem-6a371c538e2d.md) | Nexthink | Regional Vice President, META | — |
 | [Alessandra Pellini](people/p-alessandra-pellini-41c7cf176175.md) | Iflow Group Consulting | Founder | — |
-| [Alex Saroyan](people/p-alex-saroyan-7524eeb990e1.md) | Netris Inc | Co-Founder & CEO | — |
+| [Alex Saroyan](people/p-alex-saroyan-7524eeb990e1.md) | Netris Inc | Co-Founder & CEO | ✓ |
 | [Ali Abdulla Hasan Salman](people/p-ali-abdulla-hasan-salman-71edde9f7057.md) | Ministry of Oil and Environment | Chief of Information Technology | — |
 | [Ali Seto](people/p-ali-seto-04856d50deee.md) | FEDS Drone Academy | Managing Director | — |
 | [Alok Jha](people/p-alok-jha-cf0924d151c9.md) | The Economist | Editor - Science and Technology | ✓ |
 | [Alya Al Saadi](people/p-alya-al-saadi-ca7de324912d.md) | INTERPOL | Cybercrime and Cyber Security Expert | — |
-| [Ammar Al Malik](people/p-ammar-al-malik-bed80b2fe336.md) | Managing Director of Dubai Internet City | Executive Vice President of Commercial at TECOM Group | — |
+| [Ammar Al Malik](people/p-ammar-al-malik-bed80b2fe336.md) | Managing Director of Dubai Internet City | Executive Vice President of Commercial at TECOM Group | ✓ |
 | [Amr Kamel](people/p-amr-kamel-58e0795fbb41.md) | Microsoft · Microsoft UAE | Managing Director - Microsoft UAE | ◆ |
 | [Ana Paula Assis](people/p-ana-paula-assis-c5732742dac0.md) | IBM Europe, Middle East, Africa and Asia Pacific · IBM | SVP and Chair · SVP & Chair, IBM Europe, Middle East, Africa & Asia Pacific | ✓ |
 | [André Molina](people/p-andre-molina-9cd0815e8d71.md) | Institutional Security Office of the Presidency of the Republic of Brazil (GSI) | Secretary of Cybersecurity and Information Security | — |
@@ -40,7 +40,7 @@
 | [Andrew Mironov](people/p-andrew-mironov-41992270c987.md) | Intel | Industry Technical Specialist | — |
 | [Anirudh Suri](people/p-anirudh-suri-2b4071356d00.md) | India Internet Fund | Managing Partner | — |
 | [Ankit Shukla](people/p-ankit-shukla-0f9101cda83e.md) | QNA Marcom and Events | Managing Director | — |
-| [Ann Marie Lavigne](people/p-ann-marie-lavigne-ffe85e1ac16e.md) | Snowflake | Chief of Strategic Initiatives and Public Affairs | — |
+| [Ann Marie Lavigne](people/p-ann-marie-lavigne-ffe85e1ac16e.md) | Snowflake | Chief of Strategic Initiatives and Public Affairs | ✓ |
 | [Anne Neuberger](people/p-anne-neuberger-74d300edb168.md) | Andreessen Horowitz | General Partner and Head of Global Affairs | — |
 | [Anshuman Raj](people/p-anshuman-raj-d9519fcab20f.md) | Madhya Pradesh State Electronics Development Corporation, Department of Science and Technology | Managing Director | — |
 | [Antonios Christodoulou](people/p-antonios-christodoulou-0faf35e9e7d4.md) | Cyber Dexterity | CEO, Founder | — |
@@ -65,7 +65,7 @@
 | [Bryce Case Jr](people/p-bryce-case-jr-e1c6440d446f.md) | Amazon Element55 | Hacker, Rapper | — |
 | [Carter Church](people/p-carter-church-4d9c5ef14fb2.md) | Insight Partners, Office of AI | Vice President, Forward Deployed Engineer | — |
 | [Charalambous Christodoulou Chryso](people/p-charalambous-christodoulou-chryso-4b6f1432f20e.md) | FUNecole Education Ltd | CEO | — |
-| [Chris Erasmus](people/p-chris-erasmus-81fa227ea876.md) | AWS | Managing Director, UAE & MENA Growth Markets | — |
+| [Chris Erasmus](people/p-chris-erasmus-81fa227ea876.md) | AWS | Managing Director, UAE & MENA Growth Markets | ✓ |
 | [Chris Unwin](people/p-chris-unwin-c4d552480c12.md) | Collibra | Field CTO - Data Governance | — |
 | [Christine Tsai](people/p-christine-tsai-2e15328a2f09.md) | 500 Global | CEO & Founding Partner · Founding Partner & CEO | ✓ |
 | [Christoph Gulich](people/p-christoph-gulich-ae5dc2ce0f0d.md) | LAST MILE SEMICONDUCTOR GMBH | General management / CEO | — |
@@ -78,7 +78,7 @@
 | [Cullen Childress](people/p-cullen-childress-4785153edde1.md) | SolarWinds | CEO | — |
 | [Damon Wang](people/p-damon-wang-59a56459d2bc.md) | Zstack | CTO | — |
 | [Daniel Jiang](people/p-daniel-jiang-3d6a423c2d28.md) | AGIBOT (Zhiyuan Robotics) | COO & Co-Founder | — |
-| [David Casem](people/p-david-casem-9e24f80d1ec2.md) | Telnyx | CEO and Co-Founder | — |
+| [David Casem](people/p-david-casem-9e24f80d1ec2.md) | Telnyx | CEO and Co-Founder | ✓ |
 | [David Foy](people/p-david-foy-7a515d1f34fd.md) | Government of Luxembourg | Head of Strategic Development - Digital Economy at Luxinnovation GIE | — |
 | [David Rowan](people/p-david-rowan-9b4e6a466f76.md) | WIRED | Founding Editor-in-Chief | ✓ |
 | [David Sinclair](people/p-david-sinclair-b1a0df4eaf17.md) | Harvard Medical School | Professor of Genetics | ✓ |
@@ -94,7 +94,7 @@
 | [Dominic Wright](people/p-dominic-wright-055be906095b.md) | Generation 3D | Co-Founder & CEO | — |
 | [Dr. Abdullah H. Sahyoun](people/p-abdullah-h-sahyoun-d32022eb1553.md) | APCO | Vice Chair, AI & Intelligence | — |
 | [Dr. Ahmed Safwat](people/p-ahmed-safwat-2139f4e8d27d.md) | Mantrac Group | Group Head of Data and AI | — |
-| [Dr. Dirk Jungnickel](people/p-dirk-jungnickel-42ce5badf06f.md) | Emirates Group | SVP Enterprise Data & Analytics | — |
+| [Dr. Dirk Jungnickel](people/p-dirk-jungnickel-42ce5badf06f.md) | Emirates Group | SVP Enterprise Data & Analytics | ✓ |
 | [Dr. Hussam Al Hamadi](people/p-hussam-al-hamadi-0cc8c94b8ee7.md) | University of Dubai | Vice-Chair of the IEEE UAE Section | — |
 | [Dr. Lydia Kostopoulos](people/p-lydia-kostopoulos-d0d59f3eaac0.md) | Abundance Studio | Founder | — |
 | [Dr. Markus Pflitsch](people/p-markus-pflitsch-72f46ef2b0cf.md) | TerraQuantum | CEO, Founder and Chairman | — |
@@ -149,7 +149,7 @@
 | [H.E. Ahmet Burak Dağlıoğlu](people/p-ahmet-burak-dagl-oglu-47da982dd0e7.md) | Investment and Finance Office | President | — |
 | [H.E. Dr. Amal Abdulrahim](people/p-amal-abdulrahim-6ab08ffb0949.md) | Ministry of Climate Change and Environment | Assistant Undersecretary for the Support Services Sector, Chief AI Officer and Chief Innovation Officer | — |
 | [H.E. Ģirts Jaunzems](people/p-girts-jaunzems-241277b64bd7.md) | Republic of Latvia | Minister of Foreign Affairs | — |
-| [H.E. Mario Nobile](people/p-mario-nobile-43f699209d00.md) | Agenzia per l'Italia Digitale (AGID) | Director General | — |
+| [H.E. Mario Nobile](people/p-mario-nobile-43f699209d00.md) | Agenzia per l'Italia Digitale (AGID) | Director General | ✓ |
 | [H.E. Matar Saeed Al Hemeiri](people/p-matar-saeed-al-hemeiri-4d996ba0321c.md) | Digital Dubai Government Establishment | Chief Executive Officer | — |
 | [H.E. Mohamed Ali Al Shorafa](people/p-mohamed-ali-al-shorafa-fc2f5a3cde87.md) | Department of Municipalities and Transport (DMT) | Chairman | — |
 | [H.E. Rafał Rosiński](people/p-rafa-rosinski-6f8eeebc999f.md) | Ministry of Digital Affairs | Deputy Minister | — |
@@ -201,7 +201,7 @@
 | [Karim Tout](people/p-karim-tout-f0aafc94197e.md) | Uqudo | Head of AI | — |
 | [Karthick Janakiraman](people/p-karthick-janakiraman-26552565e903.md) | Alshaya Group | Chief Technology Officer | — |
 | [Karthik Rameshkumar](people/p-karthik-rameshkumar-0335cd0db62b.md) | Entire | Field CTO | — |
-| [Kashifu Inuwa Abdullahi](people/p-kashifu-inuwa-abdullahi-1e22781f24b7.md) | National Information Technology Development Agency | Director General & CEO | — |
+| [Kashifu Inuwa Abdullahi](people/p-kashifu-inuwa-abdullahi-1e22781f24b7.md) | National Information Technology Development Agency | Director General & CEO | ✓ |
 | [Keith Koo](people/p-keith-koo-f88e04100696.md) | Silicon Valley Insider | VP US Capital & Founder, Host | — |
 | [Ken Wang](people/p-ken-wang-598886d20ee9.md) | XPENG | Managing Director - Caucasia, Middle East, Africa | — |
 | [Keshav Malik](people/p-keshav-malik-8f4164934102.md) | LinkedIn | Senior Security Engineer | — |
@@ -241,7 +241,7 @@
 | [Mayank Gautam](people/p-mayank-gautam-74fb3397b640.md) | NASSCOM | Director, Global Trade | — |
 | [Michael Terpin](people/p-michael-terpin-a86ad8c280f0.md) | Transform Ventures | Founder and CEO | — |
 | [Michel Nader](people/p-michel-nader-49e7d7f504ee.md) | Snowflake | Regional Vice President, Middle East, Turkey & Africa (META) | — |
-| [Michelle Bordachar Benoit](people/p-michelle-bordachar-benoit-717440318fa8.md) | Agencia Nacional de Ciberseguridad (ANCI) | National Director | — |
+| [Michelle Bordachar Benoit](people/p-michelle-bordachar-benoit-717440318fa8.md) | Agencia Nacional de Ciberseguridad (ANCI) | National Director | ✓ |
 | [Mike Butcher MBE](people/p-mike-butcher-mbe-c59c55b9e4bc.md) | Pathfounders, UK | Former Editor-at-large at TechCrunch; & Founder & Editor | — |
 | [Mike Chen](people/p-mike-chen-2aa534f842ac.md) | Synology | Senior Sales Manager | — |
 | [Mike Gibson](people/p-mike-gibson-d1924c7cb5b2.md) | TrendAI | Chief Customer Officer | — |

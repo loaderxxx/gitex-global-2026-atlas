@@ -2,7 +2,21 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-alex-saroyan-7524eeb990e1` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-alex-saroyan-7524eeb990e1` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+Netris называет его генеральным директором и сооснователем. В программе компании на GTC 2026 он указан в сессиях об автоматизации сетей и изоляции арендаторов для GPU-облаков, в том числе о программно-управляемых многопользовательских кластерах.
+
+Netris identifies him as its CEO and co-founder. Its GTC 2026 programme credits him on network automation and tenant isolation for GPU clouds, including a session on software-defined multi-tenant clusters.
+
+## Роль на GITEX / GITEX role
+
+В программе GITEX на 9 декабря он указан в двух слотах с одинаковым названием о сетевой инфраструктуре ИИ-фабрик и облаков.
+
+The 9 December GITEX agenda credits him on the network behind an AI factory or cloud. It lists the same title twice in distinct programme slots.
+
+[Официальная программа / Official programme](https://www.gitex.com/agenda) · [9 декабря / 9 December](../agenda-09.md). Программа не подтверждает выступление. / A programme credit is not proof of an appearance.
 
 **Публичные должности / Reported roles:** Co-Founder & CEO.
 
@@ -19,5 +33,5 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [Netris: named GTC 2026 programme](https://www.netris.ai/gtc-2026/)
 - [GITEX Global · каталожная карточка / listed in roster](https://www.gitex.com/speakers-2026)

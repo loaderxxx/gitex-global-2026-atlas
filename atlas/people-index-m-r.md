@@ -14,7 +14,7 @@
 - [Dr. Rich Allsopp](people/p-rich-allsopp-706c1d17333a.md) · Alfaisal University
 - [Dr. Richard Marshall](people/p-richard-marshall-6d6df473e108.md) · Juvenescence
 - [H.E. Maher Al Kaabi](people/p-maher-al-kaabi-97a55677ba56.md) · Alserkal Group
-- [H.E. Mario Nobile](people/p-mario-nobile-43f699209d00.md) · Agenzia per l'Italia Digitale (AGID)
+- [H.E. Mario Nobile](people/p-mario-nobile-43f699209d00.md) · Agenzia per l'Italia Digitale (AGID) · ✓
 - [H.E. Matar Saeed Al Hemeiri](people/p-matar-saeed-al-hemeiri-4d996ba0321c.md) · Digital Dubai Government Establishment
 - [H.E. Mohamed Ali Al Shorafa](people/p-mohamed-ali-al-shorafa-fc2f5a3cde87.md) · Department of Municipalities and Transport (DMT)
 - [H.E. Omar Sultan Al Olama](people/p-omar-sultan-al-olama-a6fae7b0c779.md) · Ministry of State for Artificial Intelligence
@@ -55,7 +55,7 @@
 - [Michael Terpin](people/p-michael-terpin-a86ad8c280f0.md) · Transform Ventures
 - [Michal Wyrebkowski](people/p-michal-wyrebkowski-017ec743f943.md) · This Is The World LLC
 - [Michel Nader](people/p-michel-nader-49e7d7f504ee.md) · Snowflake
-- [Michelle Bordachar Benoit](people/p-michelle-bordachar-benoit-717440318fa8.md) · Agencia Nacional de Ciberseguridad (ANCI)
+- [Michelle Bordachar Benoit](people/p-michelle-bordachar-benoit-717440318fa8.md) · Agencia Nacional de Ciberseguridad (ANCI) · ✓
 - [Mihai Marcuta](people/p-mihai-marcuta-e83c349df5f9.md) · NodeShift
 - [Mika Shimizu](people/p-mika-shimizu-07e0289cb1d1.md) · Japan External Trade Organization (JETRO)
 - [Mike Butcher MBE](people/p-mike-butcher-mbe-c59c55b9e4bc.md) · Pathfounders, UK

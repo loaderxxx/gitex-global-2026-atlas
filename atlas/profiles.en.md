@@ -225,3 +225,15 @@ A subject of the 9 December programme discussion and a synthetic listing in the 
 - [Jacob Ward](people/p-jacob-ward-fc75d3101c1d.md) — Technology journalist and former NBC News technology correspondent. Wrote The Loop about how algorithms shape choices and co-wrote and hosted PBS’s Hacking Your Mind. Listed for the 7 December 10:15 discussion on powering AI infrastructure and the 12:20 discussion on the AI market.
 - [Trevor Martin](people/p-trevor-martin-0baa3f640274.md) — Co-founder and CEO of Mammoth Biosciences, a biotechnology company developing potential therapies for genetic diseases. He earned his doctorate at Stanford. Listed for the 7 December 16:35 session on the future of genetic medicine.
 - [Richard Lui](people/p-richard-lui-d2d60882189e.md) — Television news anchor and journalist. Wrote Enough About Me, a book on caregiving and selflessness. Listed in the programme for the 7 December 09:00 opening MC remarks.
+
+## AI infrastructure, governance and enterprise adoption
+
+- [Alex Saroyan](people/p-alex-saroyan-7524eeb990e1.md) — The 9 December GITEX agenda credits him on the network behind an AI factory or cloud. It lists the same title twice in distinct programme slots.
+- [David Casem](people/p-david-casem-9e24f80d1ec2.md) — Listed for the 8 December discussion about what locally available GPUs change beyond sovereignty.
+- [Ann Marie Lavigne](people/p-ann-marie-lavigne-ffe85e1ac16e.md) — Listed for the 8 December panel on which business functions can be delegated to AI.
+- [Chris Erasmus](people/p-chris-erasmus-81fa227ea876.md) — Listed in the 9 December agenda for a discussion on limits to AI autonomy.
+- [Ammar Al Malik](people/p-ammar-al-malik-bed80b2fe336.md) — Listed for the 8 December session about how cities compete for talent and technology.
+- [H.E. Mario Nobile](people/p-mario-nobile-43f699209d00.md) — Agenda credits span cross-border AI, scaling AI in public administration and the difference between sovereignty and dependence.
+- [Kashifu Inuwa Abdullahi](people/p-kashifu-inuwa-abdullahi-1e22781f24b7.md) — Listed for the 10 December panel on technology and city operations.
+- [Dr. Dirk Jungnickel](people/p-dirk-jungnickel-42ce5badf06f.md) — Listed for the 8 December agenda item on accelerating Dubai's adoption of AI agents.
+- [Michelle Bordachar Benoit](people/p-michelle-bordachar-benoit-717440318fa8.md) — The agenda lists her for discussions on sovereign AI and Chile's national cybersecurity approach. The organiser's short title does not specify the acting status; ANCI does.

@@ -100,7 +100,7 @@
 - [Karim Tout](people/p-karim-tout-f0aafc94197e.md) · Uqudo
 - [Karthick Janakiraman](people/p-karthick-janakiraman-26552565e903.md) · Alshaya Group
 - [Karthik Rameshkumar](people/p-karthik-rameshkumar-0335cd0db62b.md) · Entire
-- [Kashifu Inuwa Abdullahi](people/p-kashifu-inuwa-abdullahi-1e22781f24b7.md) · National Information Technology Development Agency
+- [Kashifu Inuwa Abdullahi](people/p-kashifu-inuwa-abdullahi-1e22781f24b7.md) · National Information Technology Development Agency · ✓
 - [Keith Koo](people/p-keith-koo-f88e04100696.md) · Silicon Valley Insider
 - [Ken Wang](people/p-ken-wang-598886d20ee9.md) · XPENG
 - [Keshav Malik](people/p-keshav-malik-8f4164934102.md) · LinkedIn

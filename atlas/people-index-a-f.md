@@ -33,7 +33,7 @@
 - [Alaa Amra](people/p-alaa-amra-c4b798cdc9ad.md) · Canva
 - [Alaa El Huni](people/p-alaa-el-huni-3559e0a1faa8.md) · Goliath Technology
 - [Alessandra Pellini](people/p-alessandra-pellini-41c7cf176175.md) · Iflow Group Consulting
-- [Alex Saroyan](people/p-alex-saroyan-7524eeb990e1.md) · Netris Inc
+- [Alex Saroyan](people/p-alex-saroyan-7524eeb990e1.md) · Netris Inc · ✓
 - [Ali Abdulla Hasan Salman](people/p-ali-abdulla-hasan-salman-71edde9f7057.md) · Ministry of Oil and Environment
 - [Ali Alajme](people/p-ali-alajme-5ed6fcb084d5.md) · Dubai Chambers
 - [Ali Seto](people/p-ali-seto-04856d50deee.md) · FEDS Drone Academy
@@ -45,7 +45,7 @@
 - [Alyaa Al Mulla](people/p-alyaa-al-mulla-6efa28b41949.md) · Longevity - Public Policy Think Tank
 - [Alyaa Al Mulla](people/p-alyaa-al-mulla-2b16eae1f17b.md) · Longevity Think Tank
 - [Amarsh Chaturvedi](people/p-amarsh-chaturvedi-ca4072d70bf4.md) · Produktiv AI
-- [Ammar Al Malik](people/p-ammar-al-malik-bed80b2fe336.md) · Managing Director of Dubai Internet City
+- [Ammar Al Malik](people/p-ammar-al-malik-bed80b2fe336.md) · Managing Director of Dubai Internet City · ✓
 - [Amoye Henry](people/p-amoye-henry-1422e142327e.md) · Pitch Better Inc. / FoundHers VC
 - [Amr Kamel](people/p-amr-kamel-58e0795fbb41.md) · Microsoft / Microsoft UAE · ◆
 - [Ana Brito](people/p-ana-brito-98c88a7c2ddd.md) · ApexBrasil – Brazilian Trade and Investment Promotion Agency
@@ -60,7 +60,7 @@
 - [Anirudh Suri](people/p-anirudh-suri-2b4071356d00.md) · India Internet Fund
 - [Ankit Mehta](people/p-ankit-mehta-6fd1488aef1c.md) · ideaForge Technology Limited
 - [Ankit Shukla](people/p-ankit-shukla-0f9101cda83e.md) · QNA Marcom and Events
-- [Ann Marie Lavigne](people/p-ann-marie-lavigne-ffe85e1ac16e.md) · Snowflake
+- [Ann Marie Lavigne](people/p-ann-marie-lavigne-ffe85e1ac16e.md) · Snowflake · ✓
 - [Anne Neuberger](people/p-anne-neuberger-74d300edb168.md) · Andreessen Horowitz
 - [Anne Neuberger](people/p-anne-neuberger-2d0c55a0a183.md) · a16z · ✓
 - [Anshuman Raj](people/p-anshuman-raj-d9519fcab20f.md) · Madhya Pradesh State Electronics Development Corporation, Department of Science and Technology
@@ -112,7 +112,7 @@
 - [Charles-Edouard Bouée](people/p-charles-edouard-bouee-51efce9a1ebe.md) · Quartermaster.ai
 - [Charlie Stephens](people/p-charlie-stephens-26801b857703.md) · Fidelity Investments
 - [Chenlin Meng](people/p-chenlin-meng-68f8a482b471.md) · Pika
-- [Chris Erasmus](people/p-chris-erasmus-81fa227ea876.md) · AWS
+- [Chris Erasmus](people/p-chris-erasmus-81fa227ea876.md) · AWS · ✓
 - [Chris Strobl](people/p-chris-strobl-a055095f104a.md) · GitFlash
 - [Chris Unwin](people/p-chris-unwin-c4d552480c12.md) · Collibra
 - [Christine Tsai](people/p-christine-tsai-2e15328a2f09.md) · 500 Global · ✓
@@ -130,7 +130,7 @@
 - [Daniel Alimov](people/p-daniel-alimov-df6dd52e6a99.md) · Retailhub
 - [Daniel Jiang](people/p-daniel-jiang-3d6a423c2d28.md) · AGIBOT (Zhiyuan Robotics)
 - [Daniel Jiang](people/p-daniel-jiang-79da234e7040.md) · AGIBOT
-- [David Casem](people/p-david-casem-9e24f80d1ec2.md) · Telnyx
+- [David Casem](people/p-david-casem-9e24f80d1ec2.md) · Telnyx · ✓
 - [David Foy](people/p-david-foy-7a515d1f34fd.md) · Government of Luxembourg
 - [David Henry](people/p-david-henry-ddff4a543bf3.md) · Mal
 - [David Rowan](people/p-david-rowan-9b4e6a466f76.md) · WIRED · ✓
@@ -161,7 +161,7 @@
 - [Dr. Bilal Baloch](people/p-bilal-baloch-7a12282c102d.md) · Shorooq
 - [Dr. Craig Willcox](people/p-craig-willcox-a483775d5765.md) · Okinawa Research Center for Longevity Science
 - [Dr. David Barzilai](people/p-david-barzilai-1e6a79e3b6ae.md) · Harvard Medical School
-- [Dr. Dirk Jungnickel](people/p-dirk-jungnickel-42ce5badf06f.md) · Emirates Group
+- [Dr. Dirk Jungnickel](people/p-dirk-jungnickel-42ce5badf06f.md) · Emirates Group · ✓
 - [Echo Li](people/p-echo-li-8c12070e48ff.md) · Huawei Cloud
 - [Edmund Atcheson](people/p-edmund-atcheson-8805afd25376.md) · Adobe
 - [Edwin Cheung](people/p-edwin-cheung-34623513aecc.md)

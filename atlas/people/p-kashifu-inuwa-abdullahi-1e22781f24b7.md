@@ -2,7 +2,21 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-kashifu-inuwa-abdullahi-1e22781f24b7` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-kashifu-inuwa-abdullahi-1e22781f24b7` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+Нигерийское агентство NITDA указывает его как генерального директора: первое назначение состоялось в 2019 году. Согласно биографии агентства, он работал над сетевой архитектурой в Galaxy Backbone, а в Центральном банке Нигерии участвовал в создании реестра технологической архитектуры.
+
+Nigeria's NITDA identifies him as director-general and CEO, first appointed in 2019. His agency biography documents network architecture work at Galaxy Backbone and earlier work on the Central Bank of Nigeria's technology architecture repository.
+
+## Роль на GITEX / GITEX role
+
+Указан в программе 10 декабря в панели о технологиях для управления городом.
+
+Listed for the 10 December panel on technology and city operations.
+
+[Официальная программа / Official programme](https://www.gitex.com/agenda) · [10 декабря / 10 December](../agenda-10.md). Программа не подтверждает выступление. / A programme credit is not proof of an appearance.
 
 **Публичные должности / Reported roles:** Director General & CEO.
 
@@ -18,5 +32,6 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [NITDA: official individual biography](https://nitda.gov.ng/kashifu-inuwa-abdullahi-ccie/)
+- [NITDA: current management listing](https://nitda.gov.ng/management-team/)
 - [GITEX Global · каталожная карточка / listed in roster](https://www.gitex.com/speakers-2026)
