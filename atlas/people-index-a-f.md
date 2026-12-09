@@ -12,7 +12,7 @@
 - [Abdulla AlGaoud](people/p-abdulla-algaoud-11c120101975.md) · Dubai Chamber of Digital Economy
 - [Abdulla Chaer](people/p-abdulla-chaer-d80451c73a76.md) · American Hospital
 - [Abdullah Memon](people/p-abdullah-memon-55b651f1442a.md) · Emerge Technologies
-- [Abdulmajeed Harmoodi](people/p-abdulmajeed-harmoodi-cc988d289b0c.md) · Khazna Data Centers
+- [Abdulmajeed Harmoodi](people/p-abdulmajeed-harmoodi-cc988d289b0c.md) · Khazna Data Centers · ✓
 - [Abidin Karabulut](people/p-abidin-karabulut-e81ee5eb022c.md) · Linkingbridge Media
 - [Aby Sam Thomas](people/p-aby-sam-thomas-1f42bc1c43a7.md) · Inc. Arabia
 - [Adam Palmer](people/p-adam-palmer-92c309958734.md) · Adobe
@@ -184,7 +184,7 @@
 - [Fadi Naffah](people/p-fadi-naffah-ea8d73bf703a.md) · ARIS
 - [Fahad Ali](people/p-fahad-ali-0cd966f0705d.md) · Broomstick Creative Global Canada Startup Association
 - [Fahed Bizzari](people/p-fahed-bizzari-aa6a9854ee8c.md) · Bellamy Alden AI Consulting
-- [Faheem Ahamed](people/p-faheem-ahamed-c851f9dc32a2.md) · G42
+- [Faheem Ahamed](people/p-faheem-ahamed-c851f9dc32a2.md) · G42 · ✓
 - [Faisal Al Hawi](people/p-faisal-al-hawi-b81f72bb50e2.md) · Department of Government Enablement - Abu Dhabi
 - [Faisal Ameer Malik](people/p-faisal-ameer-malik-54818b7ab4d3.md) · Huawei Enterprise Business
 - [Fareed Al Jawhari](people/p-fareed-al-jawhari-d176e657fb50.md) · Micropolis Robotics

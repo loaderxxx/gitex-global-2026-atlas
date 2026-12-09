@@ -45,7 +45,7 @@
 - [Harsh Jha](people/p-harsh-jha-07da1ca2f01e.md) · Thrifty AI
 - [Hasan Haider](people/p-hasan-haider-ab889199191e.md) · Plus VC
 - [Hassan Ali Abdulla Ibrahim Alnoon](people/p-hassan-ali-abdulla-ibrahim-alnoon-28b7c2ef2ce2.md) · Spark Studios
-- [Hassan Alnaqbi](people/p-hassan-alnaqbi-e3a5102af435.md) · Khazna Data Centers
+- [Hassan Alnaqbi](people/p-hassan-alnaqbi-e3a5102af435.md) · Khazna Data Centers · ✓
 - [Hend AlAbbar](people/p-hend-alabbar-b18a85b17470.md) · Dubai Health
 - [Hon. Babajide Sanwo-Olu](people/p-hon-babajide-sanwo-olu-f9f9ac64b2a9.md) · Lagos State Government
 - [Hossam Hamdy](people/p-hossam-hamdy-4e86930830ca.md) · Harness

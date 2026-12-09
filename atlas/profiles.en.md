@@ -237,3 +237,17 @@ A subject of the 9 December programme discussion and a synthetic listing in the 
 - [Kashifu Inuwa Abdullahi](people/p-kashifu-inuwa-abdullahi-1e22781f24b7.md) — Listed for the 10 December panel on technology and city operations.
 - [Dr. Dirk Jungnickel](people/p-dirk-jungnickel-42ce5badf06f.md) — Listed for the 8 December agenda item on accelerating Dubai's adoption of AI agents.
 - [Michelle Bordachar Benoit](people/p-michelle-bordachar-benoit-717440318fa8.md) — The agenda lists her for discussions on sovereign AI and Chile's national cybersecurity approach. The organiser's short title does not specify the acting status; ANCI does.
+
+## From AI infrastructure to enterprise controls
+
+- [Abdulmajeed Harmoodi](people/p-abdulmajeed-harmoodi-cc988d289b0c.md) — The 9 December programme lists him for the national-scale AI compute session on generating tokens.
+- [Hassan Alnaqbi](people/p-hassan-alnaqbi-e3a5102af435.md) — The organiser lists him as Khazna CEO; this extract does not match him to a specific 2026 session.
+- [Rima Semaan](people/p-rima-semaan-90adb0982336.md) — The 9 December agenda lists Semaan for the panel on how much autonomy to give AI systems.
+- [Shukri Eid](people/p-shukri-eid-6bf99da5ded6.md) — The 8 December agenda lists him for the panel on scaling agentic AI across an enterprise.
+- [Madhavi Reddy](people/p-madhavi-reddy-1e14dd7eaad3.md) — The 8 December GITEX agenda lists Reddy for the Careem case on building trust while deploying AI at scale.
+- [H.E. Matar Saeed Al Hemeiri](people/p-matar-saeed-al-hemeiri-4d996ba0321c.md) — The 2026 organiser roster lists him in that role; a particular session is not matched in this extract.
+- [Faheem Ahamed](people/p-faheem-ahamed-c851f9dc32a2.md) — The 9 December agenda lists him for the opening and the session on building trust into AI by design.
+- [Yassine El Bakiouli](people/p-yassine-el-bakiouli-a4ad2c35685d.md) — GITEX lists him for Building the Intelligent Enterprise on 9 December. Its title wording is retained separately from Oracle’s February title.
+- [Mark Latonero](people/p-mark-latonero-0ed40652df83.md) — The 9 December programme lists Latonero for the discussion on designing trust into AI.
+- [Thomas Pramotedham](people/p-thomas-pramotedham-3355af8f1902.md) — The 9 December agenda lists him for the discussion on moving applied AI from plans into everyday services.
+- [Talal Al Kaissi](people/p-talal-al-kaissi-7a71cc0ea542.md) — Core42 names him as a signatory of the Scality memorandum at GITEX on 8 December; detailed terms are still subject to subsequent agreements. This is separate evidence of signing, not a talk credit. No programme slot is matched here.

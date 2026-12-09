@@ -56,7 +56,7 @@
 - [Shivani Siroya](people/p-shivani-siroya-9e443d83f34b.md) · Tala
 - [Shruti Kapoor](people/p-shruti-kapoor-61851f73a0c8.md) · The Momentum Studio
 - [Shubham Agnihotri](people/p-shubham-agnihotri-6387010a2fb7.md) · IDFC First Bank
-- [Shukri Eid](people/p-shukri-eid-6bf99da5ded6.md) · IBM
+- [Shukri Eid](people/p-shukri-eid-6bf99da5ded6.md) · IBM · ✓
 - [Shweta Rajpal Kohli](people/p-shweta-rajpal-kohli-4686da5d063e.md) · Startup Policy Forum
 - [Sibel Ağlamaz](people/p-sibel-aglamaz-dfd4c108d10d.md) · Cibeles Partners
 - [Siddhant Agarwal](people/p-siddhant-agarwal-a90611e904c3.md) · ClickHouse Inc
@@ -73,7 +73,7 @@
 - [Sudip Roy](people/p-sudip-roy-18d3918a0379.md) · Adaption Labs
 - [T. Ufuk Eren](people/p-t-ufuk-eren-a8a946180aa2.md) · EnaBridge Ventures
 - [Taha M. Khalifa](people/p-taha-m-khalifa-ec904ecb5807.md) · Intel Corporation
-- [Talal Al Kaissi](people/p-talal-al-kaissi-7a71cc0ea542.md) · Core42
+- [Talal Al Kaissi](people/p-talal-al-kaissi-7a71cc0ea542.md) · Core42 · ✓
 - [Tanishi Mookerjee](people/p-tanishi-mookerjee-f1991904d206.md) · Thrifty AI
 - [Tarek Kaddoumi](people/p-tarek-kaddoumi-b00ccff90904.md) · Snowflake
 - [Tareq Masoud](people/p-tareq-masoud-61c6f55c521c.md) · Snowflake
@@ -82,7 +82,7 @@
 - [Tejpaul Bhatia (Tej)](people/p-tejpaul-bhatia-tej-d591df1388dc.md) · Nebex
 - [Tenry Fu](people/p-tenry-fu-f35823a739e4.md) · Spectro Cloud
 - [Theresa Evanoff](people/p-theresa-evanoff-c23c3bed74fe.md) · Global Angel Investor Network (GAIN)
-- [Thomas Pramotedham](people/p-thomas-pramotedham-3355af8f1902.md) · Presight
+- [Thomas Pramotedham](people/p-thomas-pramotedham-3355af8f1902.md) · Presight · ✓
 - [Tian Hua](people/p-tian-hua-5729195f3e43.md) · Swancor Advanced Materials (PrimeBOT)
 - [Tiffany Saade](people/p-tiffany-saade-ebb740e8aa8b.md) · Ministry of Information Technology and Artificial Intelligence
 - [Tilly Norwood](people/p-tilly-norwood-e0c7fdc18c0b.md) · Particle 6
@@ -115,7 +115,7 @@
 - [Yagub Rahimov](people/p-yagub-rahimov-cb053c0848ef.md) · Polygraf AI
 - [Yaser Helmy](people/p-yaser-helmy-66c54bdea5d9.md) · INTEL-CS
 - [Yash Shah](people/p-yash-shah-a5a354592c4d.md) · TiE Global
-- [Yassine El Bakiouli](people/p-yassine-el-bakiouli-a4ad2c35685d.md) · Oracle
+- [Yassine El Bakiouli](people/p-yassine-el-bakiouli-a4ad2c35685d.md) · Oracle · ✓
 - [Yitz Applbaum](people/p-yitz-applbaum-7c474ea10ccc.md) · Kinetica Ventures
 - [York von Eichel-Streiber](people/p-york-von-eichel-streiber-d4eb594a00f6.md) · NinjaOne
 - [Yosuke Kurihara](people/p-yosuke-kurihara-a97b135c78ce.md) · ARK Inc.

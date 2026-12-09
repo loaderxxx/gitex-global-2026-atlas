@@ -15,14 +15,14 @@
 - [Dr. Richard Marshall](people/p-richard-marshall-6d6df473e108.md) · Juvenescence
 - [H.E. Maher Al Kaabi](people/p-maher-al-kaabi-97a55677ba56.md) · Alserkal Group
 - [H.E. Mario Nobile](people/p-mario-nobile-43f699209d00.md) · Agenzia per l'Italia Digitale (AGID) · ✓
-- [H.E. Matar Saeed Al Hemeiri](people/p-matar-saeed-al-hemeiri-4d996ba0321c.md) · Digital Dubai Government Establishment
+- [H.E. Matar Saeed Al Hemeiri](people/p-matar-saeed-al-hemeiri-4d996ba0321c.md) · Digital Dubai Government Establishment · ✓
 - [H.E. Mohamed Ali Al Shorafa](people/p-mohamed-ali-al-shorafa-fc2f5a3cde87.md) · Department of Municipalities and Transport (DMT)
 - [H.E. Omar Sultan Al Olama](people/p-omar-sultan-al-olama-a6fae7b0c779.md) · Ministry of State for Artificial Intelligence
 - [H.E. Rafał Rosiński](people/p-rafa-rosinski-6f8eeebc999f.md) · Ministry of Digital Affairs
 - [H.E. Rashad Hasanov](people/p-rashad-hasanov-efa9156800f2.md) · Ministry of Digital Development and Transport of the Republic of Azerbaijan
 - [Mac Malkawi](people/p-mac-malkawi-f3e57f03ef90.md) · BLINC Space
 - [Maciej Kawecki PhD](people/p-maciej-kawecki-phd-2a9984ce9304.md) · This Is The World LLC
-- [Madhavi Reddy](people/p-madhavi-reddy-1e14dd7eaad3.md) · AWS
+- [Madhavi Reddy](people/p-madhavi-reddy-1e14dd7eaad3.md) · AWS · ✓
 - [Mahavir Pratap Sharma](people/p-mahavir-pratap-sharma-5c5b1ea1ead9.md) · Swishin Ventures
 - [Major Khalid Tahlak](people/p-major-khalid-tahlak-191902154959.md) · Dubai Police
 - [Manjit Sareen](people/p-manjit-sareen-25b7c69b0023.md) · Longevity Clinics World
@@ -35,7 +35,7 @@
 - [Maria Axinte](people/p-maria-axinte-2087617fe86b.md) · DNA-Longevity
 - [María del Pilar López Uribe](people/p-maria-del-pilar-lopez-uribe-9ce53a2a3fd0.md) · Government of Bogota
 - [Mariano Albera](people/p-mariano-albera-71cadeb467b0.md) · Checkout.com
-- [Mark Latonero](people/p-mark-latonero-0ed40652df83.md) · Responsible AI Future Foundation
+- [Mark Latonero](people/p-mark-latonero-0ed40652df83.md) · Responsible AI Future Foundation · ✓
 - [Martina Kikic](people/p-martina-kikic-4a56e138be51.md) · The Brand Up Co.
 - [Marvin Ruf](people/p-marvin-ruf-d072cbf94c94.md) · Here Technologies
 - [Marwan Abdulaziz Janahi](people/p-marwan-abdulaziz-janahi-5508a0131bbb.md) · Dubai Science Park
@@ -171,7 +171,7 @@
 - [Rémy Houselstein](people/p-remy-houselstein-2ac0ca129cd7.md) · Hackuity
 - [Rhett Power](people/p-rhett-power-fbc10d9848b2.md) · Forbes
 - [Richard Lui](people/p-richard-lui-d2d60882189e.md) · MSNOW · ✓
-- [Rima Semaan](people/p-rima-semaan-90adb0982336.md) · Microsoft
+- [Rima Semaan](people/p-rima-semaan-90adb0982336.md) · Microsoft · ✓
 - [Rishi Bal](people/p-rishi-bal-e866a5d04898.md) · BharatGen
 - [Rob Silsbury](people/p-rob-silsbury-0589bb8cb0d0.md) · Alshaya Group
 - [Robby Yung](people/p-robby-yung-9ce932cf45bf.md) · Animoca Brands
