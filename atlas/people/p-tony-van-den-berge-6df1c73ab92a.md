@@ -2,7 +2,19 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-tony-van-den-berge-6df1c73ab92a` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-tony-van-den-berge-6df1c73ab92a` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+Cloudflare называет ван ден Берге своим региональным вице-президентом по EMEA. В собственном отчёте о мероприятии в Таллине компания указывает его выступление о роли ИТ-руководителей в модернизации организаций с упором на сетевую инфраструктуру.
+
+Cloudflare identifies van den Berge as its EMEA geographic vice president. Its own Tallinn event recap credits him with a keynote on what IT leaders can do to modernise organisations, with connectivity infrastructure as a practical focus.
+
+## Роль на GITEX / GITEX role
+
+В программе GITEX 8 декабря он указан в сессии о практическом управлении ИИ.
+
+The 8 December GITEX programme lists him for a session on AI governance in practice.
 
 **Публичные должности / Reported roles:** GEO Vice-President, EMEA.
 
@@ -18,5 +30,5 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [Cloudflare: named Tallinn keynote recap and EMEA role](https://www.linkedin.com/posts/cloudflare_cloudflareimmerse-tallinn2025-connectivitycloud-activity-7333768564392255488-L0Iz)
 - [GITEX Global · каталожная карточка / listed in roster](https://www.gitex.com/speakers-2026)

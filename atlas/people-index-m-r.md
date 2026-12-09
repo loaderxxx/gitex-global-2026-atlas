@@ -77,7 +77,7 @@
 - [Mohamed Amin](people/p-mohamed-amin-51f873dd4186.md) · IEEE
 - [Mohamed Sadawy](people/p-mohamed-sadawy-d82014d0cec0.md) · Bukhatir Investments Limited
 - [Mohamed Safar Niyas](people/p-mohamed-safar-niyas-4659e0de6434.md) · Alpha Data
-- [Mohamed Zouari](people/p-mohamed-zouari-48ac5d78bb3d.md) · Mistral AI
+- [Mohamed Zouari](people/p-mohamed-zouari-48ac5d78bb3d.md) · Mistral AI · ✓
 - [Mohammad Abulhouf](people/p-mohammad-abulhouf-1a96d1133983.md) · Nutanix
 - [Mohammad AlMheiri](people/p-mohammad-almheiri-ce2e8161e65c.md) · Dubai Chambers
 - [Mohammad Arshad Ahmad](people/p-mohammad-arshad-ahmad-e2949a68db1e.md) · Decoding Data Science

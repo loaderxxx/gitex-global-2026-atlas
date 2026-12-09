@@ -90,7 +90,7 @@
 - [Josh Stageberg](people/p-josh-stageberg-a0bb629932c4.md) · SolarWinds
 - [Juby Jose](people/p-juby-jose-949fce35ebdb.md) · Kerala Startup Mission
 - [Julia Konzen](people/p-julia-konzen-78cf6ec366fa.md) · Biosens
-- [Julian David](people/p-julian-david-110b425d9c00.md) · techUK
+- [Julian David](people/p-julian-david-110b425d9c00.md) · techUK · ✓
 - [Julie Huguet](people/p-julie-huguet-b6a451035187.md) · La French Tech, Ministry of Economy and Finance
 - [Julien Choukroun](people/p-julien-choukroun-73534259c417.md) · Data Green
 - [Julien Plouzeau](people/p-julien-plouzeau-f9c4833eaf74.md) · Oraseya Capital

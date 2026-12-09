@@ -81,7 +81,7 @@
 - [Aslan Sultanov](people/p-aslan-sultanov-35e50c2c6f05.md) · White Hill Capital
 - [Assel Ospanova](people/p-assel-ospanova-c121b7e6683a.md) · Astana Hub Ventures
 - [Astronaut Marcos Pontes](people/p-astronaut-marcos-pontes-ce488c129dcd.md) · Federal Senate of Brazil
-- [Atif Ali Albreiki](people/p-atif-ali-albreiki-ed69363df26e.md) · Dubai Health
+- [Atif Ali Albreiki](people/p-atif-ali-albreiki-ed69363df26e.md) · Dubai Health · ✓
 - [Avita Garhwal](people/p-avita-garhwal-afafed1054a5.md) · Presight
 - [Avtandil Kasradze](people/p-avtandil-kasradze-54add33336e3.md) · Georgia's Innovation and Technology Agency (GITA)
 - [Aya Mamdouh](people/p-aya-mamdouh-ff8972a04809.md) · Ayas Aura
@@ -163,7 +163,7 @@
 - [Dr. David Barzilai](people/p-david-barzilai-1e6a79e3b6ae.md) · Harvard Medical School
 - [Dr. Dirk Jungnickel](people/p-dirk-jungnickel-42ce5badf06f.md) · Emirates Group · ✓
 - [Echo Li](people/p-echo-li-8c12070e48ff.md) · Huawei Cloud
-- [Edmund Atcheson](people/p-edmund-atcheson-8805afd25376.md) · Adobe
+- [Edmund Atcheson](people/p-edmund-atcheson-8805afd25376.md) · Adobe · ✓
 - [Edwin Cheung](people/p-edwin-cheung-34623513aecc.md)
 - [Edwin Cheung](people/p-edwin-cheung-c2f1bcf40d36.md) · Gate Group
 - [Edwin Cheung](people/p-edwin-cheung-a1f7539977af.md)
@@ -207,7 +207,7 @@
 - [Freda Xu](people/p-freda-xu-806ce1b96366.md) · Tencent Cloud and Smart Industries Group
 - [Frederick Khoury](people/p-frederick-khoury-4013ebc22df0.md) · Snowflake
 - [H.E. Ahmet Burak Dağlıoğlu](people/p-ahmet-burak-dagl-oglu-47da982dd0e7.md) · Investment and Finance Office
-- [H.E. Dr. Amal Abdulrahim](people/p-amal-abdulrahim-6ab08ffb0949.md) · Ministry of Climate Change and Environment
+- [H.E. Dr. Amal Abdulrahim](people/p-amal-abdulrahim-6ab08ffb0949.md) · Ministry of Climate Change and Environment · ✓
 - [H.E. Dr. E. Vishnu Vardhan Reddy](people/p-e-vishnu-vardhan-reddy-2ae9a2115b1f.md) · Consulate General of India Dubai
 - [Prof. Ernesto Damiani](people/p-ernesto-damiani-6d5af673b090.md) · Khalifa University Center for Cyber Physical Systems
 - [Prof. Faisal Nazir](people/p-faisal-nazir-40c256aba36a.md) · York St John University

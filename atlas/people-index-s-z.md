@@ -6,7 +6,7 @@
 
 - [Dr. Sian Proctor](people/p-sian-proctor-bfb9761b4415.md) · SpaceX Inspiration4
 - [Dr. Teik Guan Tan](people/p-teik-guan-tan-926f1fa46aec.md) · pQCee
-- [Dr. Tyrone Grandison](people/p-tyrone-grandison-a3e72e0a66ad.md) · Cornerstone Assurance Corporation
+- [Dr. Tyrone Grandison](people/p-tyrone-grandison-a3e72e0a66ad.md) · Cornerstone Assurance Corporation · ✓
 - [Dr. Valentyn Volkov](people/p-valentyn-volkov-45b2b7b1b6ab.md) · XPANCEO
 - [Dr. William Seeds](people/p-william-seeds-dc0ba48d0902.md) · Obelix Life
 - [Dr. Zhengtao Zhang](people/p-zhengtao-zhang-174b23f19c9c.md) · Zhongke Huisi Embodied Intelligence (Hunan) Co
@@ -19,7 +19,7 @@
 - [Prof. Samir El-Masri](people/p-samir-el-masri-6f05b565dbf8.md) · Arab Society for Digital Transformation
 - [Saad Pall](people/p-saad-pall-cedc742bde00.md) · Fasset
 - [Saeed Al Gergawi](people/p-saeed-al-gergawi-412d2b4d8aab.md) · Dubai Chamber of Digital Economy
-- [Saeed Al-Falasi](people/p-saeed-al-falasi-062eb2fc9a11.md) · Dubai Future Foundation - UAE
+- [Saeed Al-Falasi](people/p-saeed-al-falasi-062eb2fc9a11.md) · Dubai Future Foundation - UAE · ✓
 - [Saeed Amidi](people/p-saeed-amidi-5572b2aaa1c6.md) · Plug and Play
 - [Safder Nazir](people/p-safder-nazir-baff3bb45095.md) · Huawei - UAE
 - [Said Abu Hijleh](people/p-said-abu-hijleh-08b8363c69ce.md) · DAI Global / Innovative Private Sector Development II Project (IPSD II)
@@ -40,7 +40,7 @@
 - [Sergey Shayakhmetov](people/p-sergey-shayakhmetov-38fcc12ff3b7.md) · Longevium
 - [Serik Akishev](people/p-serik-akishev-f4272a4df155.md) · Welcomevideo.ai
 - [Seth Youssef](people/p-seth-youssef-e7244237dae5.md) · Snowflake
-- [Shaaz Nasir](people/p-shaaz-nasir-1bec84c12d10.md) · Adobe
+- [Shaaz Nasir](people/p-shaaz-nasir-1bec84c12d10.md) · Adobe · ✓
 - [Shameema Parveen](people/p-shameema-parveen-4fee55faa615.md) · TiE Dubai
 - [Shannon Neilsen](people/p-shannon-neilsen-9c27e7890606.md) · WAHA Health
 - [Shayma Kurz](people/p-shayma-kurz-bac64c0c1c4c.md) · Digital Advice Consulting
@@ -93,7 +93,7 @@
 - [Tony Ashraf](people/p-tony-ashraf-12cbf982e086.md) · BlackRock
 - [Tony Feghali](people/p-tony-feghali-c8a75ddef48b.md) · Potech
 - [Tony Tawk](people/p-tony-tawk-2fce97bf85e3.md) · Kong
-- [Tony van den Berge](people/p-tony-van-den-berge-6df1c73ab92a.md) · Cloudflare
+- [Tony van den Berge](people/p-tony-van-den-berge-6df1c73ab92a.md) · Cloudflare · ✓
 - [Trevor Martin](people/p-trevor-martin-0baa3f640274.md) · Mammoth Biosciences · ✓
 - [Trevor Thompson](people/p-trevor-thompson-163090c09268.md) · Scale AI · ✓
 - [Tushar Kanade](people/p-tushar-kanade-3cfd2fc0146a.md) · The Frontier State, Harvard University

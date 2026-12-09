@@ -276,3 +276,15 @@ A subject of the 9 December programme discussion and a synthetic listing in the 
 - [Nathan Hancock](people/p-nathan-hancock-82726124336a.md) — The 8 December programme lists him for a session on building lasting competitive advantage when AI is widely available.
 - [Rocky Yu](people/p-rocky-yu-29b53d106c51.md) — Programme credits span a founders’ panel on 7 December and discussions on commercialising research and superintelligence on 8 December.
 - [Fayez Ibbini](people/p-fayez-ibbini-599ca80d0d44.md) — The 8 December programme lists him for a discussion of trust and cooperation between people and machines.
+
+## Public services, industry partnerships and AI deployment
+
+- [Saeed Al-Falasi](people/p-saeed-al-falasi-062eb2fc9a11.md) — The 10 December programme lists him for a panel on technology and city operations.
+- [Julian David](people/p-julian-david-110b425d9c00.md) — The 8 December programme lists him for a discussion on trust and durable technology partnerships.
+- [Atif Ali Albreiki](people/p-atif-ali-albreiki-ed69363df26e.md) — The 8 December agenda lists him in the session on accelerating Dubai’s adoption of AI agents.
+- [H.E. Dr. Amal Abdulrahim](people/p-amal-abdulrahim-6ab08ffb0949.md) — Listed for the 8 December panel on scaling agentic AI across an organisation.
+- [Edmund Atcheson](people/p-edmund-atcheson-8805afd25376.md) — The GITEX roster identifies him with Adobe; the atlas extract does not match him to a specific programme slot.
+- [Shaaz Nasir](people/p-shaaz-nasir-1bec84c12d10.md) — Listed in the organiser’s roster with Adobe; no specific programme slot is matched in this extract.
+- [Mohamed Zouari](people/p-mohamed-zouari-48ac5d78bb3d.md) — The 8 December programme lists him for the discussion on the relative cost of trust and compute. The GITEX role wording is retained separately from his earlier self-published title.
+- [Dr. Tyrone Grandison](people/p-tyrone-grandison-a3e72e0a66ad.md) — The 10 December programme lists him in the debate on translating AI research into practice by 2030.
+- [Tony van den Berge](people/p-tony-van-den-berge-6df1c73ab92a.md) — The 8 December GITEX programme lists him for a session on AI governance in practice.

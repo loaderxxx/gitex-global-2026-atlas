@@ -51,7 +51,7 @@
 | [Aslan Sultanov](people/p-aslan-sultanov-35e50c2c6f05.md) | White Hill Capital | Managing Partner | — |
 | [Assel Ospanova](people/p-assel-ospanova-c121b7e6683a.md) | Astana Hub Ventures | Chief Financial Officer | — |
 | [Astronaut Marcos Pontes](people/p-astronaut-marcos-pontes-ce488c129dcd.md) | Federal Senate of Brazil | Senator | — |
-| [Atif Ali Albreiki](people/p-atif-ali-albreiki-ed69363df26e.md) | Dubai Health | Chief Digital & AI Officer | — |
+| [Atif Ali Albreiki](people/p-atif-ali-albreiki-ed69363df26e.md) | Dubai Health | Chief Digital & AI Officer | ✓ |
 | [Avtandil Kasradze](people/p-avtandil-kasradze-54add33336e3.md) | Georgia's Innovation and Technology Agency (GITA) | Chairman | — |
 | [Babajide Sanwo-Olu](people/p-babajide-sanwo-olu-25c251b3f9f4.md) | Lagos State | Governor | ✓ |
 | [Bagdat Mussin](people/p-bagdat-mussin-3e661b9c4f64.md) | JSC Kazakhtelecom | Chairman of the Board | — |
@@ -100,10 +100,10 @@
 | [Dr. Markus Pflitsch](people/p-markus-pflitsch-72f46ef2b0cf.md) | TerraQuantum | CEO, Founder and Chairman | — |
 | [Dr. Mohamad El Dallal](people/p-mohamad-el-dallal-8b26fc03f3cd.md) | IEEE | Chair of the IEEE Entrepreneurship Global Committee | — |
 | [Dr. Mohamed Kafsi](people/p-mohamed-kafsi-f3a718b56855.md) | Nexthink | Head of AI & Innovation | — |
-| [Dr. Tyrone Grandison](people/p-tyrone-grandison-a3e72e0a66ad.md) | Cornerstone Assurance Corporation | Chief AI Officer | — |
+| [Dr. Tyrone Grandison](people/p-tyrone-grandison-a3e72e0a66ad.md) | Cornerstone Assurance Corporation | Chief AI Officer | ✓ |
 | [Dr. Zhengtao Zhang](people/p-zhengtao-zhang-174b23f19c9c.md) | Zhongke Huisi Embodied Intelligence (Hunan) Co | Chairman, Hyperhands | — |
 | [Echo Li](people/p-echo-li-8c12070e48ff.md) | Huawei Cloud | General Manager of AgentArts | — |
-| [Edmund Atcheson](people/p-edmund-atcheson-8805afd25376.md) | Adobe | Head of Innovation, Middle East | — |
+| [Edmund Atcheson](people/p-edmund-atcheson-8805afd25376.md) | Adobe | Head of Innovation, Middle East | ✓ |
 | [Edwin Cheung](people/p-edwin-cheung-34623513aecc.md) | — | Executive Director of Gate Group & CEO of Gate Dubai | — |
 | [Ekta Shah](people/p-ekta-shah-a63364ef6b12.md) | Aivar Innovations | Solutions Architect in AI/ML | — |
 | [Elçin Uzunoğlu](people/p-elcin-uzunoglu-e725ef1c3b0c.md) | Standard Chartered | Head of Credit Portfolio Analytics, Middle-East and Pakistan | — |
@@ -147,7 +147,7 @@
 | [Gurmeet Singh](people/p-gurmeet-singh-8ea6581a88fc.md) | Electronics and Computer Software Export Promotion Council (ESC) | CEO & Executive Director | — |
 | [H.E Tigist Hamid Mohammed](people/p-tigist-hamid-mohammed-bc11898c18be.md) | Information Network Security Administration (INSA) | Director-General | — |
 | [H.E. Ahmet Burak Dağlıoğlu](people/p-ahmet-burak-dagl-oglu-47da982dd0e7.md) | Investment and Finance Office | President | — |
-| [H.E. Dr. Amal Abdulrahim](people/p-amal-abdulrahim-6ab08ffb0949.md) | Ministry of Climate Change and Environment | Assistant Undersecretary for the Support Services Sector, Chief AI Officer and Chief Innovation Officer | — |
+| [H.E. Dr. Amal Abdulrahim](people/p-amal-abdulrahim-6ab08ffb0949.md) | Ministry of Climate Change and Environment | Assistant Undersecretary for the Support Services Sector, Chief AI Officer and Chief Innovation Officer | ✓ |
 | [H.E. Ģirts Jaunzems](people/p-girts-jaunzems-241277b64bd7.md) | Republic of Latvia | Minister of Foreign Affairs | — |
 | [H.E. Mario Nobile](people/p-mario-nobile-43f699209d00.md) | Agenzia per l'Italia Digitale (AGID) | Director General | ✓ |
 | [H.E. Matar Saeed Al Hemeiri](people/p-matar-saeed-al-hemeiri-4d996ba0321c.md) | Digital Dubai Government Establishment | Chief Executive Officer | ✓ |
@@ -194,7 +194,7 @@
 | [Jonathan Adashek](people/p-jonathan-adashek-956be63ef1b8.md) | IBM | Senior Vice President and Chief Global Affairs Officer | ✓ |
 | [Jordi Spranger](people/p-jordi-spranger-05d82db06c46.md) | Spranic | Founder | — |
 | [Josh Stageberg](people/p-josh-stageberg-a0bb629932c4.md) | SolarWinds | Group Vice President of Product Management | — |
-| [Julian David](people/p-julian-david-110b425d9c00.md) | techUK | CEO | — |
+| [Julian David](people/p-julian-david-110b425d9c00.md) | techUK | CEO | ✓ |
 | [Justin Li](people/p-justin-li-b8406f9e8323.md) | QYRO (PrimeBOT) | Vice President of Overseas Sales | — |
 | [Justo Chang](people/p-justo-chang-a44e0351123d.md) | Rokid | APAC VP | — |
 | [Karim Rizkallah](people/p-karim-rizkallah-c319a484392e.md) | OpenText | Regional Vice President, Solution Consulting &#124; Emerging Markets | — |
@@ -257,7 +257,7 @@
 | [Mohamed Amin](people/p-mohamed-amin-51f873dd4186.md) | IEEE | IEEE Industry Ambassador | — |
 | [Mohamed Sadawy](people/p-mohamed-sadawy-d82014d0cec0.md) | Bukhatir Investments Limited | Group Chief Information Officer I BIL - Corporate | — |
 | [Mohamed Safar Niyas](people/p-mohamed-safar-niyas-4659e0de6434.md) | Alpha Data | AI Cloud Engineer | — |
-| [Mohamed Zouari](people/p-mohamed-zouari-48ac5d78bb3d.md) | Mistral AI | Managing Director MEA | — |
+| [Mohamed Zouari](people/p-mohamed-zouari-48ac5d78bb3d.md) | Mistral AI | Managing Director MEA | ✓ |
 | [Mohammad Abulhouf](people/p-mohammad-abulhouf-1a96d1133983.md) | Nutanix | Vice President & General Manager, Middle East & Africa | — |
 | [Mohammad AlMheiri](people/p-mohammad-almheiri-ce2e8161e65c.md) | Dubai Chambers | Business Growth | — |
 | [Mohammad Arshad Ahmad](people/p-mohammad-arshad-ahmad-e2949a68db1e.md) | Decoding Data Science | Principal Data Scientist | — |
@@ -321,7 +321,7 @@
 | [Roshan Lakshmipathy](people/p-roshan-lakshmipathy-13b1c1a708ee.md) | Mindware | Product Manager – Cloud and XaaS | — |
 | [Roula Ghafary](people/p-roula-ghafary-8839ff947d1f.md) | Nokia | Vice President Middle East | — |
 | [Ryan Wang](people/p-ryan-wang-81365514b4d0.md) | Solaris Venture Partners | General Partner | — |
-| [Saeed Al-Falasi](people/p-saeed-al-falasi-062eb2fc9a11.md) | Dubai Future Foundation - UAE | Director, Dubai Centre for Artificial Intelligence | — |
+| [Saeed Al-Falasi](people/p-saeed-al-falasi-062eb2fc9a11.md) | Dubai Future Foundation - UAE | Director, Dubai Centre for Artificial Intelligence | ✓ |
 | [Saeed Amidi](people/p-saeed-amidi-5572b2aaa1c6.md) | Plug and Play | CEO | — |
 | [Safder Nazir](people/p-safder-nazir-baff3bb45095.md) | Huawei - UAE | SVP, Public Sector, Middle East and Central Asia | — |
 | [Saken Nurtazayev](people/p-saken-nurtazayev-95b2581b4d5b.md) | Kazakhstan’s Ministry of Artificial Intelligence and Digital Development | Acting Chairman of the Committee for Breakthrough Technologies and Digital Assets | — |
@@ -334,7 +334,7 @@
 | [Sayantan Dev](people/p-sayantan-dev-02311d34c866.md) | Redington | CEO, Software Solutions Group | — |
 | [Sean Spicer](people/p-sean-spicer-c444e17c72d7.md) | ADNOC | Senior Adviser, Technology & Innovation | — |
 | [Seth Youssef](people/p-seth-youssef-e7244237dae5.md) | Snowflake | Head of AI & Data Sovereignty | — |
-| [Shaaz Nasir](people/p-shaaz-nasir-1bec84c12d10.md) | Adobe | Head of Solution Consulting - Middle East and Africa | — |
+| [Shaaz Nasir](people/p-shaaz-nasir-1bec84c12d10.md) | Adobe | Head of Solution Consulting - Middle East and Africa | ✓ |
 | [Shayma Kurz](people/p-shayma-kurz-bac64c0c1c4c.md) | Digital Advice Consulting | CEO & Founder | — |
 | [Sherali Dzhurabaev](people/p-sherali-dzhurabaev-0430d3abd2ec.md) | Total Advertising Group | Founder & Managing Director | — |
 | [Sherif Beshara](people/p-sherif-beshara-5ffec486ffeb.md) | American Hospital Dubai | Group CEO | — |
@@ -365,7 +365,7 @@
 | [Tomas Lamanauskas](people/p-tomas-lamanauskas-ebc1012b4b7f.md) | International Telecommunication Union (ITU) | Deputy Secretary General | — |
 | [Tony Ashraf](people/p-tony-ashraf-12cbf982e086.md) | BlackRock | Managing Director, Head of Technology & Operations and Head of Digital Assets | — |
 | [Tony Tawk](people/p-tony-tawk-2fce97bf85e3.md) | Kong | Staff Solutions Engineer | — |
-| [Tony van den Berge](people/p-tony-van-den-berge-6df1c73ab92a.md) | Cloudflare | GEO Vice-President, EMEA | — |
+| [Tony van den Berge](people/p-tony-van-den-berge-6df1c73ab92a.md) | Cloudflare | GEO Vice-President, EMEA | ✓ |
 | [Trevor Martin](people/p-trevor-martin-0baa3f640274.md) | Mammoth Biosciences | Co-Founder & CEO | ✓ |
 | [Trevor Thompson](people/p-trevor-thompson-163090c09268.md) | Scale AI | President - International | ✓ |
 | [Tushar Kanade](people/p-tushar-kanade-3cfd2fc0146a.md) | The Frontier State, Harvard University | Founder & Ex-Researcher | — |
