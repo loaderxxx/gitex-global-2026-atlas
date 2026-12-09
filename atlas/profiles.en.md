@@ -317,3 +317,18 @@ A subject of the 9 December programme discussion and a synthetic listing in the 
 - [Seth Youssef](people/p-seth-youssef-e7244237dae5.md) — Listed by the GITEX organiser for Snowflake; no specific programme slot is reliably matched here.
 - [Frank Van Caenegem](people/p-frank-van-caenegem-34862c9dbdfe.md) — The 9 December agenda lists him for a discussion on responsibility where enterprise IT security meets factory operations.
 - [Chris Unwin](people/p-chris-unwin-c4d552480c12.md) — The organiser lists him for Collibra. No specific GITEX slot is matched in the extract.
+
+## Regional cloud, public pilots and operational security
+
+- [H.E. Wesam Lootah](people/p-wesam-lootah-16d51af12b54.md) — The GITEX roster lists him with GovDigital; no GITEX session is matched in this extract.
+- [André Molina](people/p-andre-molina-9cd0815e8d71.md) — The 8–9 December programme lists him for discussions on national defensive capacity and third-party supply-chain risk.
+- [Ioannis Alexakis](people/p-ioannis-alexakis-a1832d8d5894.md) — Listed for the 8 December discussion about European breach-reporting timelines. Its title does not establish a legal deadline for every organisation.
+- [Hani Bani Amer](people/p-hani-bani-amer-c36d77fcefbb.md) — Listed with Tony van den Berge for the 8 December session on practical AI governance.
+- [Eugene Kaspersky](people/p-eugene-kaspersky-941dec911554.md) — The 8 December programme lists him in the slot titled Keeping Up with the Speed of LAight.
+- [Vladislav Tushkanov](people/p-vladislav-tushkanov-05211053e67d.md) — Listed in the 8 December agenda for a session on risk reduction and trust during AI adoption.
+- [Tareq Masoud](people/p-tareq-masoud-61c6f55c521c.md) — The 9 December atlas extract links him to a GITEX discussion of agents in government.
+- [Jakob Widerberg](people/p-jakob-widerberg-1b50889583f7.md) — Listed on 8 December for a session on moving from a proof of concept to a centre of excellence.
+- [William Yao](people/p-william-yao-8059225c231c.md) — Listed for GITEX sessions on moving from assistants to agents on 8 December and on planned Qoder updates on 10 December.
+- [Mike Gibson](people/p-mike-gibson-d1924c7cb5b2.md) — The 8 December GITEX programme lists him for the panel on sovereign AI and operational control.
+- [Dr. Markus Pflitsch](people/p-markus-pflitsch-72f46ef2b0cf.md) — GITEX and Expand North Star roster entries are recorded, but no specific GITEX slot is matched here.
+- [Rami Sarieddine](people/p-rami-sarieddine-f00dd774243c.md) — GITEX lists him with Microsoft; no specific programme slot is matched in this extract.

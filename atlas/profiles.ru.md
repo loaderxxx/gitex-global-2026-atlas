@@ -317,3 +317,18 @@
 - [Seth Youssef](people/p-seth-youssef-e7244237dae5.md) — Организатор указал его от Snowflake; конкретный слот в доступном срезе не сопоставлен.
 - [Frank Van Caenegem](people/p-frank-van-caenegem-34862c9dbdfe.md) — В программе 9 декабря он указан в дискуссии о том, кто отвечает за риски на стыке ИТ-безопасности и производства.
 - [Chris Unwin](people/p-chris-unwin-c4d552480c12.md) — Организатор указал его от Collibra. Конкретный слот GITEX в доступном срезе не сопоставлен.
+
+## Региональные облака, государственные пилоты и операционная безопасность
+
+- [H.E. Wesam Lootah](people/p-wesam-lootah-16d51af12b54.md) — В списке GITEX он указан от GovDigital; конкретная сессия в срезе не сопоставлена.
+- [André Molina](people/p-andre-molina-9cd0815e8d71.md) — В программе 8–9 декабря он указан в дискуссиях о национальных возможностях киберзащиты и рисках цепочки поставщиков.
+- [Ioannis Alexakis](people/p-ioannis-alexakis-a1832d8d5894.md) — В программе 8 декабря указан в дискуссии о европейских сроках уведомления об инцидентах. Название сессии не устанавливает правовой срок для всех организаций.
+- [Hani Bani Amer](people/p-hani-bani-amer-c36d77fcefbb.md) — В программе 8 декабря он указан вместе с Тони ван ден Берге на сессии о практическом управлении ИИ.
+- [Eugene Kaspersky](people/p-eugene-kaspersky-941dec911554.md) — В программе 8 декабря он указан в сессии Keeping Up with the Speed of LAight.
+- [Vladislav Tushkanov](people/p-vladislav-tushkanov-05211053e67d.md) — В программе 8 декабря указан в сессии о снижении рисков и доверии при внедрении ИИ.
+- [Tareq Masoud](people/p-tareq-masoud-61c6f55c521c.md) — Срез программы GITEX на 9 декабря связывает его с обсуждением агентов в государственном управлении.
+- [Jakob Widerberg](people/p-jakob-widerberg-1b50889583f7.md) — В программе 8 декабря указан в сессии о переходе от пробного проекта к центру компетенций.
+- [William Yao](people/p-william-yao-8059225c231c.md) — В программе GITEX он указан 8 декабря на сессии о переходе от помощников к агентам и 10 декабря на сессии о планируемых обновлениях Qoder.
+- [Mike Gibson](people/p-mike-gibson-d1924c7cb5b2.md) — В программе GITEX 8 декабря он указан на панели о суверенном ИИ и контроле эксплуатации.
+- [Dr. Markus Pflitsch](people/p-markus-pflitsch-72f46ef2b0cf.md) — Сохранены записи из списков GITEX и Expand North Star; конкретный слот GITEX в срезе не сопоставлен.
+- [Rami Sarieddine](people/p-rami-sarieddine-f00dd774243c.md) — В списке GITEX он указан от Microsoft; конкретная сессия в срезе не сопоставлена.

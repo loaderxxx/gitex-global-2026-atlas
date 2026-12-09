@@ -33,7 +33,7 @@
 | [Dr. Bilal Baloch](people/p-bilal-baloch-7a12282c102d.md) | Shorooq | Partner | — |
 | [Dr. Craig Willcox](people/p-craig-willcox-a483775d5765.md) | Okinawa Research Center for Longevity Science | Co-principal Investigator and Head of Research Development | — |
 | [Dr. David Barzilai](people/p-david-barzilai-1e6a79e3b6ae.md) | Harvard Medical School | Longevity Physician · Longevity Medicine Physician, Lecturer | — |
-| [Dr. Markus Pflitsch](people/p-markus-pflitsch-72f46ef2b0cf.md) | TerraQuantum | CEO, Founder and Chairman | — |
+| [Dr. Markus Pflitsch](people/p-markus-pflitsch-72f46ef2b0cf.md) | TerraQuantum | CEO, Founder and Chairman | ✓ |
 | [Dr. Mo Elzek](people/p-mo-elzek-46d8ce84198d.md) | London Longevity | Founder | — |
 | [Dr. Valentyn Volkov](people/p-valentyn-volkov-45b2b7b1b6ab.md) | XPANCEO | Co-Founder & Chief Scientific Officer · Founder and CTO | — |
 | [Edwin Cheung](people/p-edwin-cheung-c2f1bcf40d36.md) | Gate Group | Executive Director of Gate Group & CEO of Gate Dubai | — |

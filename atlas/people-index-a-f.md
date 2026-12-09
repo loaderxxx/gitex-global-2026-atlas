@@ -51,7 +51,7 @@
 - [Ana Brito](people/p-ana-brito-98c88a7c2ddd.md) · ApexBrasil – Brazilian Trade and Investment Promotion Agency
 - [Ana Paula Assis](people/p-ana-paula-assis-c5732742dac0.md) · IBM Europe, Middle East, Africa and Asia Pacific / IBM · ✓
 - [Anand Prasanna](people/p-anand-prasanna-45a3da3ef72f.md) · Iron Pillar
-- [André Molina](people/p-andre-molina-9cd0815e8d71.md) · Institutional Security Office of the Presidency of the Republic of Brazil (GSI)
+- [André Molina](people/p-andre-molina-9cd0815e8d71.md) · Institutional Security Office of the Presidency of the Republic of Brazil (GSI) · ✓
 - [Andreas Horn](people/p-andreas-horn-f1aafde4fd54.md) · Human in the Loop · ✓
 - [Andres Juarez](people/p-andres-juarez-f1329da9fe36.md) · Microsoft
 - [Andrew Mironov](people/p-andrew-mironov-41992270c987.md) · Intel
@@ -176,7 +176,7 @@
 - [Eric Verdin](people/p-eric-verdin-9789dd554b61.md) · Buck Institute for Research on Aging / Buck Institute · ◆
 - [Eric Wan](people/p-eric-wan-8331d3c66bcd.md) · Alibaba Cloud International · ✓
 - [Eric Wan](people/p-eric-wan-a49903bf7e18.md)
-- [Eugene Kaspersky](people/p-eugene-kaspersky-941dec911554.md) · Kaspersky
+- [Eugene Kaspersky](people/p-eugene-kaspersky-941dec911554.md) · Kaspersky · ✓
 - [Evin McMullen](people/p-evin-mcmullen-77382e59049d.md) · AmanTrue
 - [Evren Aker](people/p-evren-aker-e86ad045c86c.md) · Mastercard
 - [Fabrizio Del Maffeo](people/p-fabrizio-del-maffeo-ec7cdd33c9eb.md) · Axelera AI

@@ -34,7 +34,7 @@
 | [Ammar Al Malik](people/p-ammar-al-malik-bed80b2fe336.md) | Managing Director of Dubai Internet City | Executive Vice President of Commercial at TECOM Group | ✓ |
 | [Amr Kamel](people/p-amr-kamel-58e0795fbb41.md) | Microsoft · Microsoft UAE | Managing Director - Microsoft UAE | ◆ |
 | [Ana Paula Assis](people/p-ana-paula-assis-c5732742dac0.md) | IBM Europe, Middle East, Africa and Asia Pacific · IBM | SVP and Chair · SVP & Chair, IBM Europe, Middle East, Africa & Asia Pacific | ✓ |
-| [André Molina](people/p-andre-molina-9cd0815e8d71.md) | Institutional Security Office of the Presidency of the Republic of Brazil (GSI) | Secretary of Cybersecurity and Information Security | — |
+| [André Molina](people/p-andre-molina-9cd0815e8d71.md) | Institutional Security Office of the Presidency of the Republic of Brazil (GSI) | Secretary of Cybersecurity and Information Security | ✓ |
 | [Andreas Horn](people/p-andreas-horn-f1aafde4fd54.md) | Human in the Loop | Founder | ✓ |
 | [Andres Juarez](people/p-andres-juarez-f1329da9fe36.md) | Microsoft | CTO, G42 Partnership | — |
 | [Andrew Mironov](people/p-andrew-mironov-41992270c987.md) | Intel | Industry Technical Specialist | — |
@@ -97,7 +97,7 @@
 | [Dr. Dirk Jungnickel](people/p-dirk-jungnickel-42ce5badf06f.md) | Emirates Group | SVP Enterprise Data & Analytics | ✓ |
 | [Dr. Hussam Al Hamadi](people/p-hussam-al-hamadi-0cc8c94b8ee7.md) | University of Dubai | Vice-Chair of the IEEE UAE Section | — |
 | [Dr. Lydia Kostopoulos](people/p-lydia-kostopoulos-d0d59f3eaac0.md) | Abundance Studio | Founder | — |
-| [Dr. Markus Pflitsch](people/p-markus-pflitsch-72f46ef2b0cf.md) | TerraQuantum | CEO, Founder and Chairman | — |
+| [Dr. Markus Pflitsch](people/p-markus-pflitsch-72f46ef2b0cf.md) | TerraQuantum | CEO, Founder and Chairman | ✓ |
 | [Dr. Mohamad El Dallal](people/p-mohamad-el-dallal-8b26fc03f3cd.md) | IEEE | Chair of the IEEE Entrepreneurship Global Committee | — |
 | [Dr. Mohamed Kafsi](people/p-mohamed-kafsi-f3a718b56855.md) | Nexthink | Head of AI & Innovation | ✓ |
 | [Dr. Tyrone Grandison](people/p-tyrone-grandison-a3e72e0a66ad.md) | Cornerstone Assurance Corporation | Chief AI Officer | ✓ |
@@ -113,7 +113,7 @@
 | [Eric Dong](people/p-eric-dong-faf38afc1840.md) | WeRide | Middle East General Manager | — |
 | [Eric Verdin](people/p-eric-verdin-9789dd554b61.md) | Buck Institute for Research on Aging · Buck Institute | President and CEO · President & CEO | ◆ |
 | [Eric Wan](people/p-eric-wan-8331d3c66bcd.md) | Alibaba Cloud International | GM Cloud Middle East, Africa & Türkiye & VP | ✓ |
-| [Eugene Kaspersky](people/p-eugene-kaspersky-941dec911554.md) | Kaspersky | CEO | — |
+| [Eugene Kaspersky](people/p-eugene-kaspersky-941dec911554.md) | Kaspersky | CEO | ✓ |
 | [Evren Aker](people/p-evren-aker-e86ad045c86c.md) | Mastercard | Vice President, Partnerships Sales EEMEA | — |
 | [Fadi Naffah](people/p-fadi-naffah-ea8d73bf703a.md) | ARIS | Chief Growth Officer | — |
 | [Fahed Bizzari](people/p-fahed-bizzari-aa6a9854ee8c.md) | Bellamy Alden AI Consulting | Author, AI Empowerment for Business Leaders | — |
@@ -157,14 +157,14 @@
 | [H.E. Saud Al Dhawyani](people/p-saud-al-dhawyani-ea6c29a6bbbe.md) | Department of Government Enablement - Abu Dhabi | Executive Director - Digital Cloud & Infrastructure Operations | ✓ |
 | [H.E. Sergey Cheremin](people/p-sergey-cheremin-ba830b9e4793.md) | — | Minister of the Moscow Government | — |
 | [H.E. Shaza Fatima Khawaja](people/p-shaza-fatima-khawaja-ad17156db530.md) | Ministry of IT & Telecom | Minister | ✓ |
-| [H.E. Wesam Lootah](people/p-wesam-lootah-16d51af12b54.md) | Department of Government Enablement - Abu Dhabi | Director General GovDigital | — |
+| [H.E. Wesam Lootah](people/p-wesam-lootah-16d51af12b54.md) | Department of Government Enablement - Abu Dhabi | Director General GovDigital | ✓ |
 | [Hadi Anwar](people/p-hadi-anwar-429f936b3236.md) | CPX | CEO | ✓ |
 | [Hadi Kotaich](people/p-hadi-kotaich-706ef7dda59b.md) | Meta | Research Engineer & Scientist | — |
 | [Haishan Wu](people/p-haishan-wu-f4fc24e06892.md) | Zand | Head of Innovation, AI & Data | ✓ |
 | [Hamed Al Zubaidi](people/p-hamed-al-zubaidi-0f76ad066c88.md) | General Civil Aviation Authority | Senior Manager Research and Development | — |
 | [Hamza Naqshbandi](people/p-hamza-naqshbandi-9b813241430d.md) | Adobe | Strategic Customer Value Director | — |
 | [Hamzeh Shaghlil](people/p-hamzeh-shaghlil-d0ca51f858bd.md) | Tencent Cloud | Head of AI & Cloud Solutions Middle East | — |
-| [Hani Bani Amer](people/p-hani-bani-amer-c36d77fcefbb.md) | Al Etihad Payments | Head of Information Security | — |
+| [Hani Bani Amer](people/p-hani-bani-amer-c36d77fcefbb.md) | Al Etihad Payments | Head of Information Security | ✓ |
 | [Harke Harkema](people/p-harke-harkema-fbd82052a07d.md) | Snowflake | Senior Solution Engineer | — |
 | [Hassan Ali Abdulla Ibrahim Alnoon](people/p-hassan-ali-abdulla-ibrahim-alnoon-28b7c2ef2ce2.md) | Spark Studios | Founder and CEO | — |
 | [Hassan Alnaqbi](people/p-hassan-alnaqbi-e3a5102af435.md) | Khazna Data Centers | CEO | ✓ |
@@ -174,10 +174,10 @@
 | [Husameldin Mukhtar](people/p-husameldin-mukhtar-48d5666e7a26.md) | University of Dubai | Director of Research | — |
 | [Hussain Dibas](people/p-hussain-dibas-b6f09eb54dcc.md) | Adobe | Senior Solutions Consultant | — |
 | [Hussien Mostafa Ezzalden](people/p-hussien-mostafa-ezzalden-1c3e70bea69f.md) | Global Innovation & Entrepreneurship Company L.L.C | Business Development Manager | — |
-| [Ioannis Alexakis](people/p-ioannis-alexakis-a1832d8d5894.md) | National Cybersecurity Authority of Greece, Ministry Of Digital Governance | Head of General Directorate for Strategic Planning | — |
+| [Ioannis Alexakis](people/p-ioannis-alexakis-a1832d8d5894.md) | National Cybersecurity Authority of Greece, Ministry Of Digital Governance | Head of General Directorate for Strategic Planning | ✓ |
 | [Israa Lulu](people/p-israa-lulu-8a39e088e580.md) | American School of Creative Science | Head of Innovation & Digital Learning | — |
 | [Jacob Ward](people/p-jacob-ward-fc75d3101c1d.md) | CNN | Veteran Journalist and Author, Contributor | ✓ |
-| [Jakob Widerberg](people/p-jakob-widerberg-1b50889583f7.md) | Insight | AI Transformation Consultant | — |
+| [Jakob Widerberg](people/p-jakob-widerberg-1b50889583f7.md) | Insight | AI Transformation Consultant | ✓ |
 | [Jamey Butcher](people/p-jamey-butcher-d7e9f6f8c9c6.md) | Chemonics International | Chair & CEO | — |
 | [Jane Wakefield](people/p-jane-wakefield-c7201732c311.md) | BBC | Former Senior Tech & Broadcast Journalist | — |
 | [Jasim Al Awadi](people/p-jasim-al-awadi-59b24c608df0.md) | du | Chief ICT Officer | — |
@@ -244,7 +244,7 @@
 | [Michelle Bordachar Benoit](people/p-michelle-bordachar-benoit-717440318fa8.md) | Agencia Nacional de Ciberseguridad (ANCI) | National Director | ✓ |
 | [Mike Butcher MBE](people/p-mike-butcher-mbe-c59c55b9e4bc.md) | Pathfounders, UK | Former Editor-at-large at TechCrunch; & Founder & Editor | — |
 | [Mike Chen](people/p-mike-chen-2aa534f842ac.md) | Synology | Senior Sales Manager | — |
-| [Mike Gibson](people/p-mike-gibson-d1924c7cb5b2.md) | TrendAI | Chief Customer Officer | — |
+| [Mike Gibson](people/p-mike-gibson-d1924c7cb5b2.md) | TrendAI | Chief Customer Officer | ✓ |
 | [Mikko Hyppönen](people/p-mikko-hypponen-f98e7ca64ee8.md) | Sensofusion | Chief Research Officer | ◆ |
 | [Mikko Lavanti](people/p-mikko-lavanti-af6b5eaef136.md) | Nokia | President, Middle East and Africa | — |
 | [Ming Shi](people/p-ming-shi-8ba3499c0d6e.md) | Qoder International by Alibaba Cloud | Senior Product & Solution Architect | — |
@@ -304,7 +304,7 @@
 | [Rachel Xie](people/p-rachel-xie-b2c638eb1a05.md) | Tencent Cloud International | General Manager, Tencent Cloud MENA, General Manager of Operations, Channel Development & Marketing | — |
 | [Rajeev Nair](people/p-rajeev-nair-e3dec74f4e30.md) | Core42 | Vice President, Special Projects | — |
 | [Ramanan Ramanathan](people/p-ramanan-ramanathan-9d2fd673ace0.md) | Government of India | Mission Governing Board Member India AI Mission | — |
-| [Rami Sarieddine](people/p-rami-sarieddine-f00dd774243c.md) | Microsoft | Tech Lead for Cloud and AI Solutions | — |
+| [Rami Sarieddine](people/p-rami-sarieddine-f00dd774243c.md) | Microsoft | Tech Lead for Cloud and AI Solutions | ✓ |
 | [Ramia Farrage](people/p-ramia-farrage-5cb17f1edb02.md) | Open Source Media | International Moderator & Presenter | — |
 | [Rana Alkhoury Maroun](people/p-rana-alkhoury-maroun-f03c16e24f86.md) | Stealth | Co-Founder & CTO | — |
 | [Razan Abu Hejleh](people/p-razan-abu-hejleh-d8d646f7077b.md) | Alpha Data | AI Cloud Engineer | — |
@@ -354,7 +354,7 @@
 | [Taha M. Khalifa](people/p-taha-m-khalifa-ec904ecb5807.md) | Intel Corporation | General Manager, Middle East & Africa | — |
 | [Talal Al Kaissi](people/p-talal-al-kaissi-7a71cc0ea542.md) | Core42 | CEO | ✓ |
 | [Tarek Kaddoumi](people/p-tarek-kaddoumi-b00ccff90904.md) | Snowflake | Senior Solution Engineer | — |
-| [Tareq Masoud](people/p-tareq-masoud-61c6f55c521c.md) | Snowflake | Country Manager MENAT | — |
+| [Tareq Masoud](people/p-tareq-masoud-61c6f55c521c.md) | Snowflake | Country Manager MENAT | ✓ |
 | [Tarun Rahul](people/p-tarun-rahul-25e5d0eb9d51.md) | SecureX360 | PreSales Cybersecurity Consultant | — |
 | [Tatev Aslanyan](people/p-tatev-aslanyan-c25343ab483f.md) | Ministry of High-Tech Industry and Artificial Intelligence | Deputy Minister | ✓ |
 | [Thomas Pramotedham](people/p-thomas-pramotedham-3355af8f1902.md) | Presight | Chief Executive Officer | ✓ |
@@ -373,8 +373,8 @@
 | [Vijay Velayutham](people/p-vijay-velayutham-cdd433c02a6c.md) | Ministry of Energy and Infrastructure | Principal Information Security Officer | — |
 | [Vinit Shetty](people/p-vinit-shetty-2a6bf72ba900.md) | SUDO Consultants | DevOps Engineer | — |
 | [Vitor Pereira](people/p-vitor-pereira-5c34e67ff2a0.md) | Zoom Global Smart Cities | Executive Director | — |
-| [Vladislav Tushkanov](people/p-vladislav-tushkanov-05211053e67d.md) | Kaspersky | Head of AI Technology Research Center | — |
-| [William Yao](people/p-william-yao-8059225c231c.md) | Qoder International by Alibaba Cloud | GM | — |
+| [Vladislav Tushkanov](people/p-vladislav-tushkanov-05211053e67d.md) | Kaspersky | Head of AI Technology Research Center | ✓ |
+| [William Yao](people/p-william-yao-8059225c231c.md) | Qoder International by Alibaba Cloud | GM | ✓ |
 | [Yaser Helmy](people/p-yaser-helmy-66c54bdea5d9.md) | INTEL-CS | Chief Technical Officer | — |
 | [Yassine El Bakiouli](people/p-yassine-el-bakiouli-a4ad2c35685d.md) | Oracle | VP – AI & Applications, Gulf Enterprise | ✓ |
 | [York von Eichel-Streiber](people/p-york-von-eichel-streiber-d4eb594a00f6.md) | NinjaOne | Sr Technology Evangelist | — |

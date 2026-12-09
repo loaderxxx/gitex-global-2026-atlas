@@ -2,7 +2,19 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-eugene-kaspersky-941dec911554` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-eugene-kaspersky-941dec911554` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+В индивидуальной биографии компании Евгений Касперский указан как её основатель и генеральный директор. Там описаны ранняя работа над AVP Toolkit Pro, создание компании в 1997 году и его назначение генеральным директором в 2007 году. Это история карьеры, а не оценка нынешних продуктов.
+
+Kaspersky’s individual company biography identifies its founder and CEO. It traces his early defensive software work to the AVP Toolkit Pro team and records the company’s creation in 1997 and his appointment as CEO in 2007. This is a career account, not an endorsement of current products.
+
+## Роль на GITEX / GITEX role
+
+В программе 8 декабря он указан в сессии Keeping Up with the Speed of LAight.
+
+The 8 December programme lists him in the slot titled Keeping Up with the Speed of LAight.
 
 **Публичные должности / Reported roles:** CEO.
 
@@ -18,5 +30,5 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [Kaspersky: individual founder biography](https://www.kaspersky.com/about/team/eugene-kaspersky)
 - [GITEX Global · каталожная карточка / listed in roster](https://www.gitex.com/speakers-2026)

@@ -39,7 +39,7 @@
 - [Hamid Nangialay](people/p-hamid-nangialay-01a5d0a2e73e.md) · 919
 - [Hamza Naqshbandi](people/p-hamza-naqshbandi-9b813241430d.md) · Adobe
 - [Hamzeh Shaghlil](people/p-hamzeh-shaghlil-d0ca51f858bd.md) · Tencent Cloud
-- [Hani Bani Amer](people/p-hani-bani-amer-c36d77fcefbb.md) · Al Etihad Payments
+- [Hani Bani Amer](people/p-hani-bani-amer-c36d77fcefbb.md) · Al Etihad Payments · ✓
 - [Haon Park](people/p-haon-park-9e48f6f73913.md) · AIM Intelligence
 - [Harke Harkema](people/p-harke-harkema-fbd82052a07d.md) · Snowflake
 - [Harsh Jha](people/p-harsh-jha-07da1ca2f01e.md) · Thrifty AI
@@ -55,13 +55,13 @@
 - [Hussain Dibas](people/p-hussain-dibas-b6f09eb54dcc.md) · Adobe
 - [Hussien Mostafa Ezzalden](people/p-hussien-mostafa-ezzalden-1c3e70bea69f.md) · Global Innovation & Entrepreneurship Company L.L.C
 - [Ilman Shazhaev](people/p-ilman-shazhaev-fc75938fb67c.md) · Dizzaract
-- [Ioannis Alexakis](people/p-ioannis-alexakis-a1832d8d5894.md) · National Cybersecurity Authority of Greece, Ministry Of Digital Governance
+- [Ioannis Alexakis](people/p-ioannis-alexakis-a1832d8d5894.md) · National Cybersecurity Authority of Greece, Ministry Of Digital Governance · ✓
 - [Irina Gajiyeva](people/p-irina-gajiyeva-4355f79a1844.md) · ImpactX
 - [Israa Ibrahim](people/p-israa-ibrahim-bb47a2d96ca6.md) · MONIIFY
 - [Israa Lulu](people/p-israa-lulu-8a39e088e580.md) · American School of Creative Science
 - [Jacob Ward](people/p-jacob-ward-fc75d3101c1d.md) · CNN · ✓
 - [Jad Antoun](people/p-jad-antoun-335b55b0386f.md) · Huspy
-- [Jakob Widerberg](people/p-jakob-widerberg-1b50889583f7.md) · Insight
+- [Jakob Widerberg](people/p-jakob-widerberg-1b50889583f7.md) · Insight · ✓
 - [Jamey Butcher](people/p-jamey-butcher-d7e9f6f8c9c6.md) · Chemonics International
 - [Jan Neutze](people/p-jan-neutze-f97cfdaef1a7.md) · Dubai Future Foundation
 - [Jane Wakefield](people/p-jane-wakefield-c7201732c311.md) · BBC

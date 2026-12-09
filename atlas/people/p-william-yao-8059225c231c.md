@@ -2,7 +2,19 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-william-yao-8059225c231c` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-william-yao-8059225c231c` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+В программе конференции Apsara в Амстердаме Alibaba Cloud указывает Яо как руководителя Qoder International и спикера сессии о применениях продукта за пределами генерации кода. Это подтверждает роль и заявленную тему, но не эффективность Qoder в корпоративной разработке.
+
+Alibaba Cloud’s Amsterdam Apsara programme lists Yao as Qoder International’s general manager and credits him with a session about the product’s uses beyond code generation. The programme is evidence of a role and stated topic, not proof of Qoder’s performance on enterprise tasks.
+
+## Роль на GITEX / GITEX role
+
+В программе GITEX он указан 8 декабря на сессии о переходе от помощников к агентам и 10 декабря на сессии о планируемых обновлениях Qoder.
+
+Listed for GITEX sessions on moving from assistants to agents on 8 December and on planned Qoder updates on 10 December.
 
 **Публичные должности / Reported roles:** GM.
 
@@ -17,7 +29,9 @@
 
 Связь означает, что имя есть в программе, а не что выступление состоялось. / A programme credit is not proof of an appearance.
 
+**См. также / See also:** [Eric Wan · Alibaba Cloud](p-eric-wan-8331d3c66bcd.md)
+
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [Alibaba Cloud: named Apsara programme and role](https://www.alibabacloud.com/en/apsara-conference-amsterdam?_p_lc=1)
 - [GITEX Global · каталожная карточка / listed in roster](https://www.gitex.com/speakers-2026)

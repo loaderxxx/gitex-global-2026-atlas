@@ -15,7 +15,7 @@
 - [H.E. Saud Al Dhawyani](people/p-saud-al-dhawyani-ea6c29a6bbbe.md) · Department of Government Enablement - Abu Dhabi · ✓
 - [H.E. Sergey Cheremin](people/p-sergey-cheremin-ba830b9e4793.md)
 - [H.E. Shaza Fatima Khawaja](people/p-shaza-fatima-khawaja-ad17156db530.md) · Ministry of IT & Telecom · ✓
-- [H.E. Wesam Lootah](people/p-wesam-lootah-16d51af12b54.md) · Department of Government Enablement - Abu Dhabi
+- [H.E. Wesam Lootah](people/p-wesam-lootah-16d51af12b54.md) · Department of Government Enablement - Abu Dhabi · ✓
 - [Prof. Samir El-Masri](people/p-samir-el-masri-6f05b565dbf8.md) · Arab Society for Digital Transformation
 - [Saad Pall](people/p-saad-pall-cedc742bde00.md) · Fasset
 - [Saeed Al Gergawi](people/p-saeed-al-gergawi-412d2b4d8aab.md) · Dubai Chamber of Digital Economy
@@ -76,7 +76,7 @@
 - [Talal Al Kaissi](people/p-talal-al-kaissi-7a71cc0ea542.md) · Core42 · ✓
 - [Tanishi Mookerjee](people/p-tanishi-mookerjee-f1991904d206.md) · Thrifty AI
 - [Tarek Kaddoumi](people/p-tarek-kaddoumi-b00ccff90904.md) · Snowflake
-- [Tareq Masoud](people/p-tareq-masoud-61c6f55c521c.md) · Snowflake
+- [Tareq Masoud](people/p-tareq-masoud-61c6f55c521c.md) · Snowflake · ✓
 - [Tarun Rahul](people/p-tarun-rahul-25e5d0eb9d51.md) · SecureX360
 - [Tatev Aslanyan](people/p-tatev-aslanyan-c25343ab483f.md) · Ministry of High-Tech Industry and Artificial Intelligence · ✓
 - [Tejpaul Bhatia (Tej)](people/p-tejpaul-bhatia-tej-d591df1388dc.md) · Nebex
@@ -108,9 +108,9 @@
 - [Vinit Shetty](people/p-vinit-shetty-2a6bf72ba900.md) · SUDO Consultants
 - [Vish Narain](people/p-vish-narain-0730713044b0.md) · Pulsar Capital
 - [Vitor Pereira](people/p-vitor-pereira-5c34e67ff2a0.md) · Zoom Global Smart Cities
-- [Vladislav Tushkanov](people/p-vladislav-tushkanov-05211053e67d.md) · Kaspersky
+- [Vladislav Tushkanov](people/p-vladislav-tushkanov-05211053e67d.md) · Kaspersky · ✓
 - [Walid Bahri](people/p-walid-bahri-aa59aae497ca.md) · Connected Health (RxNow)
-- [William Yao](people/p-william-yao-8059225c231c.md) · Qoder International by Alibaba Cloud
+- [William Yao](people/p-william-yao-8059225c231c.md) · Qoder International by Alibaba Cloud · ✓
 - [William Yao](people/p-william-yao-56ce7d80ab95.md)
 - [Yagub Rahimov](people/p-yagub-rahimov-cb053c0848ef.md) · Polygraf AI
 - [Yaser Helmy](people/p-yaser-helmy-66c54bdea5d9.md) · INTEL-CS

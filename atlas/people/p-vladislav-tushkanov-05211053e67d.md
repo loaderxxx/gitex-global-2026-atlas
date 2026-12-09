@@ -2,7 +2,19 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-vladislav-tushkanov-05211053e67d` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-vladislav-tushkanov-05211053e67d` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+Каталог обучения Kaspersky связывает Тушканова с центром исследований технологий ИИ. В авторской статье Securelist он разбирает, какие риски раскрытия и хранения данных возникают, когда сотрудники вводят сведения в чат-боты. Это материал об оценке риска, а не подтверждение действующих правил хранения у конкретного сервиса.
+
+Kaspersky’s training catalogue identifies Tushkanov with its AI Technology Research Center. He authored a Securelist analysis of chatbot privacy at work, discussing disclosure and retention risks around information employees submit to assistants. The publication concerns how to assess that risk; it is not evidence that any particular retention policy still applies.
+
+## Роль на GITEX / GITEX role
+
+В программе 8 декабря указан в сессии о снижении рисков и доверии при внедрении ИИ.
+
+Listed in the 8 December agenda for a session on risk reduction and trust during AI adoption.
 
 **Публичные должности / Reported roles:** Head of AI Technology Research Center.
 
@@ -18,5 +30,6 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [Kaspersky: named research-centre affiliation](https://xtraining.kaspersky.com/courses/)
+- [Securelist: bylined analysis of workplace chatbot privacy](https://securelist.com/llm-based-chatbots-privacy/110733/)
 - [GITEX Global · каталожная карточка / listed in roster](https://www.gitex.com/speakers-2026)

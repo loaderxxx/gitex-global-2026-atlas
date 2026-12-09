@@ -4,7 +4,7 @@
 
 **183 внутренних карточек / internal cards.** ◆ отдельный отчёт о выступлении; ✓ отдельный профессиональный источник. / ◆ separate recap evidence; ✓ direct professional source.
 
-- [Dr. Markus Pflitsch](people/p-markus-pflitsch-72f46ef2b0cf.md) · TerraQuantum
+- [Dr. Markus Pflitsch](people/p-markus-pflitsch-72f46ef2b0cf.md) · TerraQuantum · ✓
 - [Dr. Mo Elzek](people/p-mo-elzek-46d8ce84198d.md) · London Longevity
 - [Dr. Mohamad El Dallal](people/p-mohamad-el-dallal-8b26fc03f3cd.md) · IEEE
 - [Dr. Mohamed Kafsi](people/p-mohamed-kafsi-f3a718b56855.md) · Nexthink · ✓
@@ -61,7 +61,7 @@
 - [Mike Butcher MBE](people/p-mike-butcher-mbe-c59c55b9e4bc.md) · Pathfounders, UK
 - [Mike Butcher MBE](people/p-mike-butcher-mbe-3fb577c93082.md) · Pathfounders
 - [Mike Chen](people/p-mike-chen-2aa534f842ac.md) · Synology
-- [Mike Gibson](people/p-mike-gibson-d1924c7cb5b2.md) · TrendAI
+- [Mike Gibson](people/p-mike-gibson-d1924c7cb5b2.md) · TrendAI · ✓
 - [Mike Grandio](people/p-mike-grandio-dc3ac17190fb.md) · Mike Grandio
 - [Mikko Hyppönen](people/p-mikko-hypponen-f98e7ca64ee8.md) · Sensofusion · ◆
 - [Mikko Lavanti](people/p-mikko-lavanti-af6b5eaef136.md) · Nokia
@@ -159,7 +159,7 @@
 - [Rajeeshwaran Moorthy, FRAeS](people/p-rajeeshwaran-moorthy-fraes-7bd3310b575c.md) · Space City Asia
 - [Rajeev Nair](people/p-rajeev-nair-e3dec74f4e30.md) · Core42
 - [Ramanan Ramanathan](people/p-ramanan-ramanathan-9d2fd673ace0.md) · Government of India
-- [Rami Sarieddine](people/p-rami-sarieddine-f00dd774243c.md) · Microsoft
+- [Rami Sarieddine](people/p-rami-sarieddine-f00dd774243c.md) · Microsoft · ✓
 - [Ramia Farrage](people/p-ramia-farrage-5cb17f1edb02.md) · Open Source Media
 - [Rana Alkhoury Maroun](people/p-rana-alkhoury-maroun-f03c16e24f86.md) · Stealth
 - [Ranjith Nair](people/p-ranjith-nair-b78f3a16f149.md) · Klab Aviation Consultancy L.L.C.
