@@ -2,7 +2,19 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-anirudh-suri-2b4071356d00` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-anirudh-suri-2b4071356d00` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+Партнёр-основатель India Internet Fund, инвестирующего в технологические проекты ранних стадий в Индии и США. Carnegie India указывает его как внештатного исследователя и автора книги The Great Tech Game (2022) о технологиях и геополитике.
+
+Founding partner of India Internet Fund, an early-stage technology investor focused on India and the US. Carnegie India lists Suri as a nonresident scholar and credits him as the author of the 2022 book The Great Tech Game, on technology and geopolitics.
+
+## Роль на GITEX / GITEX role
+
+В программах 8 и 10 декабря указан в дискуссиях об институциональном капитале, политике масштабирования компаний и финансировании городской автоматизации. Точные позиции приведены ниже.
+
+The 8 and 10 December programmes list him across institutional capital, policy for scaling companies and financing urban automation. Exact credits are listed below.
 
 **Публичные должности / Reported roles:** Managing Partner.
 
@@ -22,6 +34,9 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [Carnegie India individual biography](https://carnegieindia.org/india/people/anirudh-suri)
+- [India Internet Fund team](https://www.indiainternetfund.com/team)
 - [GITEX Global · каталожная карточка / listed in roster](https://www.gitex.com/speakers-2026)
 - [Expand North Star · каталожная карточка / listed in roster](https://expandnorthstar.com/speakers-2026)
+
+- [Организатор: GITEX / GITEX programme](https://www.gitex.com/agenda)

@@ -4,7 +4,7 @@
 
 **127 внутренних карточек / internal cards.** ◆ отдельный отчёт о выступлении; ✓ отдельный профессиональный источник. / ◆ separate recap evidence; ✓ direct professional source.
 
-- [Dr. Sian Proctor](people/p-sian-proctor-bfb9761b4415.md) · SpaceX Inspiration4
+- [Dr. Sian Proctor](people/p-sian-proctor-bfb9761b4415.md) · SpaceX Inspiration4 · ✓
 - [Dr. Teik Guan Tan](people/p-teik-guan-tan-926f1fa46aec.md) · pQCee
 - [Dr. Tyrone Grandison](people/p-tyrone-grandison-a3e72e0a66ad.md) · Cornerstone Assurance Corporation · ✓
 - [Dr. Valentyn Volkov](people/p-valentyn-volkov-45b2b7b1b6ab.md) · XPANCEO

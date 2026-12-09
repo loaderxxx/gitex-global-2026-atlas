@@ -2,7 +2,19 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-jan-neutze-f97cfdaef1a7` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-jan-neutze-f97cfdaef1a7` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+Dubai Future Foundation указывает Нойтце как руководителя регуляторной песочницы. Фонд описывает её как способ испытания технологий и бизнес-моделей в заданных условиях. В более ранних публикациях Microsoft он руководил направлением цифровой дипломатии; это прежняя роль, а не его должность на GITEX.
+
+Dubai Future Foundation identifies Neutze as head of its regulatory sandbox initiative. The foundation describes the sandbox as a way to test technologies and business models under defined conditions. Earlier Microsoft publications identify him in a digital-diplomacy leadership role; that is a prior affiliation, not his GITEX title.
+
+## Роль на GITEX / GITEX role
+
+В программе 8 декабря указан в сессии о дубайской песочнице ИИ и выходе на мировые рынки. Запись не подтверждает выдачу разрешения или исключения для конкретного проекта.
+
+The 8 December programme lists Neutze for the session on Dubai’s AI sandbox and global launch pathways. It establishes no approval or regulatory exception for a named project.
 
 **Публичные должности / Reported roles:** Managing Director, Sandbox Dubai.
 
@@ -18,5 +30,8 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [Microsoft individual author profile (earlier role)](https://blogs.microsoft.com/on-the-issues/author/jneutze/)
+- [Dubai Future Foundation named biography](https://www.dubaifuture.ae/feel-2025/)
 
+
+- [Организатор: GITEX / GITEX programme](https://www.gitex.com/agenda)

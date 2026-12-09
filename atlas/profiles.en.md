@@ -332,3 +332,18 @@ A subject of the 9 December programme discussion and a synthetic listing in the 
 - [Mike Gibson](people/p-mike-gibson-d1924c7cb5b2.md) — The 8 December GITEX programme lists him for the panel on sovereign AI and operational control.
 - [Dr. Markus Pflitsch](people/p-markus-pflitsch-72f46ef2b0cf.md) — GITEX and Expand North Star roster entries are recorded, but no specific GITEX slot is matched here.
 - [Rami Sarieddine](people/p-rami-sarieddine-f00dd774243c.md) — GITEX lists him with Microsoft; no specific programme slot is matched in this extract.
+
+## Checked profiles: AI financing, regulatory pilots and space
+
+- [Anil Joshi](people/p-anil-joshi-33b56d8fea82.md): The 10 December programme lists him on the panel on new funds and growth corridors.
+- [Anirudh Suri](people/p-anirudh-suri-2b4071356d00.md): The 8 and 10 December programmes list him across institutional capital, policy for scaling companies and financing urban automation. Exact credits are listed below.
+- [Anuscha Iqbal](people/p-anuscha-iqbal-c42fb47274ef.md): The 9 December programme lists Iqbal for Qanooni AI’s finalist pitch and jury Q&A. A slot on that list does not establish a prize.
+- [Chenlin Meng](people/p-chenlin-meng-68f8a482b471.md): The 10 December programme lists Meng for a panel on funding companies from pre-seed to public listing or acquisition.
+- [Demetris Skourides](people/p-demetris-skourides-5e112c2dc7b9.md): The 10 December programme lists him for a session on how governments turn national AI plans into operational services.
+- [Dr. Andrew Jackson](people/p-andrew-jackson-d9eba3540436.md): The 10 December programme lists Jackson for a panel about financing the next generation of AI.
+- [Dr. Bilal Baloch](people/p-bilal-baloch-7a12282c102d.md): The 8 December programme lists Baloch for a discussion of how geopolitical shifts may shape ventures in emerging markets.
+- [Dr. Jeanette Epps](people/p-jeanette-epps-e7f662680c8a.md): The 8 December programme lists Epps for a session on the business case for private space activity in the UAE.
+- [Dr. Sian Proctor](people/p-sian-proctor-bfb9761b4415.md): The 8 December programme lists Proctor for the session on the UAE’s private-space business case.
+- [Jan Neutze](people/p-jan-neutze-f97cfdaef1a7.md): The 8 December programme lists Neutze for the session on Dubai’s AI sandbox and global launch pathways. It establishes no approval or regulatory exception for a named project.
+- [JF Gauthier](people/p-jf-gauthier-3c3a918d2a26.md): The 8 December programme lists three credits, on Gulf localisation, Dubai Chambers’ role in agentic AI, and routes into sovereign AI markets.
+- [Astronaut Marcos Pontes](people/p-astronaut-marcos-pontes-ce488c129dcd.md): The 10 December programme lists Pontes for the session on Earth observation as national infrastructure.

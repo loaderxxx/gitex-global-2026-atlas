@@ -7,7 +7,7 @@
 - [Dr. Hinda Daggag](people/p-hinda-daggag-3679ec88ab32.md) · PureHealth
 - [Dr. Hussam Al Hamadi](people/p-hussam-al-hamadi-0cc8c94b8ee7.md) · University of Dubai
 - [Dr. Jaffer Khan](people/p-jaffer-khan-97c10545e379.md) · AEON Clinic
-- [Dr. Jeanette Epps](people/p-jeanette-epps-e7f662680c8a.md) · The Bolden Group
+- [Dr. Jeanette Epps](people/p-jeanette-epps-e7f662680c8a.md) · The Bolden Group · ✓
 - [Dr. Judhi Prasetyo](people/p-judhi-prasetyo-b4e2c0a3d4fd.md) · Middlesex University Dubai
 - [Dr. Kanchi Das](people/p-kanchi-das-c5c1131d81d4.md) · Mentormind
 - [Dr. Lydia Kostopoulos](people/p-lydia-kostopoulos-d0d59f3eaac0.md) · Abundance Studio
@@ -63,7 +63,7 @@
 - [Jad Antoun](people/p-jad-antoun-335b55b0386f.md) · Huspy
 - [Jakob Widerberg](people/p-jakob-widerberg-1b50889583f7.md) · Insight · ✓
 - [Jamey Butcher](people/p-jamey-butcher-d7e9f6f8c9c6.md) · Chemonics International
-- [Jan Neutze](people/p-jan-neutze-f97cfdaef1a7.md) · Dubai Future Foundation
+- [Jan Neutze](people/p-jan-neutze-f97cfdaef1a7.md) · Dubai Future Foundation · ✓
 - [Jane Wakefield](people/p-jane-wakefield-c7201732c311.md) · BBC
 - [Jasim Al Awadi](people/p-jasim-al-awadi-59b24c608df0.md) · du
 - [Jason Yung](people/p-jason-yung-2f1e1c1bee75.md) · Adobe
@@ -76,7 +76,7 @@
 - [Jelena Bin Drai](people/p-jelena-bin-drai-626c280ccd61.md) · Al Das Medical Longevity Clinic
 - [Jesse Liu](people/p-jesse-liu-41470718668b.md) · LimX Dynamics
 - [Jesson Ni](people/p-jesson-ni-4d8b2b0778d3.md) · Huawei
-- [JF Gauthier](people/p-jf-gauthier-3c3a918d2a26.md) · Startup Genome
+- [JF Gauthier](people/p-jf-gauthier-3c3a918d2a26.md) · Startup Genome · ✓
 - [Jimmy Yang](people/p-jimmy-yang-b399cef92240.md) · Alibaba Cloud Intelligence International
 - [Jo Plaete](people/p-jo-plaete-d459d252000a.md) · BRAHMA AI
 - [Joanna Bensz](people/p-joanna-bensz-aa773a82b259.md) · Longevity Center Europe

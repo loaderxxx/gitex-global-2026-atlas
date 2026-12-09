@@ -9,7 +9,7 @@
 | [Alok Jha](people/p-alok-jha-cf0924d151c9.md) | The Economist | Editor - Science and Technology | ✓ |
 | [Alyaa Al Mulla](people/p-alyaa-al-mulla-6efa28b41949.md) | Longevity - Public Policy Think Tank | Founder and CEO | — |
 | [Ana Paula Assis](people/p-ana-paula-assis-c5732742dac0.md) | IBM Europe, Middle East, Africa and Asia Pacific · IBM | SVP and Chair · SVP & Chair, IBM Europe, Middle East, Africa & Asia Pacific | ✓ |
-| [Anirudh Suri](people/p-anirudh-suri-2b4071356d00.md) | India Internet Fund | Managing Partner | — |
+| [Anirudh Suri](people/p-anirudh-suri-2b4071356d00.md) | India Internet Fund | Managing Partner | ✓ |
 | [Anne Neuberger](people/p-anne-neuberger-74d300edb168.md) | Andreessen Horowitz | General Partner and Head of Global Affairs | — |
 | [Anthony Lam](people/p-anthony-lam-41fcceeaaec2.md) | Hong Kong Science & Technology Parks Corporation | Head of Investment | — |
 | [Arya Bolurfrushan](people/p-arya-bolurfrushan-2f930dbb07b9.md) | Applied AI | Founder & CEO | — |
@@ -30,7 +30,7 @@
 | [Dirk Stevens](people/p-dirk-stevens-d776bf7643c9.md) | Dunes Ventures &#124; FRWRDx FZ-LLC | Commercial Partner | — |
 | [Dr. Andy Jackson](people/p-andy-jackson-3d669e7d775f.md) | B Capital | Partner & Chief AI Officer | — |
 | [Dr. Aubrey De Grey](people/p-aubrey-de-grey-e82b810577de.md) | LEV Foundation | President & Chief Science Officer · President & CEO | — |
-| [Dr. Bilal Baloch](people/p-bilal-baloch-7a12282c102d.md) | Shorooq | Partner | — |
+| [Dr. Bilal Baloch](people/p-bilal-baloch-7a12282c102d.md) | Shorooq | Partner | ✓ |
 | [Dr. Craig Willcox](people/p-craig-willcox-a483775d5765.md) | Okinawa Research Center for Longevity Science | Co-principal Investigator and Head of Research Development | — |
 | [Dr. David Barzilai](people/p-david-barzilai-1e6a79e3b6ae.md) | Harvard Medical School | Longevity Physician · Longevity Medicine Physician, Lecturer | — |
 | [Dr. Markus Pflitsch](people/p-markus-pflitsch-72f46ef2b0cf.md) | TerraQuantum | CEO, Founder and Chairman | ✓ |
@@ -53,7 +53,7 @@
 | [Ilman Shazhaev](people/p-ilman-shazhaev-fc75938fb67c.md) | Dizzaract | Founder & CEO | — |
 | [Jad Antoun](people/p-jad-antoun-335b55b0386f.md) | Huspy | CEO & Co-Founder | — |
 | [Jeanne Lim](people/p-jeanne-lim-de97f93bf194.md) | beingAI Corporation | Founder and CEO | — |
-| [JF Gauthier](people/p-jf-gauthier-3c3a918d2a26.md) | Startup Genome | CEO & Founder | — |
+| [JF Gauthier](people/p-jf-gauthier-3c3a918d2a26.md) | Startup Genome | CEO & Founder | ✓ |
 | [Joanna Bensz](people/p-joanna-bensz-aa773a82b259.md) | Longevity Center Europe | Founder and CEO | — |
 | [John Defterios](people/p-john-defterios-caa67183e013.md) | APCO Worldwide | EX. CNN Anchor and Chairman, MENA | — |
 | [John Renkema](people/p-john-renkema-f68b4173f0e2.md) | Avida International | Partner & Head of Private Markets | — |

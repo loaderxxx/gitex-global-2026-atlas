@@ -2,7 +2,19 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-sian-proctor-bfb9761b4415` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-sian-proctor-bfb9761b4415` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+Специалист по наукам о Земле, популяризатор науки и коммерческий астронавт. Организаторы Inspiration4 указывают её как пилота гражданского орбитального полёта 2021 года. Центр Кеннеди также отмечает учреждённую ею награду за вклад в доступность космической отрасли.
+
+Geoscientist, science communicator and commercial astronaut. The Inspiration4 mission lists Proctor as pilot of its 2021 all-civilian orbital flight. The Kennedy Space Center Visitor Complex also credits her with creating an award recognizing inclusive work in the space community.
+
+## Роль на GITEX / GITEX role
+
+В программе 8 декабря указана в сессии о перспективах частной космической деятельности в ОАЭ.
+
+The 8 December programme lists Proctor for the session on the UAE’s private-space business case.
 
 **Публичные должности / Reported roles:** Commercial Astronaut & Mission Pilot.
 
@@ -18,5 +30,8 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [Kennedy Space Center Visitor Complex individual biography](https://www.kennedyspacecenter.com/person/dr-sian-proctor/)
+- [Inspiration4 official mission crew](https://www.inspiration4.com/crew/)
 
+
+- [Организатор: GITEX / GITEX programme](https://www.gitex.com/agenda)

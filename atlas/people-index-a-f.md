@@ -56,8 +56,8 @@
 - [Andres Juarez](people/p-andres-juarez-f1329da9fe36.md) · Microsoft
 - [Andrew Mironov](people/p-andrew-mironov-41992270c987.md) · Intel
 - [Angus MacCormick](people/p-angus-maccormick-cf3538ef2cad.md) · Tokinvest
-- [Anil Joshi](people/p-anil-joshi-33b56d8fea82.md) · Unicorn India Ventures
-- [Anirudh Suri](people/p-anirudh-suri-2b4071356d00.md) · India Internet Fund
+- [Anil Joshi](people/p-anil-joshi-33b56d8fea82.md) · Unicorn India Ventures · ✓
+- [Anirudh Suri](people/p-anirudh-suri-2b4071356d00.md) · India Internet Fund · ✓
 - [Ankit Mehta](people/p-ankit-mehta-6fd1488aef1c.md) · ideaForge Technology Limited
 - [Ankit Shukla](people/p-ankit-shukla-0f9101cda83e.md) · QNA Marcom and Events
 - [Ann Marie Lavigne](people/p-ann-marie-lavigne-ffe85e1ac16e.md) · Snowflake · ✓
@@ -68,7 +68,7 @@
 - [Anton Reshetov](people/p-anton-reshetov-fd9682f19b76.md) · AI Salon
 - [Antonios Christodoulou](people/p-antonios-christodoulou-0faf35e9e7d4.md) · Cyber Dexterity
 - [Antonis Grecos](people/p-antonis-grecos-97cd745c3600.md) · Intellar Innovative Solutions Ltd
-- [Anuscha Iqbal](people/p-anuscha-iqbal-c42fb47274ef.md) · Qanooni AI
+- [Anuscha Iqbal](people/p-anuscha-iqbal-c42fb47274ef.md) · Qanooni AI · ✓
 - [Arathi Ajay](people/p-arathi-ajay-0c05b1eda9ca.md) · Intel
 - [Arjun Thejus](people/p-arjun-thejus-3c992918de11.md) · Zerowatt (Alphageek Enterprises Private Limited)
 - [Artem Kruchin](people/p-artem-kruchin-716e2ed109a3.md) · AQUAME
@@ -80,7 +80,7 @@
 - [Ashok Kurian Panjikaran](people/p-ashok-kurian-panjikaran-ecc8ffa622d4.md) · Kerala Startup Mission
 - [Aslan Sultanov](people/p-aslan-sultanov-35e50c2c6f05.md) · White Hill Capital
 - [Assel Ospanova](people/p-assel-ospanova-c121b7e6683a.md) · Astana Hub Ventures
-- [Astronaut Marcos Pontes](people/p-astronaut-marcos-pontes-ce488c129dcd.md) · Federal Senate of Brazil
+- [Astronaut Marcos Pontes](people/p-astronaut-marcos-pontes-ce488c129dcd.md) · Federal Senate of Brazil · ✓
 - [Atif Ali Albreiki](people/p-atif-ali-albreiki-ed69363df26e.md) · Dubai Health · ✓
 - [Avita Garhwal](people/p-avita-garhwal-afafed1054a5.md) · Presight
 - [Avtandil Kasradze](people/p-avtandil-kasradze-54add33336e3.md) · Georgia's Innovation and Technology Agency (GITA)
@@ -111,7 +111,7 @@
 - [Charles-Edouard Bouée](people/p-charles-edouard-bouee-3b3a9afbb3e4.md) · Adagia Partners
 - [Charles-Edouard Bouée](people/p-charles-edouard-bouee-51efce9a1ebe.md) · Quartermaster.ai
 - [Charlie Stephens](people/p-charlie-stephens-26801b857703.md) · Fidelity Investments
-- [Chenlin Meng](people/p-chenlin-meng-68f8a482b471.md) · Pika
+- [Chenlin Meng](people/p-chenlin-meng-68f8a482b471.md) · Pika · ✓
 - [Chris Erasmus](people/p-chris-erasmus-81fa227ea876.md) · AWS · ✓
 - [Chris Strobl](people/p-chris-strobl-a055095f104a.md) · GitFlash
 - [Chris Unwin](people/p-chris-unwin-c4d552480c12.md) · Collibra · ✓
@@ -138,7 +138,7 @@
 - [Davide Rota](people/p-davide-rota-2a8f0ec13ebf.md) · Generative Bionics
 - [Deepak Garg](people/p-deepak-garg-a3de0c63c71d.md) · AnywhereJobs
 - [Deepak Jayaraman](people/p-deepak-jayaraman-8830dd40be1d.md) · Antler
-- [Demetris Skourides](people/p-demetris-skourides-5e112c2dc7b9.md) · Office of the Chief Scientist, Republic of Cyprus
+- [Demetris Skourides](people/p-demetris-skourides-5e112c2dc7b9.md) · Office of the Chief Scientist, Republic of Cyprus · ✓
 - [Demi Guo](people/p-demi-guo-85575078f298.md) · Pika
 - [Derek Chamorro](people/p-derek-chamorro-e3d607341a26.md) · Sesterce
 - [Desh Raj Bhadana](people/p-desh-raj-bhadana-3228f58a9b7f.md) · MEDEPC
@@ -154,11 +154,11 @@
 - [Dr. Abhishek Sen](people/p-abhishek-sen-823a4501b59e.md) · Butterfly Learnings
 - [Dr. Ahmed Ali](people/p-ahmed-ali-e5767c068bce.md) · Otera
 - [Dr. Ahmed Safwat](people/p-ahmed-safwat-2139f4e8d27d.md) · Mantrac Group
-- [Dr. Andrew Jackson](people/p-andrew-jackson-d9eba3540436.md) · B Capital
+- [Dr. Andrew Jackson](people/p-andrew-jackson-d9eba3540436.md) · B Capital · ✓
 - [Dr. Andy Jackson](people/p-andy-jackson-3d669e7d775f.md) · B Capital
 - [Dr. Anish Shivdasani](people/p-anish-shivdasani-7024e64cb764.md) · Roland Berger
 - [Dr. Aubrey De Grey](people/p-aubrey-de-grey-e82b810577de.md) · LEV Foundation
-- [Dr. Bilal Baloch](people/p-bilal-baloch-7a12282c102d.md) · Shorooq
+- [Dr. Bilal Baloch](people/p-bilal-baloch-7a12282c102d.md) · Shorooq · ✓
 - [Dr. Craig Willcox](people/p-craig-willcox-a483775d5765.md) · Okinawa Research Center for Longevity Science
 - [Dr. David Barzilai](people/p-david-barzilai-1e6a79e3b6ae.md) · Harvard Medical School
 - [Dr. Dirk Jungnickel](people/p-dirk-jungnickel-42ce5badf06f.md) · Emirates Group · ✓

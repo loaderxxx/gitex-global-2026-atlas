@@ -2,7 +2,19 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-anuscha-iqbal-c42fb47274ef` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-anuscha-iqbal-c42fb47274ef` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+Сооснователь и генеральный директор Qanooni. Компания связывает её опыт в прямых инвестициях с конкретной проблемой: поиском и проверкой документов сделки в сжатые сроки. Qanooni делает ставку на накопление знаний юридической фирмы между делами, а не на отдельного чат-бота.
+
+Co-founded Qanooni and serves as its CEO. The company describes her earlier private-equity work as the source of a practical problem: finding and reviewing transaction documents under tight deadlines. Qanooni focuses on preserving firms’ institutional knowledge across legal matters rather than offering a standalone chatbot.
+
+## Роль на GITEX / GITEX role
+
+В программе 9 декабря указана в питче финалиста Qanooni AI и ответах жюри. Место в программе не означает победу.
+
+The 9 December programme lists Iqbal for Qanooni AI’s finalist pitch and jury Q&A. A slot on that list does not establish a prize.
 
 **Публичные должности / Reported roles:** CEO & Co-Founder.
 
@@ -18,5 +30,8 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [OPUS individual interview](https://www.joinopus.org/stories/anuscha-iqbal-perseverance-pivots-and-purpose)
+- [Qanooni team and product account](https://qanooni.ai/about/)
 
+
+- [Организатор: GITEX / GITEX programme](https://www.gitex.com/agenda)

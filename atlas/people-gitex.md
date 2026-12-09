@@ -38,7 +38,7 @@
 | [Andreas Horn](people/p-andreas-horn-f1aafde4fd54.md) | Human in the Loop | Founder | ✓ |
 | [Andres Juarez](people/p-andres-juarez-f1329da9fe36.md) | Microsoft | CTO, G42 Partnership | — |
 | [Andrew Mironov](people/p-andrew-mironov-41992270c987.md) | Intel | Industry Technical Specialist | — |
-| [Anirudh Suri](people/p-anirudh-suri-2b4071356d00.md) | India Internet Fund | Managing Partner | — |
+| [Anirudh Suri](people/p-anirudh-suri-2b4071356d00.md) | India Internet Fund | Managing Partner | ✓ |
 | [Ankit Shukla](people/p-ankit-shukla-0f9101cda83e.md) | QNA Marcom and Events | Managing Director | — |
 | [Ann Marie Lavigne](people/p-ann-marie-lavigne-ffe85e1ac16e.md) | Snowflake | Chief of Strategic Initiatives and Public Affairs | ✓ |
 | [Anne Neuberger](people/p-anne-neuberger-74d300edb168.md) | Andreessen Horowitz | General Partner and Head of Global Affairs | — |
@@ -50,7 +50,7 @@
 | [Ashish Koshy](people/p-ashish-koshy-ba8e21c1133a.md) | Inception42 | CEO | ✓ |
 | [Aslan Sultanov](people/p-aslan-sultanov-35e50c2c6f05.md) | White Hill Capital | Managing Partner | — |
 | [Assel Ospanova](people/p-assel-ospanova-c121b7e6683a.md) | Astana Hub Ventures | Chief Financial Officer | — |
-| [Astronaut Marcos Pontes](people/p-astronaut-marcos-pontes-ce488c129dcd.md) | Federal Senate of Brazil | Senator | — |
+| [Astronaut Marcos Pontes](people/p-astronaut-marcos-pontes-ce488c129dcd.md) | Federal Senate of Brazil | Senator | ✓ |
 | [Atif Ali Albreiki](people/p-atif-ali-albreiki-ed69363df26e.md) | Dubai Health | Chief Digital & AI Officer | ✓ |
 | [Avtandil Kasradze](people/p-avtandil-kasradze-54add33336e3.md) | Georgia's Innovation and Technology Agency (GITA) | Chairman | — |
 | [Babajide Sanwo-Olu](people/p-babajide-sanwo-olu-25c251b3f9f4.md) | Lagos State | Governor | ✓ |
@@ -83,7 +83,7 @@
 | [David Rowan](people/p-david-rowan-9b4e6a466f76.md) | WIRED | Founding Editor-in-Chief | ✓ |
 | [David Sinclair](people/p-david-sinclair-b1a0df4eaf17.md) | Harvard Medical School | Professor of Genetics | ✓ |
 | [Davide Rota](people/p-davide-rota-2a8f0ec13ebf.md) | Generative Bionics | Executive Chairman | — |
-| [Demetris Skourides](people/p-demetris-skourides-5e112c2dc7b9.md) | Office of the Chief Scientist, Republic of Cyprus | Chief Scientist for Research, Innovation and Technology | — |
+| [Demetris Skourides](people/p-demetris-skourides-5e112c2dc7b9.md) | Office of the Chief Scientist, Republic of Cyprus | Chief Scientist for Research, Innovation and Technology | ✓ |
 | [Derek Chamorro](people/p-derek-chamorro-e3d607341a26.md) | Sesterce | VP of Security | — |
 | [Dimitrios Vergos](people/p-dimitrios-vergos-dc5a83cd495e.md) | Splunk by Cisco | GVP, EMEA Solutions Engineer | — |
 | [Dimitris Moulavasilis](people/p-dimitris-moulavasilis-8d934e61d88e.md) | M42 | CEO | — |

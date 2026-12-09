@@ -2,7 +2,19 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-anil-joshi-33b56d8fea82` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-anil-joshi-33b56d8fea82` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+Сооснователь и управляющий партнёр Unicorn India Ventures. По биографии фонда, среди его направлений ранние технологические компании и deep tech; ранее руководил работой бизнес-ангельских сетей Mumbai Angels и Bangalore Angels.
+
+Co-founded Unicorn India Ventures and is its managing partner. Its individual biography lists early-stage technology and deep tech among his focus areas, and traces his earlier angel-network leadership to Mumbai Angels and Bangalore Angels.
+
+## Роль на GITEX / GITEX role
+
+В программе 10 декабря указан в дискуссии о новых фондах и рынках для масштабирования.
+
+The 10 December programme lists him on the panel on new funds and growth corridors.
 
 **Публичные должности / Reported roles:** Managing Partner.
 
@@ -18,5 +30,7 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [Unicorn India Ventures individual biography](https://www.unicornivc.com/members-bio/anil-joshi)
 
+
+- [Организатор: GITEX / GITEX programme](https://www.gitex.com/agenda)
