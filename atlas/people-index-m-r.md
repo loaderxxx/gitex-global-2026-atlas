@@ -7,7 +7,7 @@
 - [Dr. Markus Pflitsch](people/p-markus-pflitsch-72f46ef2b0cf.md) · TerraQuantum
 - [Dr. Mo Elzek](people/p-mo-elzek-46d8ce84198d.md) · London Longevity
 - [Dr. Mohamad El Dallal](people/p-mohamad-el-dallal-8b26fc03f3cd.md) · IEEE
-- [Dr. Mohamed Kafsi](people/p-mohamed-kafsi-f3a718b56855.md) · Nexthink
+- [Dr. Mohamed Kafsi](people/p-mohamed-kafsi-f3a718b56855.md) · Nexthink · ✓
 - [Dr. Peter Fedichev](people/p-peter-fedichev-b74a3f3b5ca8.md) · Gero.ai
 - [Dr. Rafael Gonzalez](people/p-rafael-gonzalez-0f796f5beb3f.md) · RESTEM
 - [Dr. Rainer Strohmenger](people/p-rainer-strohmenger-9147a5474050.md) · Wellington Partners

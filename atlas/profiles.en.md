@@ -302,3 +302,18 @@ A subject of the 9 December programme discussion and a synthetic listing in the 
 - [Saeed Amidi](people/p-saeed-amidi-5572b2aaa1c6.md) — Listed for the hardware-as-competitive-advantage session on 8 December and the physical AI investing session on 9 December.
 - [Mathias Imbach](people/p-mathias-imbach-cdd387ccb7d9.md) — Listed in three 8–9 December sessions on agent liability, financial infrastructure and liquidity without an IPO.
 - [Masood M. Sharif Mahmood](people/p-masood-m-sharif-mahmood-c5bc417e8391.md) — The GITEX roster lists him in the group CEO role; the atlas extract does not match him to a specific programme slot.
+
+## Auditable agents, data governance and infrastructure operations
+
+- [Haishan Wu](people/p-haishan-wu-f4fc24e06892.md) — The 10 December agenda lists him in the Zand Bank and Alibaba Cloud customer-story session.
+- [Faisal Al Hawi](people/p-faisal-al-hawi-b81f72bb50e2.md) — The 9 December programme lists him for a discussion on translating AI plans into everyday services.
+- [H.E. Saud Al Dhawyani](people/p-saud-al-dhawyani-ea6c29a6bbbe.md) — The 7 December programme lists him for the panel on operating an AI-native government, not just building it.
+- [Francesca Zanolla](people/p-francesca-zanolla-7f27d81ac288.md) — The 9 December agenda lists her in the discussion on designing trust across the AI stack.
+- [Dimosthenis Anagnostopoulos](people/p-dimosthenis-anagnostopoulos-8bb4c2d94721.md) — The 10 December agenda lists him for a panel on city infrastructure and resilience.
+- [Biswa Sengupta](people/p-biswa-sengupta-cd0fb2dc5f16.md) — The organiser lists him as a JPMorgan Chase AI technologist; the atlas extract does not match a GITEX session.
+- [Cullen Childress](people/p-cullen-childress-4785153edde1.md) — The GITEX roster abbreviates his title to CEO. No specific session is matched; the company’s interim designation is preserved separately.
+- [Eric Wan](people/p-eric-wan-8331d3c66bcd.md) — The 10 December agenda credits him on bringing global AI capabilities to the Middle East.
+- [Dr. Mohamed Kafsi](people/p-mohamed-kafsi-f3a718b56855.md) — The GITEX roster lists him with Nexthink; a specific programme slot is not matched in the atlas extract.
+- [Seth Youssef](people/p-seth-youssef-e7244237dae5.md) — Listed by the GITEX organiser for Snowflake; no specific programme slot is reliably matched here.
+- [Frank Van Caenegem](people/p-frank-van-caenegem-34862c9dbdfe.md) — The 9 December agenda lists him for a discussion on responsibility where enterprise IT security meets factory operations.
+- [Chris Unwin](people/p-chris-unwin-c4d552480c12.md) — The organiser lists him for Collibra. No specific GITEX slot is matched in the extract.

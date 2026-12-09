@@ -33,7 +33,7 @@
 - [H.E. Ģirts Jaunzems](people/p-girts-jaunzems-241277b64bd7.md) · Republic of Latvia
 - [Hadi Anwar](people/p-hadi-anwar-429f936b3236.md) · CPX · ✓
 - [Hadi Kotaich](people/p-hadi-kotaich-706ef7dda59b.md) · Meta
-- [Haishan Wu](people/p-haishan-wu-f4fc24e06892.md) · Zand
+- [Haishan Wu](people/p-haishan-wu-f4fc24e06892.md) · Zand · ✓
 - [Haishan Wu](people/p-haishan-wu-7f614f8300db.md)
 - [Hamed Al Zubaidi](people/p-hamed-al-zubaidi-0f76ad066c88.md) · General Civil Aviation Authority
 - [Hamid Nangialay](people/p-hamid-nangialay-01a5d0a2e73e.md) · 919

@@ -59,14 +59,14 @@
 | [Ben Goertzel](people/p-ben-goertzel-67807a0a27e9.md) | SingularityNET | CEO | ◆ |
 | [Bilal Ünal](people/p-bilal-unal-55aedce8b051.md) | KLOİA | Sr. Platform Engineering | — |
 | [Bill Liao](people/p-bill-liao-55e0724d9d7a.md) | Sosv | Venture Partner · General Partner | — |
-| [Biswa Sengupta](people/p-biswa-sengupta-cd0fb2dc5f16.md) | JP Morgan Chase | Chief AI Technologist | — |
+| [Biswa Sengupta](people/p-biswa-sengupta-cd0fb2dc5f16.md) | JP Morgan Chase | Chief AI Technologist | ✓ |
 | [Bree Fowler](people/p-bree-fowler-dcadb19d19d7.md) | — | Freelance Cybersecurity & Technology Journalist | — |
 | [Brian Anthony](people/p-brian-anthony-72e24642d9c6.md) | Redington Group | Product Manager, TrackMyCloud | — |
 | [Bryce Case Jr](people/p-bryce-case-jr-e1c6440d446f.md) | Amazon Element55 | Hacker, Rapper | — |
 | [Carter Church](people/p-carter-church-4d9c5ef14fb2.md) | Insight Partners, Office of AI | Vice President, Forward Deployed Engineer | — |
 | [Charalambous Christodoulou Chryso](people/p-charalambous-christodoulou-chryso-4b6f1432f20e.md) | FUNecole Education Ltd | CEO | — |
 | [Chris Erasmus](people/p-chris-erasmus-81fa227ea876.md) | AWS | Managing Director, UAE & MENA Growth Markets | ✓ |
-| [Chris Unwin](people/p-chris-unwin-c4d552480c12.md) | Collibra | Field CTO - Data Governance | — |
+| [Chris Unwin](people/p-chris-unwin-c4d552480c12.md) | Collibra | Field CTO - Data Governance | ✓ |
 | [Christine Tsai](people/p-christine-tsai-2e15328a2f09.md) | 500 Global | CEO & Founding Partner · Founding Partner & CEO | ✓ |
 | [Christoph Gulich](people/p-christoph-gulich-ae5dc2ce0f0d.md) | LAST MILE SEMICONDUCTOR GMBH | General management / CEO | — |
 | [Christopher Boxley](people/p-christopher-boxley-6d23b7eef6eb.md) | NinjaOne | Channel Account Executive | — |
@@ -75,7 +75,7 @@
 | [Conor Spicer](people/p-conor-spicer-4589781ad166.md) | OpenAI | Technical Lead MENA | ✓ |
 | [Corey Deng](people/p-corey-deng-8a40e63bed98.md) | Huawei | Chief Security Officer, Huawei Middle East & Central Asia | — |
 | [Cristian Dina](people/p-cristian-dina-eb9d6bebb675.md) | TNW | CRO | — |
-| [Cullen Childress](people/p-cullen-childress-4785153edde1.md) | SolarWinds | CEO | — |
+| [Cullen Childress](people/p-cullen-childress-4785153edde1.md) | SolarWinds | CEO | ✓ |
 | [Damon Wang](people/p-damon-wang-59a56459d2bc.md) | Zstack | CTO | — |
 | [Daniel Jiang](people/p-daniel-jiang-3d6a423c2d28.md) | AGIBOT (Zhiyuan Robotics) | COO & Co-Founder | ✓ |
 | [David Casem](people/p-david-casem-9e24f80d1ec2.md) | Telnyx | CEO and Co-Founder | ✓ |
@@ -87,7 +87,7 @@
 | [Derek Chamorro](people/p-derek-chamorro-e3d607341a26.md) | Sesterce | VP of Security | — |
 | [Dimitrios Vergos](people/p-dimitrios-vergos-dc5a83cd495e.md) | Splunk by Cisco | GVP, EMEA Solutions Engineer | — |
 | [Dimitris Moulavasilis](people/p-dimitris-moulavasilis-8d934e61d88e.md) | M42 | CEO | — |
-| [Dimosthenis Anagnostopoulos](people/p-dimosthenis-anagnostopoulos-8bb4c2d94721.md) | Hellenic Ministry of Digital Governance and AI | Secretary General for Information Systems and Digital Governance | — |
+| [Dimosthenis Anagnostopoulos](people/p-dimosthenis-anagnostopoulos-8bb4c2d94721.md) | Hellenic Ministry of Digital Governance and AI | Secretary General for Information Systems and Digital Governance | ✓ |
 | [Dipesh Makwana](people/p-dipesh-makwana-d0fc3a2f5f7f.md) | Alibaba Cloud Intelligence International | Head of Business Development, Media, Gaming & Entertainment; Team Lead GTM, AI MaaS (META) | — |
 | [Diyar Al Yasiri](people/p-diyar-al-yasiri-ffe687d1a9ac.md) | Snowflake | Solution Engineer | — |
 | [Dmitry Ontoev](people/p-dmitry-ontoev-e20e4af4c180.md) | Government of Moscow | Advisor to the Minister of IT of Moscow | — |
@@ -99,7 +99,7 @@
 | [Dr. Lydia Kostopoulos](people/p-lydia-kostopoulos-d0d59f3eaac0.md) | Abundance Studio | Founder | — |
 | [Dr. Markus Pflitsch](people/p-markus-pflitsch-72f46ef2b0cf.md) | TerraQuantum | CEO, Founder and Chairman | — |
 | [Dr. Mohamad El Dallal](people/p-mohamad-el-dallal-8b26fc03f3cd.md) | IEEE | Chair of the IEEE Entrepreneurship Global Committee | — |
-| [Dr. Mohamed Kafsi](people/p-mohamed-kafsi-f3a718b56855.md) | Nexthink | Head of AI & Innovation | — |
+| [Dr. Mohamed Kafsi](people/p-mohamed-kafsi-f3a718b56855.md) | Nexthink | Head of AI & Innovation | ✓ |
 | [Dr. Tyrone Grandison](people/p-tyrone-grandison-a3e72e0a66ad.md) | Cornerstone Assurance Corporation | Chief AI Officer | ✓ |
 | [Dr. Zhengtao Zhang](people/p-zhengtao-zhang-174b23f19c9c.md) | Zhongke Huisi Embodied Intelligence (Hunan) Co | Chairman, Hyperhands | — |
 | [Echo Li](people/p-echo-li-8c12070e48ff.md) | Huawei Cloud | General Manager of AgentArts | — |
@@ -112,13 +112,13 @@
 | [Engr. Dr. Abisoye Coker-Odusote](people/p-engr-dr-abisoye-coker-odusote-5e0f8030a4ee.md) | National Identity Management Commission (NIMC) | Director General/ CEO | ✓ |
 | [Eric Dong](people/p-eric-dong-faf38afc1840.md) | WeRide | Middle East General Manager | — |
 | [Eric Verdin](people/p-eric-verdin-9789dd554b61.md) | Buck Institute for Research on Aging · Buck Institute | President and CEO · President & CEO | ◆ |
-| [Eric Wan](people/p-eric-wan-8331d3c66bcd.md) | Alibaba Cloud International | GM Cloud Middle East, Africa & Türkiye & VP | — |
+| [Eric Wan](people/p-eric-wan-8331d3c66bcd.md) | Alibaba Cloud International | GM Cloud Middle East, Africa & Türkiye & VP | ✓ |
 | [Eugene Kaspersky](people/p-eugene-kaspersky-941dec911554.md) | Kaspersky | CEO | — |
 | [Evren Aker](people/p-evren-aker-e86ad045c86c.md) | Mastercard | Vice President, Partnerships Sales EEMEA | — |
 | [Fadi Naffah](people/p-fadi-naffah-ea8d73bf703a.md) | ARIS | Chief Growth Officer | — |
 | [Fahed Bizzari](people/p-fahed-bizzari-aa6a9854ee8c.md) | Bellamy Alden AI Consulting | Author, AI Empowerment for Business Leaders | — |
 | [Faheem Ahamed](people/p-faheem-ahamed-c851f9dc32a2.md) | G42 | Group Chief Marketing and Communication officer | ✓ |
-| [Faisal Al Hawi](people/p-faisal-al-hawi-b81f72bb50e2.md) | Department of Government Enablement - Abu Dhabi | Director - AI Factory | — |
+| [Faisal Al Hawi](people/p-faisal-al-hawi-b81f72bb50e2.md) | Department of Government Enablement - Abu Dhabi | Director - AI Factory | ✓ |
 | [Faisal Ameer Malik](people/p-faisal-ameer-malik-54818b7ab4d3.md) | Huawei Enterprise Business | Chief Technical Officer - Middle East & Central Asia | — |
 | [Fareed Al Jawhari](people/p-fareed-al-jawhari-d176e657fb50.md) | Micropolis Robotics | Founder & CEO | ✓ |
 | [Faris Zhang](people/p-faris-zhang-967b0a7348c7.md) | Tencent | Head of AI Commercial Globalization | — |
@@ -128,9 +128,9 @@
 | [Fernando Cea](people/p-fernando-cea-469fa3026e83.md) | Globant | Technology VP Globant MENA & APAC | — |
 | [Firas Ben Hassan](people/p-firas-ben-hassan-e5ea696d491a.md) | Allianz · Allianz Technology | Head of Agentic AI Solutions Hub | ✓ |
 | [Fissal Oubida](people/p-fissal-oubida-8fabc8e6e797.md) | Lexar | General Manager & Global Marketing Director - Middle East, Africa & India | — |
-| [Francesca Zanolla](people/p-francesca-zanolla-7f27d81ac288.md) | World Economic Forum | Manager, Centre for AI Excellence (CAIE) | — |
+| [Francesca Zanolla](people/p-francesca-zanolla-7f27d81ac288.md) | World Economic Forum | Manager, Centre for AI Excellence (CAIE) | ✓ |
 | [Frank Qiao](people/p-frank-qiao-1dab49fad762.md) | Alibaba Cloud Intelligence International | Solution Architect, Globalization | — |
-| [Frank Van Caenegem](people/p-frank-van-caenegem-34862c9dbdfe.md) | Schneider Electric | VP Cybersecurity, CISO EMEA | — |
+| [Frank Van Caenegem](people/p-frank-van-caenegem-34862c9dbdfe.md) | Schneider Electric | VP Cybersecurity, CISO EMEA | ✓ |
 | [Frank Zhang](people/p-frank-zhang-716c20d11433.md) | Shanghai ZStack | Founder and CEO | — |
 | [Freda Xu](people/p-freda-xu-806ce1b96366.md) | Tencent Cloud and Smart Industries Group | Vice President | — |
 | [Frederick Khoury](people/p-frederick-khoury-4013ebc22df0.md) | Snowflake | Senior Solution Engineer | — |
@@ -154,13 +154,13 @@
 | [H.E. Mohamed Ali Al Shorafa](people/p-mohamed-ali-al-shorafa-fc2f5a3cde87.md) | Department of Municipalities and Transport (DMT) | Chairman | — |
 | [H.E. Rafał Rosiński](people/p-rafa-rosinski-6f8eeebc999f.md) | Ministry of Digital Affairs | Deputy Minister | ✓ |
 | [H.E. Rashad Hasanov](people/p-rashad-hasanov-efa9156800f2.md) | Ministry of Digital Development and Transport of the Republic of Azerbaijan | Deputy Minister | ✓ |
-| [H.E. Saud Al Dhawyani](people/p-saud-al-dhawyani-ea6c29a6bbbe.md) | Department of Government Enablement - Abu Dhabi | Executive Director - Digital Cloud & Infrastructure Operations | — |
+| [H.E. Saud Al Dhawyani](people/p-saud-al-dhawyani-ea6c29a6bbbe.md) | Department of Government Enablement - Abu Dhabi | Executive Director - Digital Cloud & Infrastructure Operations | ✓ |
 | [H.E. Sergey Cheremin](people/p-sergey-cheremin-ba830b9e4793.md) | — | Minister of the Moscow Government | — |
 | [H.E. Shaza Fatima Khawaja](people/p-shaza-fatima-khawaja-ad17156db530.md) | Ministry of IT & Telecom | Minister | ✓ |
 | [H.E. Wesam Lootah](people/p-wesam-lootah-16d51af12b54.md) | Department of Government Enablement - Abu Dhabi | Director General GovDigital | — |
 | [Hadi Anwar](people/p-hadi-anwar-429f936b3236.md) | CPX | CEO | ✓ |
 | [Hadi Kotaich](people/p-hadi-kotaich-706ef7dda59b.md) | Meta | Research Engineer & Scientist | — |
-| [Haishan Wu](people/p-haishan-wu-f4fc24e06892.md) | Zand | Head of Innovation, AI & Data | — |
+| [Haishan Wu](people/p-haishan-wu-f4fc24e06892.md) | Zand | Head of Innovation, AI & Data | ✓ |
 | [Hamed Al Zubaidi](people/p-hamed-al-zubaidi-0f76ad066c88.md) | General Civil Aviation Authority | Senior Manager Research and Development | — |
 | [Hamza Naqshbandi](people/p-hamza-naqshbandi-9b813241430d.md) | Adobe | Strategic Customer Value Director | — |
 | [Hamzeh Shaghlil](people/p-hamzeh-shaghlil-d0ca51f858bd.md) | Tencent Cloud | Head of AI & Cloud Solutions Middle East | — |
@@ -333,7 +333,7 @@
 | [Sarfaraz Muneer](people/p-sarfaraz-muneer-ed0e9028476f.md) | Mubadala Investment Company | Vice President Cyber Security | — |
 | [Sayantan Dev](people/p-sayantan-dev-02311d34c866.md) | Redington | CEO, Software Solutions Group | — |
 | [Sean Spicer](people/p-sean-spicer-c444e17c72d7.md) | ADNOC | Senior Adviser, Technology & Innovation | — |
-| [Seth Youssef](people/p-seth-youssef-e7244237dae5.md) | Snowflake | Head of AI & Data Sovereignty | — |
+| [Seth Youssef](people/p-seth-youssef-e7244237dae5.md) | Snowflake | Head of AI & Data Sovereignty | ✓ |
 | [Shaaz Nasir](people/p-shaaz-nasir-1bec84c12d10.md) | Adobe | Head of Solution Consulting - Middle East and Africa | ✓ |
 | [Shayma Kurz](people/p-shayma-kurz-bac64c0c1c4c.md) | Digital Advice Consulting | CEO & Founder | — |
 | [Sherali Dzhurabaev](people/p-sherali-dzhurabaev-0430d3abd2ec.md) | Total Advertising Group | Founder & Managing Director | — |

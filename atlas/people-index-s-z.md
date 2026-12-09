@@ -12,7 +12,7 @@
 - [Dr. Zhengtao Zhang](people/p-zhengtao-zhang-174b23f19c9c.md) · Zhongke Huisi Embodied Intelligence (Hunan) Co
 - [H.E Tigist Hamid Mohammed](people/p-tigist-hamid-mohammed-bc11898c18be.md) · Information Network Security Administration (INSA)
 - [H.E. Dr. Tariq Bin Hendi](people/p-tariq-bin-hendi-f42269789551.md) · Botim
-- [H.E. Saud Al Dhawyani](people/p-saud-al-dhawyani-ea6c29a6bbbe.md) · Department of Government Enablement - Abu Dhabi
+- [H.E. Saud Al Dhawyani](people/p-saud-al-dhawyani-ea6c29a6bbbe.md) · Department of Government Enablement - Abu Dhabi · ✓
 - [H.E. Sergey Cheremin](people/p-sergey-cheremin-ba830b9e4793.md)
 - [H.E. Shaza Fatima Khawaja](people/p-shaza-fatima-khawaja-ad17156db530.md) · Ministry of IT & Telecom · ✓
 - [H.E. Wesam Lootah](people/p-wesam-lootah-16d51af12b54.md) · Department of Government Enablement - Abu Dhabi
@@ -39,7 +39,7 @@
 - [Seena Amidi](people/p-seena-amidi-05d818381f69.md) · Plug and Play
 - [Sergey Shayakhmetov](people/p-sergey-shayakhmetov-38fcc12ff3b7.md) · Longevium
 - [Serik Akishev](people/p-serik-akishev-f4272a4df155.md) · Welcomevideo.ai
-- [Seth Youssef](people/p-seth-youssef-e7244237dae5.md) · Snowflake
+- [Seth Youssef](people/p-seth-youssef-e7244237dae5.md) · Snowflake · ✓
 - [Shaaz Nasir](people/p-shaaz-nasir-1bec84c12d10.md) · Adobe · ✓
 - [Shameema Parveen](people/p-shameema-parveen-4fee55faa615.md) · TiE Dubai
 - [Shannon Neilsen](people/p-shannon-neilsen-9c27e7890606.md) · WAHA Health

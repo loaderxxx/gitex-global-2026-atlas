@@ -97,7 +97,7 @@
 - [Bilal Abu-Ghazaleh](people/p-bilal-abu-ghazaleh-dbe43f1f1747.md) · 1001
 - [Bilal Ünal](people/p-bilal-unal-55aedce8b051.md) · KLOİA
 - [Bill Liao](people/p-bill-liao-55e0724d9d7a.md) · Sosv
-- [Biswa Sengupta](people/p-biswa-sengupta-cd0fb2dc5f16.md) · JP Morgan Chase
+- [Biswa Sengupta](people/p-biswa-sengupta-cd0fb2dc5f16.md) · JP Morgan Chase · ✓
 - [Bothainah Alnuaimi](people/p-bothainah-alnuaimi-0eb8f87f16c9.md) · Expo City Dubai Foundation
 - [Bree Fowler](people/p-bree-fowler-dcadb19d19d7.md)
 - [Bree Fowler](people/p-bree-fowler-4ef0e2f1cec5.md)
@@ -114,7 +114,7 @@
 - [Chenlin Meng](people/p-chenlin-meng-68f8a482b471.md) · Pika
 - [Chris Erasmus](people/p-chris-erasmus-81fa227ea876.md) · AWS · ✓
 - [Chris Strobl](people/p-chris-strobl-a055095f104a.md) · GitFlash
-- [Chris Unwin](people/p-chris-unwin-c4d552480c12.md) · Collibra
+- [Chris Unwin](people/p-chris-unwin-c4d552480c12.md) · Collibra · ✓
 - [Christine Tsai](people/p-christine-tsai-2e15328a2f09.md) · 500 Global · ✓
 - [Christoph Gulich](people/p-christoph-gulich-ae5dc2ce0f0d.md) · LAST MILE SEMICONDUCTOR GMBH
 - [Christopher Boxley](people/p-christopher-boxley-6d23b7eef6eb.md) · NinjaOne
@@ -124,7 +124,7 @@
 - [Conor Spicer](people/p-conor-spicer-4589781ad166.md) · OpenAI · ✓
 - [Corey Deng](people/p-corey-deng-8a40e63bed98.md) · Huawei
 - [Cristian Dina](people/p-cristian-dina-eb9d6bebb675.md) · TNW
-- [Cullen Childress](people/p-cullen-childress-4785153edde1.md) · SolarWinds
+- [Cullen Childress](people/p-cullen-childress-4785153edde1.md) · SolarWinds · ✓
 - [Damon Wang](people/p-damon-wang-59a56459d2bc.md) · Zstack
 - [Danial Mausoof](people/p-danial-mausoof-932478dab7d3.md) · Nokia Solutions & Networks
 - [Daniel Alimov](people/p-daniel-alimov-df6dd52e6a99.md) · Retailhub
@@ -144,7 +144,7 @@
 - [Desh Raj Bhadana](people/p-desh-raj-bhadana-3228f58a9b7f.md) · MEDEPC
 - [Dimitrios Vergos](people/p-dimitrios-vergos-dc5a83cd495e.md) · Splunk by Cisco
 - [Dimitris Moulavasilis](people/p-dimitris-moulavasilis-8d934e61d88e.md) · M42
-- [Dimosthenis Anagnostopoulos](people/p-dimosthenis-anagnostopoulos-8bb4c2d94721.md) · Hellenic Ministry of Digital Governance and AI
+- [Dimosthenis Anagnostopoulos](people/p-dimosthenis-anagnostopoulos-8bb4c2d94721.md) · Hellenic Ministry of Digital Governance and AI · ✓
 - [Dipesh Makwana](people/p-dipesh-makwana-d0fc3a2f5f7f.md) · Alibaba Cloud Intelligence International
 - [Dirk Stevens](people/p-dirk-stevens-d776bf7643c9.md) · Dunes Ventures &#124; FRWRDx FZ-LLC
 - [Diyar Al Yasiri](people/p-diyar-al-yasiri-ffe687d1a9ac.md) · Snowflake
@@ -174,7 +174,7 @@
 - [Engr. Dr. Abisoye Coker-Odusote](people/p-engr-dr-abisoye-coker-odusote-5e0f8030a4ee.md) · National Identity Management Commission (NIMC) · ✓
 - [Eric Dong](people/p-eric-dong-faf38afc1840.md) · WeRide
 - [Eric Verdin](people/p-eric-verdin-9789dd554b61.md) · Buck Institute for Research on Aging / Buck Institute · ◆
-- [Eric Wan](people/p-eric-wan-8331d3c66bcd.md) · Alibaba Cloud International
+- [Eric Wan](people/p-eric-wan-8331d3c66bcd.md) · Alibaba Cloud International · ✓
 - [Eric Wan](people/p-eric-wan-a49903bf7e18.md)
 - [Eugene Kaspersky](people/p-eugene-kaspersky-941dec911554.md) · Kaspersky
 - [Evin McMullen](people/p-evin-mcmullen-77382e59049d.md) · AmanTrue
@@ -185,7 +185,7 @@
 - [Fahad Ali](people/p-fahad-ali-0cd966f0705d.md) · Broomstick Creative Global Canada Startup Association
 - [Fahed Bizzari](people/p-fahed-bizzari-aa6a9854ee8c.md) · Bellamy Alden AI Consulting
 - [Faheem Ahamed](people/p-faheem-ahamed-c851f9dc32a2.md) · G42 · ✓
-- [Faisal Al Hawi](people/p-faisal-al-hawi-b81f72bb50e2.md) · Department of Government Enablement - Abu Dhabi
+- [Faisal Al Hawi](people/p-faisal-al-hawi-b81f72bb50e2.md) · Department of Government Enablement - Abu Dhabi · ✓
 - [Faisal Ameer Malik](people/p-faisal-ameer-malik-54818b7ab4d3.md) · Huawei Enterprise Business
 - [Fareed Al Jawhari](people/p-fareed-al-jawhari-d176e657fb50.md) · Micropolis Robotics · ✓
 - [Faris Zhang](people/p-faris-zhang-967b0a7348c7.md) · Tencent
@@ -198,11 +198,11 @@
 - [Fernando Morillo](people/p-fernando-morillo-1686c6ef66d8.md) · Mashreq Bank - UAE
 - [Firas Ben Hassan](people/p-firas-ben-hassan-e5ea696d491a.md) · Allianz / Allianz Technology · ✓
 - [Fissal Oubida](people/p-fissal-oubida-8fabc8e6e797.md) · Lexar
-- [Francesca Zanolla](people/p-francesca-zanolla-7f27d81ac288.md) · World Economic Forum
+- [Francesca Zanolla](people/p-francesca-zanolla-7f27d81ac288.md) · World Economic Forum · ✓
 - [Franck Mouriaux](people/p-franck-mouriaux-a736fb80f637.md) · FADA
 - [Frank Qiao](people/p-frank-qiao-1dab49fad762.md) · Alibaba Cloud Intelligence International
 - [Frank Qiao](people/p-frank-qiao-d0d1a2d3e55c.md)
-- [Frank Van Caenegem](people/p-frank-van-caenegem-34862c9dbdfe.md) · Schneider Electric
+- [Frank Van Caenegem](people/p-frank-van-caenegem-34862c9dbdfe.md) · Schneider Electric · ✓
 - [Frank Zhang](people/p-frank-zhang-716c20d11433.md) · Shanghai ZStack
 - [Freda Xu](people/p-freda-xu-806ce1b96366.md) · Tencent Cloud and Smart Industries Group
 - [Frederick Khoury](people/p-frederick-khoury-4013ebc22df0.md) · Snowflake

@@ -20,7 +20,7 @@
 | [Charlie Stephens](people/p-charlie-stephens-26801b857703.md) | Fidelity Investments | SVP, VC and ecosystem · Vice President – Business Partner | — |
 | [Christine Tsai](people/p-christine-tsai-2e15328a2f09.md) | 500 Global | CEO & Founding Partner · Founding Partner & CEO | ✓ |
 | [Christy Wang](people/p-christy-wang-9932d43a37f7.md) | Even Realities | COO & Co-Founder · Co-Founder & COO | ✓ |
-| [Cullen Childress](people/p-cullen-childress-4785153edde1.md) | SolarWinds | CEO | — |
+| [Cullen Childress](people/p-cullen-childress-4785153edde1.md) | SolarWinds | CEO | ✓ |
 | [Daniel Jiang](people/p-daniel-jiang-79da234e7040.md) | AGIBOT | Co-Founder & COO | — |
 | [David Henry](people/p-david-henry-ddff4a543bf3.md) | Mal | Chief Product Officer | — |
 | [David Rowan](people/p-david-rowan-9b4e6a466f76.md) | WIRED | Founding Editor-in-Chief | ✓ |
