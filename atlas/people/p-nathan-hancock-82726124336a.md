@@ -2,7 +2,19 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-nathan-hancock-82726124336a` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-nathan-hancock-82726124336a` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+В авторском профиле Adobe описана работа Хэнкока в Великобритании, Ирландии, на Ближнем Востоке и в Африке, а также его прежние руководящие должности в Microsoft, Pegasystems и Digital.ai. В материале о сотрудничестве с Jet2 он пишет, что инженеры Adobe будут работать вместе с командами Jet2 над испытаниями и развитием ИИ-сервисов. Это не отчёт о результатах внедрения у всех клиентов.
+
+Adobe’s individual author page records Hancock’s leadership across the UK, Ireland, Middle East and Africa and earlier enterprise roles at Microsoft, Pegasystems and Digital.ai. In Adobe’s account of the Jet2 partnership, he describes embedding Adobe engineers with Jet2 teams to test and develop AI-powered customer services, not a rollout already measured across all customers.
+
+## Роль на GITEX / GITEX role
+
+В программе 8 декабря он указан в сессии о том, как сохранить конкурентное преимущество, когда ИИ доступен всем.
+
+The 8 December programme lists him for a session on building lasting competitive advantage when AI is widely available.
 
 **Публичные должности / Reported roles:** Vice President and Managing Director, UK, Ireland, Middle East and Africa.
 
@@ -18,5 +30,6 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [Adobe: individual author and executive biography](https://business.adobe.com/blog/authors/nathan-hancock)
+- [Adobe: Hancock’s named Jet2 partnership article](https://business.adobe.com/blog/jet2-adobe-agentic-ai-travel-experiences)
 - [GITEX Global · каталожная карточка / listed in roster](https://www.gitex.com/speakers-2026)

@@ -70,7 +70,7 @@
 - [Stephen Malito](people/p-stephen-malito-eef4efa05273.md) · Telnyx
 - [Stephen McDermid](people/p-stephen-mcdermid-e541d87e2009.md) · Okta
 - [Steve Khayat](people/p-steve-khayat-8705e1379af8.md) · Phoenix Venture Partners
-- [Sudip Roy](people/p-sudip-roy-18d3918a0379.md) · Adaption Labs
+- [Sudip Roy](people/p-sudip-roy-18d3918a0379.md) · Adaption Labs · ✓
 - [T. Ufuk Eren](people/p-t-ufuk-eren-a8a946180aa2.md) · EnaBridge Ventures
 - [Taha M. Khalifa](people/p-taha-m-khalifa-ec904ecb5807.md) · Intel Corporation
 - [Talal Al Kaissi](people/p-talal-al-kaissi-7a71cc0ea542.md) · Core42 · ✓
@@ -84,7 +84,7 @@
 - [Theresa Evanoff](people/p-theresa-evanoff-c23c3bed74fe.md) · Global Angel Investor Network (GAIN)
 - [Thomas Pramotedham](people/p-thomas-pramotedham-3355af8f1902.md) · Presight · ✓
 - [Tian Hua](people/p-tian-hua-5729195f3e43.md) · Swancor Advanced Materials (PrimeBOT)
-- [Tiffany Saade](people/p-tiffany-saade-ebb740e8aa8b.md) · Ministry of Information Technology and Artificial Intelligence
+- [Tiffany Saade](people/p-tiffany-saade-ebb740e8aa8b.md) · Ministry of Information Technology and Artificial Intelligence · ✓
 - [Tilly Norwood](people/p-tilly-norwood-e0c7fdc18c0b.md) · Particle 6
 - [Tim Shi](people/p-tim-shi-85488c2f4bda.md) · Cresta · ✓
 - [Tom Davidson](people/p-tom-davidson-c2f406183ce4.md) · Particle 6 / Particle6 · ✓

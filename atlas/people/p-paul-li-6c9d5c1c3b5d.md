@@ -2,7 +2,19 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-paul-li-6c9d5c1c3b5d` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-paul-li-6c9d5c1c3b5d` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+Организатор YOLO Vision, Ultralytics, указывает Ли как руководителя исследований и разработки робототехники в LimX Dynamics. В сентябрьском отчёте сказано, что он обсуждал перенос технологий восприятия из лаборатории на работающих роботов. Должность в R&D указана отдельно от формулировки GITEX «сооснователь и старший вице-президент».
+
+YOLO Vision organiser Ultralytics identifies Li as the head of robotics R&D at LimX Dynamics. Its September recap records his discussion about moving perception research from the lab onto working robots; the R&D designation is recorded separately from his GITEX title of co-founder and SVP.
+
+## Роль на GITEX / GITEX role
+
+В программе 9 декабря он указан в сессии о переходе от исследований физического ИИ к реальному внедрению.
+
+The 9 December programme lists him for a session on the path from embodied AI research to real-world deployment.
 
 **Публичные должности / Reported roles:** Co-Founder and SVP.
 
@@ -18,5 +30,6 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [Ultralytics: named YOLO Vision speaker biography](https://www.ultralytics.com/events/yolovision)
+- [Ultralytics: named September presentation recap](https://www.ultralytics.com/blog/key-highlights-from-ultralytics-yolo-vision-2026)
 - [GITEX Global · каталожная карточка / listed in roster](https://www.gitex.com/speakers-2026)

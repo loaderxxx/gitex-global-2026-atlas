@@ -20,7 +20,7 @@
 - [Georgios Kioumourtzis](people/p-georgios-kioumourtzis-98028e7edd44.md) · Ianus Technologies Ltd
 - [Georgios Partasides](people/p-georgios-partasides-21d42268a1f5.md) · Embassy of Cyprus
 - [Ghazal Al Sakaal](people/p-ghazal-al-sakaal-e82b304d648a.md) · Mashreq Neo Biz
-- [Gilles Backhus](people/p-gilles-backhus-6bbc25546788.md) · Tensordyne
+- [Gilles Backhus](people/p-gilles-backhus-6bbc25546788.md) · Tensordyne · ✓
 - [Gionni Sessa](people/p-gionni-sessa-0e3ecd92f942.md) · First Abu Dhabi Bank
 - [Gisselle Ruiz Lanza](people/p-gisselle-ruiz-lanza-550fe29d33bc.md) · Intel Corporation
 - [Gisselle Ruiz Lanza](people/p-gisselle-ruiz-lanza-4fcb5f142ae1.md) · Intel · ✓

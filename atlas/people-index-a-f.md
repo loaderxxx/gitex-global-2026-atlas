@@ -118,7 +118,7 @@
 - [Christine Tsai](people/p-christine-tsai-2e15328a2f09.md) · 500 Global · ✓
 - [Christoph Gulich](people/p-christoph-gulich-ae5dc2ce0f0d.md) · LAST MILE SEMICONDUCTOR GMBH
 - [Christopher Boxley](people/p-christopher-boxley-6d23b7eef6eb.md) · NinjaOne
-- [Christy Wang](people/p-christy-wang-9932d43a37f7.md) · Even Realities
+- [Christy Wang](people/p-christy-wang-9932d43a37f7.md) · Even Realities · ✓
 - [Chrystalla Iosif](people/p-chrystalla-iosif-964d77d96126.md) · 3A HEALTH
 - [CJ .](people/p-cj-cb0a10b26a38.md) · Biohackn
 - [Conor Spicer](people/p-conor-spicer-4589781ad166.md) · OpenAI · ✓
@@ -128,7 +128,7 @@
 - [Damon Wang](people/p-damon-wang-59a56459d2bc.md) · Zstack
 - [Danial Mausoof](people/p-danial-mausoof-932478dab7d3.md) · Nokia Solutions & Networks
 - [Daniel Alimov](people/p-daniel-alimov-df6dd52e6a99.md) · Retailhub
-- [Daniel Jiang](people/p-daniel-jiang-3d6a423c2d28.md) · AGIBOT (Zhiyuan Robotics)
+- [Daniel Jiang](people/p-daniel-jiang-3d6a423c2d28.md) · AGIBOT (Zhiyuan Robotics) · ✓
 - [Daniel Jiang](people/p-daniel-jiang-79da234e7040.md) · AGIBOT
 - [David Casem](people/p-david-casem-9e24f80d1ec2.md) · Telnyx · ✓
 - [David Foy](people/p-david-foy-7a515d1f34fd.md) · Government of Luxembourg
@@ -187,11 +187,11 @@
 - [Faheem Ahamed](people/p-faheem-ahamed-c851f9dc32a2.md) · G42 · ✓
 - [Faisal Al Hawi](people/p-faisal-al-hawi-b81f72bb50e2.md) · Department of Government Enablement - Abu Dhabi
 - [Faisal Ameer Malik](people/p-faisal-ameer-malik-54818b7ab4d3.md) · Huawei Enterprise Business
-- [Fareed Al Jawhari](people/p-fareed-al-jawhari-d176e657fb50.md) · Micropolis Robotics
+- [Fareed Al Jawhari](people/p-fareed-al-jawhari-d176e657fb50.md) · Micropolis Robotics · ✓
 - [Faris Zhang](people/p-faris-zhang-967b0a7348c7.md) · Tencent
 - [Fatema Alhammadi](people/p-fatema-alhammadi-7d021e26a197.md) · Emaratipreneur
 - [Fatemeh Ahmadi Zeleti](people/p-fatemeh-ahmadi-zeleti-54e9b93720fd.md) · University of Galway · ✓
-- [Fayez Ibbini](people/p-fayez-ibbini-599ca80d0d44.md) · Alpha Data
+- [Fayez Ibbini](people/p-fayez-ibbini-599ca80d0d44.md) · Alpha Data · ✓
 - [Federico Menna](people/p-federico-menna-86aff9b7750d.md) · 28DIGITAL
 - [Feifei Li](people/p-feifei-li-a92d75c0dc12.md) · Alibaba Cloud · ✓
 - [Fernando Cea](people/p-fernando-cea-469fa3026e83.md) · Globant

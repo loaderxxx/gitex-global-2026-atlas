@@ -70,14 +70,14 @@
 | [Christine Tsai](people/p-christine-tsai-2e15328a2f09.md) | 500 Global | CEO & Founding Partner · Founding Partner & CEO | ✓ |
 | [Christoph Gulich](people/p-christoph-gulich-ae5dc2ce0f0d.md) | LAST MILE SEMICONDUCTOR GMBH | General management / CEO | — |
 | [Christopher Boxley](people/p-christopher-boxley-6d23b7eef6eb.md) | NinjaOne | Channel Account Executive | — |
-| [Christy Wang](people/p-christy-wang-9932d43a37f7.md) | Even Realities | COO & Co-Founder · Co-Founder & COO | — |
+| [Christy Wang](people/p-christy-wang-9932d43a37f7.md) | Even Realities | COO & Co-Founder · Co-Founder & COO | ✓ |
 | [Chrystalla Iosif](people/p-chrystalla-iosif-964d77d96126.md) | 3A HEALTH | R&D Senior Project Manager | — |
 | [Conor Spicer](people/p-conor-spicer-4589781ad166.md) | OpenAI | Technical Lead MENA | ✓ |
 | [Corey Deng](people/p-corey-deng-8a40e63bed98.md) | Huawei | Chief Security Officer, Huawei Middle East & Central Asia | — |
 | [Cristian Dina](people/p-cristian-dina-eb9d6bebb675.md) | TNW | CRO | — |
 | [Cullen Childress](people/p-cullen-childress-4785153edde1.md) | SolarWinds | CEO | — |
 | [Damon Wang](people/p-damon-wang-59a56459d2bc.md) | Zstack | CTO | — |
-| [Daniel Jiang](people/p-daniel-jiang-3d6a423c2d28.md) | AGIBOT (Zhiyuan Robotics) | COO & Co-Founder | — |
+| [Daniel Jiang](people/p-daniel-jiang-3d6a423c2d28.md) | AGIBOT (Zhiyuan Robotics) | COO & Co-Founder | ✓ |
 | [David Casem](people/p-david-casem-9e24f80d1ec2.md) | Telnyx | CEO and Co-Founder | ✓ |
 | [David Foy](people/p-david-foy-7a515d1f34fd.md) | Government of Luxembourg | Head of Strategic Development - Digital Economy at Luxinnovation GIE | — |
 | [David Rowan](people/p-david-rowan-9b4e6a466f76.md) | WIRED | Founding Editor-in-Chief | ✓ |
@@ -120,10 +120,10 @@
 | [Faheem Ahamed](people/p-faheem-ahamed-c851f9dc32a2.md) | G42 | Group Chief Marketing and Communication officer | ✓ |
 | [Faisal Al Hawi](people/p-faisal-al-hawi-b81f72bb50e2.md) | Department of Government Enablement - Abu Dhabi | Director - AI Factory | — |
 | [Faisal Ameer Malik](people/p-faisal-ameer-malik-54818b7ab4d3.md) | Huawei Enterprise Business | Chief Technical Officer - Middle East & Central Asia | — |
-| [Fareed Al Jawhari](people/p-fareed-al-jawhari-d176e657fb50.md) | Micropolis Robotics | Founder & CEO | — |
+| [Fareed Al Jawhari](people/p-fareed-al-jawhari-d176e657fb50.md) | Micropolis Robotics | Founder & CEO | ✓ |
 | [Faris Zhang](people/p-faris-zhang-967b0a7348c7.md) | Tencent | Head of AI Commercial Globalization | — |
 | [Fatemeh Ahmadi Zeleti](people/p-fatemeh-ahmadi-zeleti-54e9b93720fd.md) | University of Galway | AI Governance Senior Research Fellow | ✓ |
-| [Fayez Ibbini](people/p-fayez-ibbini-599ca80d0d44.md) | Alpha Data | Founder & CEO | — |
+| [Fayez Ibbini](people/p-fayez-ibbini-599ca80d0d44.md) | Alpha Data | Founder & CEO | ✓ |
 | [Feifei Li](people/p-feifei-li-a92d75c0dc12.md) | Alibaba Cloud | CTO and President of International Business | ✓ |
 | [Fernando Cea](people/p-fernando-cea-469fa3026e83.md) | Globant | Technology VP Globant MENA & APAC | — |
 | [Firas Ben Hassan](people/p-firas-ben-hassan-e5ea696d491a.md) | Allianz · Allianz Technology | Head of Agentic AI Solutions Hub | ✓ |
@@ -140,7 +140,7 @@
 | [Georgia Nomikou](people/p-georgia-nomikou-f943a30c6c34.md) | City of Santorini | President - City Council | — |
 | [Georgios Kioumourtzis](people/p-georgios-kioumourtzis-98028e7edd44.md) | Ianus Technologies Ltd | CEO | — |
 | [Georgios Partasides](people/p-georgios-partasides-21d42268a1f5.md) | Embassy of Cyprus | Commercial Counsellor | — |
-| [Gilles Backhus](people/p-gilles-backhus-6bbc25546788.md) | Tensordyne | Founder / CSO | — |
+| [Gilles Backhus](people/p-gilles-backhus-6bbc25546788.md) | Tensordyne | Founder / CSO | ✓ |
 | [Gisselle Ruiz Lanza](people/p-gisselle-ruiz-lanza-550fe29d33bc.md) | Intel Corporation | EMEA VP & GM | — |
 | [Gizzat Baitursynov](people/p-gizzat-baitursynov-1c50cd0b264b.md) | Ministry of Artificial Intelligence and Digital Development | Vice Minister | — |
 | [Gregory Wilson](people/p-gregory-wilson-e30becba46a1.md) | Whirlpool Corporation | Global Chief Information Security Officer | — |
@@ -266,7 +266,7 @@
 | [Mona Ghassemian](people/p-mona-ghassemian-774af2a31f95.md) | IEEE | Chair, IEEE P1955 (6G Empowering Robotics) | — |
 | [Mustafa Aydogdu](people/p-mustafa-aydogdu-e971e651f579.md) | Snowflake | Senior Solution Engineer | — |
 | [Nasir Yammama](people/p-nasir-yammama-461a24d1e1c1.md) | Government of Nigeria | Senior Special Assistant to the President on Innovation | — |
-| [Nathan Hancock](people/p-nathan-hancock-82726124336a.md) | Adobe | Vice President and Managing Director, UK, Ireland, Middle East and Africa | — |
+| [Nathan Hancock](people/p-nathan-hancock-82726124336a.md) | Adobe | Vice President and Managing Director, UK, Ireland, Middle East and Africa | ✓ |
 | [Nathan Swain](people/p-nathan-swain-f5fa2de4dcf7.md) | Galaxy Digital | CISO | — |
 | [Naveen Zutshi](people/p-naveen-zutshi-0032931eb98b.md) | Databricks | Chief Information Officer | ✓ |
 | [Neda Sayed](people/p-neda-sayed-8ca0de6eee91.md) | Center for AI and Digital Policy | AI Strategy & Governance | — |
@@ -286,7 +286,7 @@
 | [Omar Sultan Al Olama](people/p-omar-sultan-al-olama-f7c6a74d8edf.md) | Government of UAE · UAE AI Office | Minister of State for Artificial Intelligence | ◆ |
 | [Pankaj Sharma](people/p-pankaj-sharma-23e980032c09.md) | Huawei Cloud Middle East & Central Asia | Senior Solution Architect | — |
 | [Patrick Johansson](people/p-patrick-johansson-ddc7e6cc8e98.md) | Ericsson | Senior Vice President and Head of Market Area Europe, Middle East and Africa | ✓ |
-| [Paul Li](people/p-paul-li-6c9d5c1c3b5d.md) | LimX Dynamics | Co-Founder and SVP | — |
+| [Paul Li](people/p-paul-li-6c9d5c1c3b5d.md) | LimX Dynamics | Co-Founder and SVP | ✓ |
 | [Paul-Francois Fournier](people/p-paul-francois-fournier-3a4a88632f6f.md) | bpifrance | Senior Vice President, Innovation · SVP Innovation | — |
 | [Peng Xiao](people/p-peng-xiao-6cd5ba41d17d.md) | G42 | Group CEO | ✓ |
 | [Petr Sergeev](people/p-petr-sergeev-f30ff054ed3c.md) | Guardarian | CEO | — |
@@ -315,7 +315,7 @@
 | [Rishi Bal](people/p-rishi-bal-e866a5d04898.md) | BharatGen | CEO | — |
 | [Rob Silsbury](people/p-rob-silsbury-0589bb8cb0d0.md) | Alshaya Group | Vice President Marketing & eCommerce | — |
 | [Robert Scoble](people/p-robert-scoble-4ccd9424af30.md) | — | Scoblizer, Unaligned Newsletter, Podcast Naked Conversations | — |
-| [Rocky Yu](people/p-rocky-yu-29b53d106c51.md) | AGI House | Founder & CEO | — |
+| [Rocky Yu](people/p-rocky-yu-29b53d106c51.md) | AGI House | Founder & CEO | ✓ |
 | [Rod Solaimani](people/p-rod-solaimani-4378693943b5.md) | OpenAI | Head of Policy & Partnerships, MENA and Central Asia | ✓ |
 | [Roland Rammal](people/p-roland-rammal-4831ed219940.md) | Make.com | Sr. Value Engineer | — |
 | [Roshan Lakshmipathy](people/p-roshan-lakshmipathy-13b1c1a708ee.md) | Mindware | Product Manager – Cloud and XaaS | — |
@@ -350,7 +350,7 @@
 | [Stephen Felix Fernandes](people/p-stephen-felix-fernandes-f60af9673a0b.md) | Planview | Chief Growth Officer | — |
 | [Stephen Malito](people/p-stephen-malito-eef4efa05273.md) | Telnyx | Director, Solution Engineering | — |
 | [Stephen McDermid](people/p-stephen-mcdermid-e541d87e2009.md) | Okta | Regional CSO, EMEA | — |
-| [Sudip Roy](people/p-sudip-roy-18d3918a0379.md) | Adaption Labs | Co-Founder & CTO · Co-Founder | — |
+| [Sudip Roy](people/p-sudip-roy-18d3918a0379.md) | Adaption Labs | Co-Founder & CTO · Co-Founder | ✓ |
 | [Taha M. Khalifa](people/p-taha-m-khalifa-ec904ecb5807.md) | Intel Corporation | General Manager, Middle East & Africa | — |
 | [Talal Al Kaissi](people/p-talal-al-kaissi-7a71cc0ea542.md) | Core42 | CEO | ✓ |
 | [Tarek Kaddoumi](people/p-tarek-kaddoumi-b00ccff90904.md) | Snowflake | Senior Solution Engineer | — |
@@ -359,7 +359,7 @@
 | [Tatev Aslanyan](people/p-tatev-aslanyan-c25343ab483f.md) | Ministry of High-Tech Industry and Artificial Intelligence | Deputy Minister | — |
 | [Thomas Pramotedham](people/p-thomas-pramotedham-3355af8f1902.md) | Presight | Chief Executive Officer | ✓ |
 | [Tian Hua](people/p-tian-hua-5729195f3e43.md) | Swancor Advanced Materials (PrimeBOT) | CEO & General Manager | — |
-| [Tiffany Saade](people/p-tiffany-saade-ebb740e8aa8b.md) | Ministry of Information Technology and Artificial Intelligence | Advisor on AI Governance and Cybersecurity | — |
+| [Tiffany Saade](people/p-tiffany-saade-ebb740e8aa8b.md) | Ministry of Information Technology and Artificial Intelligence | Advisor on AI Governance and Cybersecurity | ✓ |
 | [Tilly Norwood](people/p-tilly-norwood-e0c7fdc18c0b.md) | Particle 6 | AI Actress | — |
 | [Tom Davidson](people/p-tom-davidson-c2f406183ce4.md) | Particle 6 · Particle6 | Chief Commercial Officer | ✓ |
 | [Tomas Lamanauskas](people/p-tomas-lamanauskas-ebc1012b4b7f.md) | International Telecommunication Union (ITU) | Deputy Secretary General | — |

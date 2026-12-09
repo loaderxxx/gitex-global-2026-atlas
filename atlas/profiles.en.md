@@ -263,3 +263,16 @@ A subject of the 9 December programme discussion and a synthetic listing in the 
 - [Yuliya Tarabalka](people/p-yuliya-tarabalka-0c49543aa1b4.md) — The 10 December programme lists her in a session on treating space-based mapping and intelligence as national infrastructure.
 - [Raakin Iqbal](people/p-raakin-iqbal-412ca5c9a5da.md) — The 8 December agenda lists him for sessions on rules for AI-enabled cities and the effect of agents on business architecture.
 - [Conor Spicer](people/p-conor-spicer-4589781ad166.md) — The GITEX roster lists Spicer, but the atlas extract does not reliably match him to a specific programme slot.
+
+## Robotics, wearable AI, deployment and accountability
+
+- [Sudip Roy](people/p-sudip-roy-18d3918a0379.md) — The 8 December programme lists him for a discussion on where AI creates value and another on the cost of trust relative to computing.
+- [Tiffany Saade](people/p-tiffany-saade-ebb740e8aa8b.md) — Listed on 8 December for sovereign AI and on 9 December for operationalising responsible AI.
+- [Gilles Backhus](people/p-gilles-backhus-6bbc25546788.md) — The 8 December programme lists him for the session on hardware as a competitive advantage.
+- [Fareed Al Jawhari](people/p-fareed-al-jawhari-d176e657fb50.md) — Listed on 9 December for a panel weighing physical AI’s practical promise against hype.
+- [Daniel Jiang](people/p-daniel-jiang-3d6a423c2d28.md) — Listed in the 9 December agenda for humanoid robotics and commercial deployment.
+- [Paul Li](people/p-paul-li-6c9d5c1c3b5d.md) — The 9 December programme lists him for a session on the path from embodied AI research to real-world deployment.
+- [Christy Wang](people/p-christy-wang-9932d43a37f7.md) — Programme listings on 7–9 December cover wearable displays, scaling AI hardware for daily use and personal interfaces for physical AI.
+- [Nathan Hancock](people/p-nathan-hancock-82726124336a.md) — The 8 December programme lists him for a session on building lasting competitive advantage when AI is widely available.
+- [Rocky Yu](people/p-rocky-yu-29b53d106c51.md) — Programme credits span a founders’ panel on 7 December and discussions on commercialising research and superintelligence on 8 December.
+- [Fayez Ibbini](people/p-fayez-ibbini-599ca80d0d44.md) — The 8 December programme lists him for a discussion of trust and cooperation between people and machines.

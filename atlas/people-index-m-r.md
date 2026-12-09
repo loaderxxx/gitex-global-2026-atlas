@@ -100,7 +100,7 @@
 - [Naglaa Mohamed](people/p-naglaa-mohamed-b312f47b4568.md) · P-Vita
 - [Nandini Vohra](people/p-nandini-vohra-7bf56ea96c2b.md) · THE GUILD FZ LLC
 - [Nasir Yammama](people/p-nasir-yammama-461a24d1e1c1.md) · Government of Nigeria
-- [Nathan Hancock](people/p-nathan-hancock-82726124336a.md) · Adobe
+- [Nathan Hancock](people/p-nathan-hancock-82726124336a.md) · Adobe · ✓
 - [Nathan Swain](people/p-nathan-swain-f5fa2de4dcf7.md) · Galaxy Digital
 - [Naveen Zutshi](people/p-naveen-zutshi-0032931eb98b.md) · Databricks · ✓
 - [Neda Sayed](people/p-neda-sayed-8ca0de6eee91.md) · Center for AI and Digital Policy
@@ -133,7 +133,7 @@
 - [Pankaj Sharma](people/p-pankaj-sharma-23e980032c09.md) · Huawei Cloud Middle East & Central Asia
 - [Patrick Johansson](people/p-patrick-johansson-ddc7e6cc8e98.md) · Ericsson · ✓
 - [Paul Aaron](people/p-paul-aaron-c1d9fc1807b1.md) · Addition, an R/GA Company
-- [Paul Li](people/p-paul-li-6c9d5c1c3b5d.md) · LimX Dynamics
+- [Paul Li](people/p-paul-li-6c9d5c1c3b5d.md) · LimX Dynamics · ✓
 - [Paul-Francois Fournier](people/p-paul-francois-fournier-3a4a88632f6f.md) · bpifrance
 - [Peng Xiao](people/p-peng-xiao-6cd5ba41d17d.md) · G42 · ✓
 - [Peter Sleiman](people/p-peter-sleiman-d418bbd09355.md) · '@UPTIN
@@ -177,7 +177,7 @@
 - [Robby Yung](people/p-robby-yung-9ce932cf45bf.md) · Animoca Brands
 - [Robert Scoble](people/p-robert-scoble-4ccd9424af30.md)
 - [Robert Scoble](people/p-robert-scoble-d85026c76c26.md)
-- [Rocky Yu](people/p-rocky-yu-29b53d106c51.md) · AGI House
+- [Rocky Yu](people/p-rocky-yu-29b53d106c51.md) · AGI House · ✓
 - [Rod Solaimani](people/p-rod-solaimani-4378693943b5.md) · OpenAI · ✓
 - [Rodrigo Moura](people/p-rodrigo-moura-1999b2d05277.md) · Medme
 - [Roland Rammal](people/p-roland-rammal-4831ed219940.md) · Make.com

@@ -2,7 +2,19 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-christy-wang-9932d43a37f7` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-christy-wang-9932d43a37f7` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+Организатор Hong Kong FinTech Week называет Ван соосновательницей и операционным директором Even Realities, отвечающей за операционную работу и международное развитие. Один из продуктов компании, Even G2, выводит суфлёр в очки: прокрутка может следовать за речью, идти с заданной скоростью или управляться вручную. Документация не приписывает разработку лично Ван.
+
+Hong Kong FinTech Week’s organiser identifies Wang as co-founder and COO of Even Realities, responsible for operations and international execution. A concrete example from the company’s product line is Even G2: a glasses-based teleprompter with speech-following, fixed-rate and manual scrolling. The product documentation does not claim Wang personally designed it.
+
+## Роль на GITEX / GITEX role
+
+В программе 7–9 декабря она указана в сессиях о носимых дисплеях, выпуске ИИ-устройств для повседневного использования и персональных интерфейсах физического ИИ.
+
+Programme listings on 7–9 December cover wearable displays, scaling AI hardware for daily use and personal interfaces for physical AI.
 
 **Публичные должности / Reported roles:** COO & Co-Founder · Co-Founder & COO.
 
@@ -20,6 +32,7 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [Hong Kong FinTech Week: named speaker biography](https://www.fintechweek.hk/speakers?41ec665f_page=4&565bd473_page=2)
+- [Even Realities: public teleprompter documentation](https://www.evenrealities.com/teleprompter-glasses)
 - [GITEX Global · каталожная карточка / listed in roster](https://www.gitex.com/speakers-2026)
 - [Expand North Star · каталожная карточка / listed in roster](https://expandnorthstar.com/speakers-2026)

@@ -19,7 +19,7 @@
 | [Charles-Edouard Bouée](people/p-charles-edouard-bouee-3b3a9afbb3e4.md) | Adagia Partners | Co-Founder and Managing Partner | — |
 | [Charlie Stephens](people/p-charlie-stephens-26801b857703.md) | Fidelity Investments | SVP, VC and ecosystem · Vice President – Business Partner | — |
 | [Christine Tsai](people/p-christine-tsai-2e15328a2f09.md) | 500 Global | CEO & Founding Partner · Founding Partner & CEO | ✓ |
-| [Christy Wang](people/p-christy-wang-9932d43a37f7.md) | Even Realities | COO & Co-Founder · Co-Founder & COO | — |
+| [Christy Wang](people/p-christy-wang-9932d43a37f7.md) | Even Realities | COO & Co-Founder · Co-Founder & COO | ✓ |
 | [Cullen Childress](people/p-cullen-childress-4785153edde1.md) | SolarWinds | CEO | — |
 | [Daniel Jiang](people/p-daniel-jiang-79da234e7040.md) | AGIBOT | Co-Founder & COO | — |
 | [David Henry](people/p-david-henry-ddff4a543bf3.md) | Mal | Chief Product Officer | — |
@@ -44,7 +44,7 @@
 | [Franck Mouriaux](people/p-franck-mouriaux-a736fb80f637.md) | FADA | Acting CEO | — |
 | [Gary Marcus](people/p-gary-marcus-8059b2c09f73.md) | NYU | Professor of Psychology and Neural Science | ◆ |
 | [Gautier Cloix](people/p-gautier-cloix-934f31bd8d86.md) | H Company | CEO · Chief Executive Officer | ✓ |
-| [Gilles Backhus](people/p-gilles-backhus-6bbc25546788.md) | Tensordyne | Founder / CSO | — |
+| [Gilles Backhus](people/p-gilles-backhus-6bbc25546788.md) | Tensordyne | Founder / CSO | ✓ |
 | [H.E. Dr. Tariq Bin Hendi](people/p-tariq-bin-hendi-f42269789551.md) | Botim | CEO | — |
 | [H.E. Omar Sultan Al Olama](people/p-omar-sultan-al-olama-a6fae7b0c779.md) | Ministry of State for Artificial Intelligence | Minister | — |
 | [H.E. Rashad Hasanov](people/p-rashad-hasanov-efa9156800f2.md) | Ministry of Digital Development and Transport of the Republic of Azerbaijan | Deputy Minister | — |
@@ -93,7 +93,7 @@
 | [Rhett Power](people/p-rhett-power-fbc10d9848b2.md) | Forbes | Executive Coach and Columnist · Editor Columnist | — |
 | [Richard Lui](people/p-richard-lui-d2d60882189e.md) | MSNOW | TV Anchor | ✓ |
 | [Rishi Bal](people/p-rishi-bal-e866a5d04898.md) | BharatGen | CEO | — |
-| [Rocky Yu](people/p-rocky-yu-29b53d106c51.md) | AGI House | Founder & CEO | — |
+| [Rocky Yu](people/p-rocky-yu-29b53d106c51.md) | AGI House | Founder & CEO | ✓ |
 | [Roman Axelrod](people/p-roman-axelrod-0f69848c4a29.md) | XPANCEO | Founder | — |
 | [Ronaldo Mouchawar](people/p-ronaldo-mouchawar-a3a129473dbd.md) | Amazon MEATR | Vice President | — |
 | [Saad Pall](people/p-saad-pall-cedc742bde00.md) | Fasset | Chief Growth Officer (CGO) | — |
@@ -105,7 +105,7 @@
 | [Sherry Hu](people/p-sherry-hu-b7124a970a84.md) | Hony Capital | Managing Director | — |
 | [Shivani Siroya](people/p-shivani-siroya-9e443d83f34b.md) | Tala | Founder and CEO | — |
 | [Simon Sharp](people/p-simon-sharp-af9902f0c562.md) | Global Ventures | Senior Partner | — |
-| [Sudip Roy](people/p-sudip-roy-18d3918a0379.md) | Adaption Labs | Co-Founder & CTO · Co-Founder | — |
+| [Sudip Roy](people/p-sudip-roy-18d3918a0379.md) | Adaption Labs | Co-Founder & CTO · Co-Founder | ✓ |
 | [T. Ufuk Eren](people/p-t-ufuk-eren-a8a946180aa2.md) | EnaBridge Ventures | Co-founder | — |
 | [Tenry Fu](people/p-tenry-fu-f35823a739e4.md) | Spectro Cloud | Co-founder & CEO | — |
 | [Tomas Lamanauskas](people/p-tomas-lamanauskas-ebc1012b4b7f.md) | International Telecommunication Union (ITU) | Deputy Secretary General | — |
