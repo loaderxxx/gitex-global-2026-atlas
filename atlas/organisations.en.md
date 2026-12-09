@@ -123,19 +123,21 @@ Roles follow the rendered logos in Sponsors & Partners. This does not imply a bo
 | Role | Organisations |
 | --- | --- |
 | Platinum sponsor | [Huawei](https://www.huawei.com/en/) |
-| Gold sponsor | [Microsoft](https://www.microsoft.com/) · [Snowflake](https://www.snowflake.com/) · [Tencent](https://www.tencent.com/en-us/) |
+| Gold sponsor | [Microsoft](https://www.microsoft.com/) · [Snowflake](organisations/snowflake.md) · [Tencent](https://www.tencent.com/en-us/) |
 | Silver sponsor | [Adobe](https://www.adobe.com/) · [Alibaba Cloud](https://www.alibabacloud.com/) · [AWS](https://aws.amazon.com/) |
-| Bronze sponsor | [NinjaOne](https://www.ninjaone.com/) · [Telnyx](https://telnyx.com/) |
+| Bronze sponsor | [NinjaOne](organisations/ninjaone.md) · [Telnyx](organisations/telnyx.md) |
 | Summit partner | [Intel](https://www.intel.com/) |
-| Conference partners | [AMD](https://www.amd.com/) · [Oracle](https://www.oracle.com/) · [Cohesity](https://www.cohesity.com/) · [Splunk](https://www.splunk.com/) · Netris · TrendAI · Kaspersky · [Cloudflare](https://www.cloudflare.com/) · [Legora](https://legora.com/) · ARIS · [SolarWinds](https://www.solarwinds.com/) · Micropolis · [Project Management Institute](https://www.pmi.org/) |
-| Majlis | Midis Group |
-| Connexions Lounge | Pakistan Software Export Board |
+| Conference partners | [AMD](organisations/amd.md) · [Oracle](organisations/oracle.md) · [Cohesity](https://www.cohesity.com/) · [Splunk](organisations/splunk.md) · [Netris](organisations/netris.md) · TrendAI · Kaspersky · [Cloudflare](https://www.cloudflare.com/) · [Legora](organisations/legora.md) · ARIS · [SolarWinds](https://www.solarwinds.com/) · Micropolis · [Project Management Institute](https://www.pmi.org/) |
+| Majlis | [Midis Group](organisations/midis-group.md) |
+| Connexions Lounge | [Pakistan Software Export Board](organisations/pakistan-software-export-board.md) |
 | Mobile app | [Microsoft](https://www.microsoft.com/) |
 | Badge | Supermicro · [NVIDIA](https://www.nvidia.com/) |
 | Lanyard | [G42](https://www.g42.ai/) |
 | Destination partner | [Dubai Department of Economy and Tourism](https://www.dubaidet.gov.ae/) |
 | Global business media partner | [The Wall Street Journal](https://www.wsj.com/) |
 | Radio partner | [Dubai Eye 103.8](https://www.dubaieye1038.com/) |
+
+**Source-checked bilingual profiles:** 10. These records cite the [dedicated GITEX sponsor roster](https://www.gitex.com/sponsors-15102026) for its finer-grained labels; the table keeps the homepage’s broader groups. This coverage is counted separately, not added to the 297 exhibitor records.
 
 ## Find organisations by topic
 

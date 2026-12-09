@@ -123,19 +123,21 @@
 | Роль | Организации |
 | --- | --- |
 | Платиновый спонсор | [Huawei](https://www.huawei.com/en/) |
-| Золотые спонсоры | [Microsoft](https://www.microsoft.com/) · [Snowflake](https://www.snowflake.com/) · [Tencent](https://www.tencent.com/en-us/) |
+| Золотые спонсоры | [Microsoft](https://www.microsoft.com/) · [Snowflake](organisations/snowflake.md) · [Tencent](https://www.tencent.com/en-us/) |
 | Серебряные спонсоры | [Adobe](https://www.adobe.com/) · [Alibaba Cloud](https://www.alibabacloud.com/) · [AWS](https://aws.amazon.com/) |
-| Бронзовые спонсоры | [NinjaOne](https://www.ninjaone.com/) · [Telnyx](https://telnyx.com/) |
+| Бронзовые спонсоры | [NinjaOne](organisations/ninjaone.md) · [Telnyx](organisations/telnyx.md) |
 | Партнёр саммита | [Intel](https://www.intel.com/) |
-| Партнёры конференции | [AMD](https://www.amd.com/) · [Oracle](https://www.oracle.com/) · [Cohesity](https://www.cohesity.com/) · [Splunk](https://www.splunk.com/) · Netris · TrendAI · Kaspersky · [Cloudflare](https://www.cloudflare.com/) · [Legora](https://legora.com/) · ARIS · [SolarWinds](https://www.solarwinds.com/) · Micropolis · [Project Management Institute](https://www.pmi.org/) |
-| Партнёр Majlis | Midis Group |
-| Партнёр Connexions Lounge | Pakistan Software Export Board |
+| Партнёры конференции | [AMD](organisations/amd.md) · [Oracle](organisations/oracle.md) · [Cohesity](https://www.cohesity.com/) · [Splunk](organisations/splunk.md) · [Netris](organisations/netris.md) · TrendAI · Kaspersky · [Cloudflare](https://www.cloudflare.com/) · [Legora](organisations/legora.md) · ARIS · [SolarWinds](https://www.solarwinds.com/) · Micropolis · [Project Management Institute](https://www.pmi.org/) |
+| Партнёр Majlis | [Midis Group](organisations/midis-group.md) |
+| Партнёр Connexions Lounge | [Pakistan Software Export Board](organisations/pakistan-software-export-board.md) |
 | Партнёр мобильного приложения | [Microsoft](https://www.microsoft.com/) |
 | Партнёры бейджей | Supermicro · [NVIDIA](https://www.nvidia.com/) |
 | Партнёр креплений для бейджей | [G42](https://www.g42.ai/) |
 | Партнёр направления | [Dubai Department of Economy and Tourism](https://www.dubaidet.gov.ae/) |
 | Глобальный партнёр деловых СМИ | [The Wall Street Journal](https://www.wsj.com/) |
 | Радиопартнёр | [Dubai Eye 103.8](https://www.dubaieye1038.com/) |
+
+**Проверенные двуязычные карточки:** 10. Уточнённые уровни для этих записей сверены по [отдельной странице спонсоров GITEX](https://www.gitex.com/sponsors-15102026); таблица сохраняет более общие обозначения главной страницы. Это отдельное покрытие, не прибавление к 297 экспонентам.
 
 ## Где искать по темам
 

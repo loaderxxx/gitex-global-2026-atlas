@@ -20,4 +20,5 @@ Each JSONL line is one independent record. Search `name`, then `aliases`; narrow
 ## Organisations / Организации
 
 - [Exhibitor records / Карточки экспонентов](exhibitors.jsonl)
+- [Source-checked sponsor profiles / Карточки спонсоров с проверенными источниками](sponsor-profiles.jsonl) — 10 profiles for existing sponsor roster identities, counted separately from exhibitor records. `status` documents a roster role, not attendance or a signed deal. / 10 карточек существующих записей списка спонсоров; не прибавляются к числу экспонентов. `status` подтверждает запись в списке, не явку и не сделку.
 - [Reported affiliation labels / Аффилиации из источников] [affiliations-01.jsonl](affiliations-01.jsonl) · [affiliations-02.jsonl](affiliations-02.jsonl) · [affiliations-03.jsonl](affiliations-03.jsonl) · [affiliations-04.jsonl](affiliations-04.jsonl) · [affiliations-05.jsonl](affiliations-05.jsonl) · [affiliations-06.jsonl](affiliations-06.jsonl) · [affiliations-07.jsonl](affiliations-07.jsonl) · [affiliations-08.jsonl](affiliations-08.jsonl)
