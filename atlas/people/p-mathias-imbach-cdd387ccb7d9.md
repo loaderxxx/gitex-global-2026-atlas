@@ -2,7 +2,19 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-mathias-imbach-cdd387ccb7d9` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-mathias-imbach-cdd387ccb7d9` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+В индивидуальной биографии Sygnum Имбах указан как сооснователь и генеральный директор группы. До Sygnum он руководил инвестиционной платформой Ратана Таты RNT Associates, где работал с венчурными и прямыми инвестициями, в том числе в проекты распределённых реестров.
+
+Sygnum’s individual biography names Imbach as co-founder and group CEO. Before joining Sygnum he managed RNT Associates, Ratan Tata’s investment platform, where his work included venture and private-equity transactions and investments related to distributed ledger technology.
+
+## Роль на GITEX / GITEX role
+
+В программе 8–9 декабря он указан на трёх сессиях: об ответственности за ошибки агентов, финансовой инфраструктуре и ликвидности без IPO.
+
+Listed in three 8–9 December sessions on agent liability, financial infrastructure and liquidity without an IPO.
 
 **Публичные должности / Reported roles:** Group CEO and Co-Founder.
 
@@ -20,5 +32,5 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [Sygnum: individual executive biography](https://www.sygnum.com/team/executive-board/mathias-imbach/)
 - [GITEX Global · каталожная карточка / listed in roster](https://www.gitex.com/speakers-2026)

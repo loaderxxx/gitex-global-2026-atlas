@@ -47,7 +47,7 @@
 | [Gilles Backhus](people/p-gilles-backhus-6bbc25546788.md) | Tensordyne | Founder / CSO | ✓ |
 | [H.E. Dr. Tariq Bin Hendi](people/p-tariq-bin-hendi-f42269789551.md) | Botim | CEO | — |
 | [H.E. Omar Sultan Al Olama](people/p-omar-sultan-al-olama-a6fae7b0c779.md) | Ministry of State for Artificial Intelligence | Minister | — |
-| [H.E. Rashad Hasanov](people/p-rashad-hasanov-efa9156800f2.md) | Ministry of Digital Development and Transport of the Republic of Azerbaijan | Deputy Minister | — |
+| [H.E. Rashad Hasanov](people/p-rashad-hasanov-efa9156800f2.md) | Ministry of Digital Development and Transport of the Republic of Azerbaijan | Deputy Minister | ✓ |
 | [Hasan Haider](people/p-hasan-haider-ab889199191e.md) | Plus VC | Founder & Managing Partner | — |
 | [Hon. Babajide Sanwo-Olu](people/p-hon-babajide-sanwo-olu-f9f9ac64b2a9.md) | Lagos State Government | Executive Governor | — |
 | [Ilman Shazhaev](people/p-ilman-shazhaev-fc75938fb67c.md) | Dizzaract | Founder & CEO | — |
@@ -86,19 +86,19 @@
 | [Peng Xiao](people/p-peng-xiao-6cd5ba41d17d.md) | G42 | Group CEO | ✓ |
 | [Phil Newman](people/p-phil-newman-e3c5574f420d.md) | Longevity.Technology | Founder & CEO | — |
 | [Pranav Sood](people/p-pranav-sood-ebe66fb6d0dc.md) | Airwallex | CFO | — |
-| [Prof. Ganesh Ramakrishnan](people/p-ganesh-ramakrishnan-11859a5991d0.md) | BharatGen Technology Foundation | Institute Chair Professor, Dept of CSE IIT Bombay & Founding Director | — |
+| [Prof. Ganesh Ramakrishnan](people/p-ganesh-ramakrishnan-11859a5991d0.md) | BharatGen Technology Foundation | Institute Chair Professor, Dept of CSE IIT Bombay & Founding Director | ✓ |
 | [Rabea Ataya](people/p-rabea-ataya-99855247060c.md) | Bayt.com | CEO | — |
 | [Raj Tatavarty](people/p-raj-tatavarty-84983b59837f.md) | Mashreq Bank | Head of SME Products and Digital | — |
 | [Ravi Kaushik](people/p-ravi-kaushik-557a7b834ddd.md) | Flourish Ventures | Executive Director | — |
 | [Rhett Power](people/p-rhett-power-fbc10d9848b2.md) | Forbes | Executive Coach and Columnist · Editor Columnist | — |
 | [Richard Lui](people/p-richard-lui-d2d60882189e.md) | MSNOW | TV Anchor | ✓ |
-| [Rishi Bal](people/p-rishi-bal-e866a5d04898.md) | BharatGen | CEO | — |
+| [Rishi Bal](people/p-rishi-bal-e866a5d04898.md) | BharatGen | CEO | ✓ |
 | [Rocky Yu](people/p-rocky-yu-29b53d106c51.md) | AGI House | Founder & CEO | ✓ |
 | [Roman Axelrod](people/p-roman-axelrod-0f69848c4a29.md) | XPANCEO | Founder | — |
 | [Ronaldo Mouchawar](people/p-ronaldo-mouchawar-a3a129473dbd.md) | Amazon MEATR | Vice President | — |
 | [Saad Pall](people/p-saad-pall-cedc742bde00.md) | Fasset | Chief Growth Officer (CGO) | — |
 | [Saeed Al Gergawi](people/p-saeed-al-gergawi-412d2b4d8aab.md) | Dubai Chamber of Digital Economy | Vice President | — |
-| [Saeed Amidi](people/p-saeed-amidi-5572b2aaa1c6.md) | Plug and Play | CEO | — |
+| [Saeed Amidi](people/p-saeed-amidi-5572b2aaa1c6.md) | Plug and Play | CEO | ✓ |
 | [Samantha Evans](people/p-samantha-evans-72d5980fc62d.md) | Startup Genome | Managing Director · Managing Director, MENA | — |
 | [Sébastien Badault](people/p-sebastien-badault-c5f5936d770d.md) | Ledger | SVP Enterprise | — |
 | [Sheri Jamkhou](people/p-sheri-jamkhou-058c633f410e.md) | — | News Presenter | — |

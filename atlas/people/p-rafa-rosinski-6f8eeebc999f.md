@@ -2,7 +2,19 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-rafa-rosinski-6f8eeebc999f` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-rafa-rosinski-6f8eeebc999f` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+Правительство Польши указывает Росиньского как заместителя государственного секретаря в Министерстве цифровых дел. В официальной биографии отмечена его многолетняя работа в Польском экономическом обществе. Министерство также сообщило о его участии в министерской программе GSMA на MWC 2026, где Польша представила приложение цифровых госуслуг mObywatel.
+
+Poland’s government lists Rosiński as an undersecretary of state in its digital affairs ministry. His official biography records long-standing work with the Polish Economic Society, and the ministry reports he joined the GSMA ministerial programme at MWC 2026, where Poland also showcased its mObywatel digital services app.
+
+## Роль на GITEX / GITEX role
+
+В программе 9 декабря указан в беседе о переходе государства к цифровым сервисам.
+
+Listed in a 9 December fireside on digital-first government.
 
 **Публичные должности / Reported roles:** Deputy Minister.
 
@@ -18,5 +30,6 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [Poland’s digital affairs ministry: individual biography](https://www.gov.pl/web/cyfryzacja/rafal-rosinski)
+- [Poland’s digital affairs ministry: MWC and GSMA programme recap](https://redakcja.www.gov.pl/web/cyfryzacja/polskie-innowacje-na-mobile-world-congress-barcelona-2026)
 - [GITEX Global · каталожная карточка / listed in roster](https://www.gitex.com/speakers-2026)

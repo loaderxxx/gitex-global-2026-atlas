@@ -171,7 +171,7 @@
 - [Elçin Uzunoğlu](people/p-elcin-uzunoglu-e725ef1c3b0c.md) · Standard Chartered
 - [Elvira Shishenina](people/p-elvira-shishenina-975017d1b574.md) · Quantinuum
 - [Ema Salkić](people/p-ema-salkic-1d7dd41a6cb8.md) · Spranic
-- [Engr. Dr. Abisoye Coker-Odusote](people/p-engr-dr-abisoye-coker-odusote-5e0f8030a4ee.md) · National Identity Management Commission (NIMC)
+- [Engr. Dr. Abisoye Coker-Odusote](people/p-engr-dr-abisoye-coker-odusote-5e0f8030a4ee.md) · National Identity Management Commission (NIMC) · ✓
 - [Eric Dong](people/p-eric-dong-faf38afc1840.md) · WeRide
 - [Eric Verdin](people/p-eric-verdin-9789dd554b61.md) · Buck Institute for Research on Aging / Buck Institute · ◆
 - [Eric Wan](people/p-eric-wan-8331d3c66bcd.md) · Alibaba Cloud International

@@ -109,7 +109,7 @@
 | [Elçin Uzunoğlu](people/p-elcin-uzunoglu-e725ef1c3b0c.md) | Standard Chartered | Head of Credit Portfolio Analytics, Middle-East and Pakistan | — |
 | [Elvira Shishenina](people/p-elvira-shishenina-975017d1b574.md) | Quantinuum | VP Strategic Initiatives | — |
 | [Ema Salkić](people/p-ema-salkic-1d7dd41a6cb8.md) | Spranic | Scientist | — |
-| [Engr. Dr. Abisoye Coker-Odusote](people/p-engr-dr-abisoye-coker-odusote-5e0f8030a4ee.md) | National Identity Management Commission (NIMC) | Director General/ CEO | — |
+| [Engr. Dr. Abisoye Coker-Odusote](people/p-engr-dr-abisoye-coker-odusote-5e0f8030a4ee.md) | National Identity Management Commission (NIMC) | Director General/ CEO | ✓ |
 | [Eric Dong](people/p-eric-dong-faf38afc1840.md) | WeRide | Middle East General Manager | — |
 | [Eric Verdin](people/p-eric-verdin-9789dd554b61.md) | Buck Institute for Research on Aging · Buck Institute | President and CEO · President & CEO | ◆ |
 | [Eric Wan](people/p-eric-wan-8331d3c66bcd.md) | Alibaba Cloud International | GM Cloud Middle East, Africa & Türkiye & VP | — |
@@ -142,7 +142,7 @@
 | [Georgios Partasides](people/p-georgios-partasides-21d42268a1f5.md) | Embassy of Cyprus | Commercial Counsellor | — |
 | [Gilles Backhus](people/p-gilles-backhus-6bbc25546788.md) | Tensordyne | Founder / CSO | ✓ |
 | [Gisselle Ruiz Lanza](people/p-gisselle-ruiz-lanza-550fe29d33bc.md) | Intel Corporation | EMEA VP & GM | — |
-| [Gizzat Baitursynov](people/p-gizzat-baitursynov-1c50cd0b264b.md) | Ministry of Artificial Intelligence and Digital Development | Vice Minister | — |
+| [Gizzat Baitursynov](people/p-gizzat-baitursynov-1c50cd0b264b.md) | Ministry of Artificial Intelligence and Digital Development | Vice Minister | ✓ |
 | [Gregory Wilson](people/p-gregory-wilson-e30becba46a1.md) | Whirlpool Corporation | Global Chief Information Security Officer | — |
 | [Gurmeet Singh](people/p-gurmeet-singh-8ea6581a88fc.md) | Electronics and Computer Software Export Promotion Council (ESC) | CEO & Executive Director | — |
 | [H.E Tigist Hamid Mohammed](people/p-tigist-hamid-mohammed-bc11898c18be.md) | Information Network Security Administration (INSA) | Director-General | — |
@@ -152,11 +152,11 @@
 | [H.E. Mario Nobile](people/p-mario-nobile-43f699209d00.md) | Agenzia per l'Italia Digitale (AGID) | Director General | ✓ |
 | [H.E. Matar Saeed Al Hemeiri](people/p-matar-saeed-al-hemeiri-4d996ba0321c.md) | Digital Dubai Government Establishment | Chief Executive Officer | ✓ |
 | [H.E. Mohamed Ali Al Shorafa](people/p-mohamed-ali-al-shorafa-fc2f5a3cde87.md) | Department of Municipalities and Transport (DMT) | Chairman | — |
-| [H.E. Rafał Rosiński](people/p-rafa-rosinski-6f8eeebc999f.md) | Ministry of Digital Affairs | Deputy Minister | — |
-| [H.E. Rashad Hasanov](people/p-rashad-hasanov-efa9156800f2.md) | Ministry of Digital Development and Transport of the Republic of Azerbaijan | Deputy Minister | — |
+| [H.E. Rafał Rosiński](people/p-rafa-rosinski-6f8eeebc999f.md) | Ministry of Digital Affairs | Deputy Minister | ✓ |
+| [H.E. Rashad Hasanov](people/p-rashad-hasanov-efa9156800f2.md) | Ministry of Digital Development and Transport of the Republic of Azerbaijan | Deputy Minister | ✓ |
 | [H.E. Saud Al Dhawyani](people/p-saud-al-dhawyani-ea6c29a6bbbe.md) | Department of Government Enablement - Abu Dhabi | Executive Director - Digital Cloud & Infrastructure Operations | — |
 | [H.E. Sergey Cheremin](people/p-sergey-cheremin-ba830b9e4793.md) | — | Minister of the Moscow Government | — |
-| [H.E. Shaza Fatima Khawaja](people/p-shaza-fatima-khawaja-ad17156db530.md) | Ministry of IT & Telecom | Minister | — |
+| [H.E. Shaza Fatima Khawaja](people/p-shaza-fatima-khawaja-ad17156db530.md) | Ministry of IT & Telecom | Minister | ✓ |
 | [H.E. Wesam Lootah](people/p-wesam-lootah-16d51af12b54.md) | Department of Government Enablement - Abu Dhabi | Director General GovDigital | — |
 | [Hadi Anwar](people/p-hadi-anwar-429f936b3236.md) | CPX | CEO | ✓ |
 | [Hadi Kotaich](people/p-hadi-kotaich-706ef7dda59b.md) | Meta | Research Engineer & Scientist | — |
@@ -234,8 +234,8 @@
 | [Marvin Ruf](people/p-marvin-ruf-d072cbf94c94.md) | Here Technologies | Sr Sales Manager | — |
 | [Marwan Alnooryani](people/p-marwan-alnooryani-09f89db3bf0d.md) | Habib Al Mulla & Partners | Senior Associate | — |
 | [Maryam Matar](people/p-maryam-matar-60dcad6b0d8b.md) | UAE Genetic Diseases Association (UAEGDA) · UAE Genetic Diseases Association (UAEGDA) and Sheikh Zayed Center for Genetic Research · UAEGDA | Founder & Chairperson | ◆ |
-| [Masood M. Sharif Mahmood](people/p-masood-m-sharif-mahmood-c5bc417e8391.md) | Etisalat - UAE | Group CEO | — |
-| [Mathias Imbach](people/p-mathias-imbach-cdd387ccb7d9.md) | Sygnum AG | Group CEO and Co-Founder | — |
+| [Masood M. Sharif Mahmood](people/p-masood-m-sharif-mahmood-c5bc417e8391.md) | Etisalat - UAE | Group CEO | ✓ |
+| [Mathias Imbach](people/p-mathias-imbach-cdd387ccb7d9.md) | Sygnum AG | Group CEO and Co-Founder | ✓ |
 | [Matt Fisher](people/p-matt-fisher-bc9cff235c02.md) | Efekta Education Group | Chief Technology Officer | — |
 | [Matt Smith](people/p-matt-smith-f36372e7fbc5.md) | GITEX Global 2026 | MC and Host | — |
 | [Mayank Gautam](people/p-mayank-gautam-74fb3397b640.md) | NASSCOM | Director, Global Trade | — |
@@ -298,7 +298,7 @@
 | [Priscila Bossi](people/p-priscila-bossi-d66bd90ae45f.md) | Philip Morris International | Vice President IT - SSEA, CIS & MEA | — |
 | [Prof. Ernesto Damiani](people/p-ernesto-damiani-6d5af673b090.md) | Khalifa University Center for Cyber Physical Systems | Professor and Director | — |
 | [Prof. Faisal Nazir](people/p-faisal-nazir-40c256aba36a.md) | York St John University | Professor of AI | — |
-| [Prof. Ganesh Ramakrishnan](people/p-ganesh-ramakrishnan-11859a5991d0.md) | BharatGen Technology Foundation | Institute Chair Professor, Dept of CSE IIT Bombay & Founding Director | — |
+| [Prof. Ganesh Ramakrishnan](people/p-ganesh-ramakrishnan-11859a5991d0.md) | BharatGen Technology Foundation | Institute Chair Professor, Dept of CSE IIT Bombay & Founding Director | ✓ |
 | [Prof. Samir El-Masri](people/p-samir-el-masri-6f05b565dbf8.md) | Arab Society for Digital Transformation | AI & Digital Transformation Expert | — |
 | [Raakin Iqbal](people/p-raakin-iqbal-412ca5c9a5da.md) | Nucleus AI | CEO & Co Founder | ✓ |
 | [Rachel Xie](people/p-rachel-xie-b2c638eb1a05.md) | Tencent Cloud International | General Manager, Tencent Cloud MENA, General Manager of Operations, Channel Development & Marketing | — |
@@ -312,7 +312,7 @@
 | [Rhett Power](people/p-rhett-power-fbc10d9848b2.md) | Forbes | Executive Coach and Columnist · Editor Columnist | — |
 | [Richard Lui](people/p-richard-lui-d2d60882189e.md) | MSNOW | TV Anchor | ✓ |
 | [Rima Semaan](people/p-rima-semaan-90adb0982336.md) | Microsoft | Chief Solutions Officer | ✓ |
-| [Rishi Bal](people/p-rishi-bal-e866a5d04898.md) | BharatGen | CEO | — |
+| [Rishi Bal](people/p-rishi-bal-e866a5d04898.md) | BharatGen | CEO | ✓ |
 | [Rob Silsbury](people/p-rob-silsbury-0589bb8cb0d0.md) | Alshaya Group | Vice President Marketing & eCommerce | — |
 | [Robert Scoble](people/p-robert-scoble-4ccd9424af30.md) | — | Scoblizer, Unaligned Newsletter, Podcast Naked Conversations | — |
 | [Rocky Yu](people/p-rocky-yu-29b53d106c51.md) | AGI House | Founder & CEO | ✓ |
@@ -322,7 +322,7 @@
 | [Roula Ghafary](people/p-roula-ghafary-8839ff947d1f.md) | Nokia | Vice President Middle East | — |
 | [Ryan Wang](people/p-ryan-wang-81365514b4d0.md) | Solaris Venture Partners | General Partner | — |
 | [Saeed Al-Falasi](people/p-saeed-al-falasi-062eb2fc9a11.md) | Dubai Future Foundation - UAE | Director, Dubai Centre for Artificial Intelligence | ✓ |
-| [Saeed Amidi](people/p-saeed-amidi-5572b2aaa1c6.md) | Plug and Play | CEO | — |
+| [Saeed Amidi](people/p-saeed-amidi-5572b2aaa1c6.md) | Plug and Play | CEO | ✓ |
 | [Safder Nazir](people/p-safder-nazir-baff3bb45095.md) | Huawei - UAE | SVP, Public Sector, Middle East and Central Asia | — |
 | [Saken Nurtazayev](people/p-saken-nurtazayev-95b2581b4d5b.md) | Kazakhstan’s Ministry of Artificial Intelligence and Digital Development | Acting Chairman of the Committee for Breakthrough Technologies and Digital Assets | — |
 | [Samantha Evans](people/p-samantha-evans-72d5980fc62d.md) | Startup Genome | Managing Director · Managing Director, MENA | — |
@@ -356,7 +356,7 @@
 | [Tarek Kaddoumi](people/p-tarek-kaddoumi-b00ccff90904.md) | Snowflake | Senior Solution Engineer | — |
 | [Tareq Masoud](people/p-tareq-masoud-61c6f55c521c.md) | Snowflake | Country Manager MENAT | — |
 | [Tarun Rahul](people/p-tarun-rahul-25e5d0eb9d51.md) | SecureX360 | PreSales Cybersecurity Consultant | — |
-| [Tatev Aslanyan](people/p-tatev-aslanyan-c25343ab483f.md) | Ministry of High-Tech Industry and Artificial Intelligence | Deputy Minister | — |
+| [Tatev Aslanyan](people/p-tatev-aslanyan-c25343ab483f.md) | Ministry of High-Tech Industry and Artificial Intelligence | Deputy Minister | ✓ |
 | [Thomas Pramotedham](people/p-thomas-pramotedham-3355af8f1902.md) | Presight | Chief Executive Officer | ✓ |
 | [Tian Hua](people/p-tian-hua-5729195f3e43.md) | Swancor Advanced Materials (PrimeBOT) | CEO & General Manager | — |
 | [Tiffany Saade](people/p-tiffany-saade-ebb740e8aa8b.md) | Ministry of Information Technology and Artificial Intelligence | Advisor on AI Governance and Cybersecurity | ✓ |

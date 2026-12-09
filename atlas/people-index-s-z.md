@@ -14,13 +14,13 @@
 - [H.E. Dr. Tariq Bin Hendi](people/p-tariq-bin-hendi-f42269789551.md) · Botim
 - [H.E. Saud Al Dhawyani](people/p-saud-al-dhawyani-ea6c29a6bbbe.md) · Department of Government Enablement - Abu Dhabi
 - [H.E. Sergey Cheremin](people/p-sergey-cheremin-ba830b9e4793.md)
-- [H.E. Shaza Fatima Khawaja](people/p-shaza-fatima-khawaja-ad17156db530.md) · Ministry of IT & Telecom
+- [H.E. Shaza Fatima Khawaja](people/p-shaza-fatima-khawaja-ad17156db530.md) · Ministry of IT & Telecom · ✓
 - [H.E. Wesam Lootah](people/p-wesam-lootah-16d51af12b54.md) · Department of Government Enablement - Abu Dhabi
 - [Prof. Samir El-Masri](people/p-samir-el-masri-6f05b565dbf8.md) · Arab Society for Digital Transformation
 - [Saad Pall](people/p-saad-pall-cedc742bde00.md) · Fasset
 - [Saeed Al Gergawi](people/p-saeed-al-gergawi-412d2b4d8aab.md) · Dubai Chamber of Digital Economy
 - [Saeed Al-Falasi](people/p-saeed-al-falasi-062eb2fc9a11.md) · Dubai Future Foundation - UAE · ✓
-- [Saeed Amidi](people/p-saeed-amidi-5572b2aaa1c6.md) · Plug and Play
+- [Saeed Amidi](people/p-saeed-amidi-5572b2aaa1c6.md) · Plug and Play · ✓
 - [Safder Nazir](people/p-safder-nazir-baff3bb45095.md) · Huawei - UAE
 - [Said Abu Hijleh](people/p-said-abu-hijleh-08b8363c69ce.md) · DAI Global / Innovative Private Sector Development II Project (IPSD II)
 - [Saken Nurtazayev](people/p-saken-nurtazayev-95b2581b4d5b.md) · Kazakhstan’s Ministry of Artificial Intelligence and Digital Development
@@ -78,7 +78,7 @@
 - [Tarek Kaddoumi](people/p-tarek-kaddoumi-b00ccff90904.md) · Snowflake
 - [Tareq Masoud](people/p-tareq-masoud-61c6f55c521c.md) · Snowflake
 - [Tarun Rahul](people/p-tarun-rahul-25e5d0eb9d51.md) · SecureX360
-- [Tatev Aslanyan](people/p-tatev-aslanyan-c25343ab483f.md) · Ministry of High-Tech Industry and Artificial Intelligence
+- [Tatev Aslanyan](people/p-tatev-aslanyan-c25343ab483f.md) · Ministry of High-Tech Industry and Artificial Intelligence · ✓
 - [Tejpaul Bhatia (Tej)](people/p-tejpaul-bhatia-tej-d591df1388dc.md) · Nebex
 - [Tenry Fu](people/p-tenry-fu-f35823a739e4.md) · Spectro Cloud
 - [Theresa Evanoff](people/p-theresa-evanoff-c23c3bed74fe.md) · Global Angel Investor Network (GAIN)

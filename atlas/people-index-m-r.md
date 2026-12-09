@@ -18,8 +18,8 @@
 - [H.E. Matar Saeed Al Hemeiri](people/p-matar-saeed-al-hemeiri-4d996ba0321c.md) · Digital Dubai Government Establishment · ✓
 - [H.E. Mohamed Ali Al Shorafa](people/p-mohamed-ali-al-shorafa-fc2f5a3cde87.md) · Department of Municipalities and Transport (DMT)
 - [H.E. Omar Sultan Al Olama](people/p-omar-sultan-al-olama-a6fae7b0c779.md) · Ministry of State for Artificial Intelligence
-- [H.E. Rafał Rosiński](people/p-rafa-rosinski-6f8eeebc999f.md) · Ministry of Digital Affairs
-- [H.E. Rashad Hasanov](people/p-rashad-hasanov-efa9156800f2.md) · Ministry of Digital Development and Transport of the Republic of Azerbaijan
+- [H.E. Rafał Rosiński](people/p-rafa-rosinski-6f8eeebc999f.md) · Ministry of Digital Affairs · ✓
+- [H.E. Rashad Hasanov](people/p-rashad-hasanov-efa9156800f2.md) · Ministry of Digital Development and Transport of the Republic of Azerbaijan · ✓
 - [Mac Malkawi](people/p-mac-malkawi-f3e57f03ef90.md) · BLINC Space
 - [Maciej Kawecki PhD](people/p-maciej-kawecki-phd-2a9984ce9304.md) · This Is The World LLC
 - [Madhavi Reddy](people/p-madhavi-reddy-1e14dd7eaad3.md) · AWS · ✓
@@ -41,8 +41,8 @@
 - [Marwan Abdulaziz Janahi](people/p-marwan-abdulaziz-janahi-5508a0131bbb.md) · Dubai Science Park
 - [Marwan Alnooryani](people/p-marwan-alnooryani-09f89db3bf0d.md) · Habib Al Mulla & Partners
 - [Maryam Matar](people/p-maryam-matar-60dcad6b0d8b.md) · UAE Genetic Diseases Association (UAEGDA) / UAE Genetic Diseases Association (UAEGDA) and Sheikh Zayed Center for Genetic Research / UAEGDA · ◆
-- [Masood M. Sharif Mahmood](people/p-masood-m-sharif-mahmood-c5bc417e8391.md) · Etisalat - UAE
-- [Mathias Imbach](people/p-mathias-imbach-cdd387ccb7d9.md) · Sygnum AG
+- [Masood M. Sharif Mahmood](people/p-masood-m-sharif-mahmood-c5bc417e8391.md) · Etisalat - UAE · ✓
+- [Mathias Imbach](people/p-mathias-imbach-cdd387ccb7d9.md) · Sygnum AG · ✓
 - [Matt Fisher](people/p-matt-fisher-bc9cff235c02.md) · Efekta Education Group
 - [Matt Smith](people/p-matt-smith-f36372e7fbc5.md) · GITEX Global 2026
 - [Matthew Buckingham](people/p-matthew-buckingham-e65b02e08985.md) · Amaya Intelligence; YVL Capital Partners
@@ -172,7 +172,7 @@
 - [Rhett Power](people/p-rhett-power-fbc10d9848b2.md) · Forbes
 - [Richard Lui](people/p-richard-lui-d2d60882189e.md) · MSNOW · ✓
 - [Rima Semaan](people/p-rima-semaan-90adb0982336.md) · Microsoft · ✓
-- [Rishi Bal](people/p-rishi-bal-e866a5d04898.md) · BharatGen
+- [Rishi Bal](people/p-rishi-bal-e866a5d04898.md) · BharatGen · ✓
 - [Rob Silsbury](people/p-rob-silsbury-0589bb8cb0d0.md) · Alshaya Group
 - [Robby Yung](people/p-robby-yung-9ce932cf45bf.md) · Animoca Brands
 - [Robert Scoble](people/p-robert-scoble-4ccd9424af30.md)

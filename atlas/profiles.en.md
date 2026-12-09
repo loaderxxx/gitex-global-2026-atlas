@@ -288,3 +288,17 @@ A subject of the 9 December programme discussion and a synthetic listing in the 
 - [Mohamed Zouari](people/p-mohamed-zouari-48ac5d78bb3d.md) — The 8 December programme lists him for the discussion on the relative cost of trust and compute. The GITEX role wording is retained separately from his earlier self-published title.
 - [Dr. Tyrone Grandison](people/p-tyrone-grandison-a3e72e0a66ad.md) — The 10 December programme lists him in the debate on translating AI research into practice by 2030.
 - [Tony van den Berge](people/p-tony-van-den-berge-6df1c73ab92a.md) — The 8 December GITEX programme lists him for a session on AI governance in practice.
+
+## Public digital infrastructure, sovereign AI and capital
+
+- [Prof. Ganesh Ramakrishnan](people/p-ganesh-ramakrishnan-11859a5991d0.md) — Listed to discuss securing a national AI stack on 8 December and funding and risk in advanced AI on 10 December.
+- [Rishi Bal](people/p-rishi-bal-e866a5d04898.md) — The 9 December GITEX agenda lists Bal in the session introducing Patram 1.5.
+- [Tatev Aslanyan](people/p-tatev-aslanyan-c25343ab483f.md) — Listed in the 8 December panel on governance and control of sovereign AI systems.
+- [H.E. Rashad Hasanov](people/p-rashad-hasanov-efa9156800f2.md) — Listed for two 10 December sessions, on scaling city pilots and Azerbaijan’s approach to AI policy.
+- [H.E. Rafał Rosiński](people/p-rafa-rosinski-6f8eeebc999f.md) — Listed in a 9 December fireside on digital-first government.
+- [H.E. Shaza Fatima Khawaja](people/p-shaza-fatima-khawaja-ad17156db530.md) — The 9 December programme lists her in the session on digital governance, AI and partnerships for health.
+- [Engr. Dr. Abisoye Coker-Odusote](people/p-engr-dr-abisoye-coker-odusote-5e0f8030a4ee.md) — The 10 December GITEX agenda lists her in the discussion on leadership buy-in and retaining cyber talent.
+- [Gizzat Baitursynov](people/p-gizzat-baitursynov-1c50cd0b264b.md) — The organiser lists him as vice minister. No specific session is reliably matched in the atlas extract.
+- [Saeed Amidi](people/p-saeed-amidi-5572b2aaa1c6.md) — Listed for the hardware-as-competitive-advantage session on 8 December and the physical AI investing session on 9 December.
+- [Mathias Imbach](people/p-mathias-imbach-cdd387ccb7d9.md) — Listed in three 8–9 December sessions on agent liability, financial infrastructure and liquidity without an IPO.
+- [Masood M. Sharif Mahmood](people/p-masood-m-sharif-mahmood-c5bc417e8391.md) — The GITEX roster lists him in the group CEO role; the atlas extract does not match him to a specific programme slot.

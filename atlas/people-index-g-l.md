@@ -24,7 +24,7 @@
 - [Gionni Sessa](people/p-gionni-sessa-0e3ecd92f942.md) · First Abu Dhabi Bank
 - [Gisselle Ruiz Lanza](people/p-gisselle-ruiz-lanza-550fe29d33bc.md) · Intel Corporation
 - [Gisselle Ruiz Lanza](people/p-gisselle-ruiz-lanza-4fcb5f142ae1.md) · Intel · ✓
-- [Gizzat Baitursynov](people/p-gizzat-baitursynov-1c50cd0b264b.md) · Ministry of Artificial Intelligence and Digital Development
+- [Gizzat Baitursynov](people/p-gizzat-baitursynov-1c50cd0b264b.md) · Ministry of Artificial Intelligence and Digital Development · ✓
 - [Gleb Morgachev](people/p-gleb-morgachev-1d9fa534ac77.md) · GONKA
 - [Gregg Pearce](people/p-gregg-pearce-9244a16e8da6.md) · du
 - [Gregory Wilson](people/p-gregory-wilson-e30becba46a1.md) · Whirlpool Corporation
@@ -133,5 +133,5 @@
 - [Luanne Misquitta](people/p-luanne-misquitta-27c0bf609c6f.md) · Neo4J
 - [Lucie Finet](people/p-lucie-finet-8b80ba9ec96f.md) · Ministry of the Economy and Finance
 - [Lukasz Kepa](people/p-lukasz-kepa-c73cd13035a4.md) · LinkShadow
-- [Prof. Ganesh Ramakrishnan](people/p-ganesh-ramakrishnan-11859a5991d0.md) · BharatGen Technology Foundation
+- [Prof. Ganesh Ramakrishnan](people/p-ganesh-ramakrishnan-11859a5991d0.md) · BharatGen Technology Foundation · ✓
 - [Prof. J.J. Hans Meij](people/p-j-j-hans-meij-00909a844e23.md) · NUS Academy for Healthy Longevity, National University of Singapore

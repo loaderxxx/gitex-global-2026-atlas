@@ -2,7 +2,19 @@
 
 [Русский атлас](../../README.ru.md) · [English atlas](../../README.en.md) · [Указатель / Speaker index](../people-index.md)
 
-**ID:** `p-rashad-hasanov-efa9156800f2` · **Профиль по каталогу / Catalogue coverage**
+**ID:** `p-rashad-hasanov-efa9156800f2` · **Проверенная профессиональная ссылка / Direct professional reference checked**
+
+## Кто это / Who this is
+
+В биографии министерства Азербайджана указано назначение Гасанова заместителем министра в 2026 году. В июле он представил на публичных слушаниях утверждённый план цифрового развития на 2026–2028 годы. Министерство описывает поэтапную интеграцию услуг в mygov и mygov Business и применение ИИ в госуслугах; это не подтверждает запуск всех запланированных сервисов.
+
+Azerbaijan’s ministry biography records Hasanov’s 2026 appointment as deputy minister. In July he outlined the approved 2026–2028 digital-development action plan at a public hearing. The ministry describes phased integration of services into mygov and mygov Business and future use of AI in public services; the hearing does not establish that all planned services were live.
+
+## Роль на GITEX / GITEX role
+
+В программе 10 декабря указан на двух сессиях: о масштабировании городских пилотов и подходе Азербайджана к политике в сфере ИИ.
+
+Listed for two 10 December sessions, on scaling city pilots and Azerbaijan’s approach to AI policy.
 
 **Публичные должности / Reported roles:** Deputy Minister.
 
@@ -19,6 +31,7 @@
 
 ## Источники / Evidence
 
-- Отдельная проверенная биография пока не добавлена. / No verified individual biography is attached yet.
+- [Azerbaijan ministry: individual biography](https://mincom.gov.az/en/ministry/leadership/rashad-musallim-oghlu-hasanov)
+- [Azerbaijan ministry: named digital policy hearing](https://mincom.gov.az/en/media-en/news/public-hearing-held-on-reforms-in-digital-development-innovation-artificial-intelligence-and-cybersecurity)
 - [GITEX Global · каталожная карточка / listed in roster](https://www.gitex.com/speakers-2026)
 - [Expand North Star · каталожная карточка / listed in roster](https://expandnorthstar.com/speakers-2026)
