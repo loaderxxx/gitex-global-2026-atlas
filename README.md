@@ -8,7 +8,7 @@
 
 **RU.** Независимый атлас: участники, новости, расписание и открытые записи. Состоявшиеся выступления отделены от анонсов и позиций в программе.
 
-**Snapshot / Срез: 8 December 2026.** Times / время: UAE local time (GST, UTC+4).
+**Post-event update / Итоги: 12 December 2026.** [Chronology, agreements, winners and videos / Хронология, соглашения, победители и видео](atlas/post-event.ru.md). Original catalogue snapshot / Исходный срез каталога: 8 December 2026. Times / время: UAE local time (GST, UTC+4).
 
 [Программа / Programme](atlas/programme.en.md) · [Профили / Profiles](atlas/profiles.en.md) · [Организации / Organisations](atlas/organisations.en.md) · [Стартапы / Startups](atlas/supernova.md) · [Медиа / Media](atlas/media.en.md)
 

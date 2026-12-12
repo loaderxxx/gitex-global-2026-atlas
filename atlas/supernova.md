@@ -2,7 +2,21 @@
 
 [Русский атлас](../README.ru.md) · [English atlas](../README.en.md) · [10 Dec / 10 декабря](agenda-10.md)
 
-**52 полуфиналиста / semifinalists; 50 ссылок на сайты / listed websites.** Срез 8 декабря. Не список финалистов или победителей; заявленный финал — **10 декабря, 15:30–17:00 GST, Mashreq Neo Biz Stage**. / 8 December snapshot. Not a finalists or winners list; scheduled final **10 December, 15:30–17:00 GST, Mashreq Neo Biz Stage**. Отрасль и страна — метки организатора, не отдельная проверка. / Sector and country are organiser labels, not independently verified.
+**52 полуфиналиста / semifinalists; 50 ссылок на сайты / listed websites.** Срез 8 декабря. Ниже — исторический каталог, не список финалистов; объявленное время финала — **10 декабря, 15:30–17:00 GST, Mashreq Neo Biz Stage**. / 8 December snapshot. Historical catalogue below, not the finalists list; scheduled final time **10 December, 15:30–17:00 GST, Mashreq Neo Biz Stage**. Отрасль и страна — метки организатора, не отдельная проверка. / Sector and country are organiser labels, not independently verified.
+
+## Итоги финала / Final results · 10 December 2026
+
+Из 52 полуфиналистов девять вышли в финал. Общий приз: **US$115,000 без передачи доли**. / Nine of 52 semifinalists reached the final; **US$115,000 in equity-free funding**.
+
+| Трек / Track | Победитель / Winner | Приз / Prize |
+| --- | --- | --- |
+| Series A | CycloTech (Austria) | US$65,000 |
+| Seed | SECA (South Korea) | US$30,000 |
+| Pre-Seed | Motiqum (Serbia) | US$20,000 |
+
+[Итоги организатора / Official results](https://expandnorthstar.com//supernova-0x-winners-secure-us115000-in-equityfree-funding-as-expand-north-star-2026-concludes) · [Полный итоговый раздел / Detailed recap (RU)](post-event.ru.md)
+
+## Полуфиналисты / Semifinalists · 8 December snapshot
 
 | Стартап / Startup | Отрасль / Sector | Страна / Country | Сайт по каталогу / Listed website |
 | --- | --- | --- | --- |

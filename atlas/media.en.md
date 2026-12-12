@@ -1,5 +1,7 @@
 # Media, photos and press
 
+> **12 December update:** [7–11 December chronology, sources and verified video formats](post-event.ru.md) (Russian). The original snapshot is retained below.
+
 [Atlas home](../README.en.md) · [По-русски](media.ru.md)
 
 8 December 2026 snapshot. Links point to the original material; this atlas does not mirror video, photography or transcripts.

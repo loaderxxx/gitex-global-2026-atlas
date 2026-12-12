@@ -1,5 +1,7 @@
 # Public evidence chronicle
 
+> **12 December update:** [7–11 December chronology, sources and verified video formats](post-event.ru.md) (Russian). The original snapshot is retained below.
+
 [Atlas home](../README.en.md) · [Analysis and added sources](analysis.en.md)
 
 8 December 2026 snapshot, GST (UTC+4). A release establishes an announcement, not implementation or effectiveness.

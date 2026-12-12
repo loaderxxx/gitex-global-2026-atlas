@@ -2,13 +2,14 @@
 
 [Русская версия](README.ru.md) · [Start page](README.md)
 
-**Dubai, 7–11 December 2026 · 8 December snapshot.** Summit: Dubai World Trade Centre, 7 December. Expo: Dubai Exhibition Centre, Expo City Dubai, 8–11 December. Expand North Star: same Expo venue, 8–10 December.
+**Dubai, 7–11 December 2026 · post-event update on 12 December.** Summit: Dubai World Trade Centre, 7 December. Expo: Dubai Exhibition Centre, Expo City Dubai, 8–11 December. Expand North Star: same Expo venue, 8–10 December.
 
+- [**What happened 7–11 December: recap, agreements, winners and video** (in Russian)](atlas/post-event.ru.md)
 - [**Programme**](atlas/programme.en.md) — 386 records by date and a separate page for known 11 December events.
 - [**News and announcements**](atlas/chronicle.en.md) — summit, Expo and announcements, with evidence status.
 - [**Speakers**](atlas/profiles.en.md) — event roles and direct professional references; [648 individual cards](atlas/people-index.md).
 - [**Organisations**](atlas/organisations.en.md) — internal profiles and 297 exhibitor listings.
-- [**Supernova startups**](atlas/supernova.md) — 52 semifinalists and 50 listed websites; not final results.
+- [**Supernova startups**](atlas/supernova.md) — 3 winners, 52 semifinalists and 50 listed websites.
 - [**Video, photos and press**](atlas/media.en.md) — what is available, who owns it and where to look for recordings.
 - [**Analysis**](atlas/analysis.en.md) — what was documented, what was not, and what to watch.
 
